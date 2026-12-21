@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-20T00:00:00.000Z",
+  "routes": [
+    {
+      "id": "mineral",
+      "label": "Mineral",
+      "targets": [
+        {
+          "url": "https://media.githubusercontent.com/media/dobberr/min/refs/heads/main/index.html",
+          "label": "Git LFS media",
+          "priority": 1
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dobberr/min/main/index.html",
+          "label": "GitHub raw",
+          "priority": 2
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/dobberr/min@main/index.html",
+          "label": "jsDelivr",
+          "priority": 3
+        },
+        {
+          "url": "https://raw.githack.com/dobberr/min/main/index.html",
+          "label": "raw.githack",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "id": "basalt",
+      "label": "Basalt",
+      "targets": [
+        {
+          "url": "https://basalt.mantleunblocked.workers.dev",
+          "label": "Workers",
+          "priority": 1
+        },
+        {
+          "url": "https://basalt.mantle.dpdns.org/",
+          "label": "DPDNS",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "id": "slate",
+      "label": "Slate",
+      "targets": [
+        {
+          "url": "https://slate-mantle.truegrid.cloud",
+          "label": "Primary",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "id": "magma",
+      "label": "Magma",
+      "targets": [
+        {
+          "url": "https://magma-mantle.truegrid.cloud",
+          "label": "Primary",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}
