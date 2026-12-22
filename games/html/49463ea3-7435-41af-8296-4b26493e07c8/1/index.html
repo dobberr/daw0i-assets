@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FarSky Portable</title>
+  <style>
+    body, html { margin: 0; padding: 0; overflow: hidden; background: #000; height: 100%; }
+    body { display: flex; align-items: center; justify-content: center; }
+    /* Letterbox-fit the 16:9 game logical size into the window.
+       The backing store (canvas.width/height) is scaled in JS by
+       devicePixelRatio; CSS size never affects logical coords —
+       browser-glue scales mouse events by the CSS/rect ratio. */
+    #farsky-canvas {
+      display: block;
+      background: #000;
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="farsky-canvas" width="1920" height="1080"></canvas>
+
+  <!-- 1. LWJGL2/OpenAL browser shims (free, open source) -->
+  <script>
+    window.FARSKY_RENDER_MODE='original';
+  </script>
+  <script src="browser-glue.js"></script>
+
+  <!-- 2. TeaVM output — original Java game code compiled to JavaScript -->
+  <script src="farsky-browser.js"></script>
+
+  <script>
+    // TeaVM UMD module exposes window.main after loading
+    function startFarSky() {
+      try {
+        if (typeof main === 'function') {
+          main([]);
+        } else {
+          console.error('TeaVM main() not found on window');
+        }
+      } catch (e) {
+        console.error('Error starting FarSky:', e);
+      }
+    }
+    // Script is synchronous, so main is available now
+    var _pre = (window.farskyPreload ? window.farskyPreload(function (d, t) {
+      document.title = 'FarSky ' + Math.round(100 * d / t) + '%';
+    }) : Promise.resolve());
+    _pre.catch(function () {}).then(function () { document.title = 'FarSky'; startFarSky(); });
+  </script>
+</body>
+</html>

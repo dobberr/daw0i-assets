@@ -1,0 +1,9 @@
+{
+"TOTAL_MEMORY": 268435456,
+"dataUrl": "Raft-WEBGL.data.bin",
+"asmCodeUrl": "Raft-WEBGL.asm.code.bin",
+"asmMemoryUrl": "Raft-WEBGL.asm.memory.bin",
+"asmFrameworkUrl": "Raft-WEBGL.asm.framework.bin",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#000000"
+}

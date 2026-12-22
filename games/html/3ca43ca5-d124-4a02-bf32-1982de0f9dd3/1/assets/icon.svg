@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1720"/>
+      <stop offset="100%" stop-color="#060a0e"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffa94d"/>
+      <stop offset="100%" stop-color="#ff6a1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect x="20" y="20" width="472" height="472" rx="80" fill="none" stroke="#1e2d3b" stroke-width="6"/>
+  <!-- Radar / crosshair ring -->
+  <circle cx="256" cy="240" r="144" fill="none" stroke="#ff8a2a" stroke-width="10" opacity="0.28"/>
+  <circle cx="256" cy="240" r="112" fill="none" stroke="url(#amber)" stroke-width="10" stroke-dasharray="140 36"/>
+  <!-- Crosshair ticks -->
+  <rect x="250" y="72" width="12" height="36" rx="4" fill="#ff8a2a"/>
+  <rect x="250" y="372" width="12" height="36" rx="4" fill="#ff8a2a"/>
+  <rect x="88" y="234" width="36" height="12" rx="4" fill="#ff8a2a"/>
+  <rect x="388" y="234" width="36" height="12" rx="4" fill="#ff8a2a"/>
+  <!-- Stylized FH stencil -->
+  <path d="M168 182h82v24h-54v28h46v24h-46v44h-28V182zm108 0h28v46h42v-46h28v120h-28v-50h-42v50h-28V182z" fill="#eef4f6"/>
+  <!-- Harbor water line -->
+  <path d="M96 420c40-14 80 14 120 0s80 14 120 0 80 14 120 0" fill="none" stroke="#ff8a2a" stroke-width="10" stroke-linecap="round"/>
+</svg>
