@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+<title>Windowkill</title>
+<meta name="claude:search" content="A browser port of the game Windowkill, running the original Godot 4.3 game files via WebAssembly. You fight shapes inside a shrinking window, shoot to push its walls out, and buy upgrades from a shop. Black screen with neon-outlined enemies and draggable fake desktop windows; a twin-stick arena shooter.">
+<style>
+:root{color-scheme:dark}
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+#canvas{display:block;width:100%;height:100%;outline:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#boot{position:fixed;inset:0;display:grid;place-items:center;background:#000;color:#fff;font:600 16px/1.4 system-ui,sans-serif;z-index:5}
+#boot .box{width:min(420px,86vw);text-align:center}
+#boot h1{font:800 44px/1.05 system-ui,sans-serif;letter-spacing:.02em;margin:0 0 6px}
+#boot .ring{width:46px;height:46px;border:6px solid #fff;border-radius:50%;margin:0 auto 22px}
+#bar{height:10px;border:3px solid #fff;border-radius:10px;overflow:hidden;margin:22px 0 10px}
+#fill{height:100%;width:0;background:#fff;transition:width .2s}
+#msg{color:#bbb;font-weight:500;font-size:14px}
+#err{color:#ff6b6b;white-space:pre-wrap;font-weight:500;font-size:14px;margin-top:12px}
+#hint{position:fixed;left:8px;bottom:6px;color:#777;font:12px system-ui,sans-serif;pointer-events:none;z-index:3}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0">Your browser does not support the canvas tag.</canvas>
+<div id="boot"><div class="box">
+  <div class="ring"></div>
+  <h1>WINDOWKILL</h1>
+  <div id="msg">Loading the original game files…</div>
+  <div id="bar"><div id="fill"></div></div>
+  <div id="msg2" style="color:#777;font-size:13px">About 55 MB, decompressed in your browser. Godot 4.3 web build.</div>
+  <div id="err"></div>
+</div></div>
+<div id="hint">click once to enable audio · mouse aim/shoot · WASD move · Space shop · Tab perks · Esc options</div>
+
+<script src="index.js?v=4e08904b1b"></script>
+<script>
+{
+const fill = document.getElementById('fill'), msg = document.getElementById('msg'), err = document.getElementById('err');
+// Engine (.wasm) and game data (.pck) are gzip-compressed and split into small files; reassembled here.
+const PARTS = {"index.wasm": ["engine00.bin?v=ae2afc8280"], "index.pck": ["data00.bin?v=e82d0f8768", "data01.bin?v=1e423c5a0a", "data02.bin?v=a6ac5728dd", "data03.bin?v=79b27919f2", "data04.bin?v=29f3c3fe15", "data05.bin?v=7595750023"]};
+const SIZES = {"engine00.bin?v=ae2afc8280": 7997635, "data00.bin?v=e82d0f8768": 8000000, "data01.bin?v=1e423c5a0a": 8000000, "data02.bin?v=a6ac5728dd": 8000000, "data03.bin?v=79b27919f2": 8000000, "data04.bin?v=29f3c3fe15": 8000000, "data05.bin?v=7595750023": 6694678};
+const TOTAL = Object.values(SIZES).reduce((a, b) => a + b, 0);
+let got = 0;
+const show = (t) => { msg.textContent = t; };
+const fail = (e) => { err.textContent = String(e && e.message || e); console.error(e); };
+
+async function grab(name, fresh) {
+  // 'no-cache' makes the browser check with the server, so a stale cached part can't sneak in
+  const r = await fetch(name + (fresh ? (name.includes('?') ? '&' : '?') + 't=' + Date.now() : ''), { cache: fresh ? 'reload' : 'no-cache' });
+  if (!r.ok) throw new Error('Could not load ' + name + ' (' + r.status + ')');
+  const reader = r.body.getReader(); const chunks = [];
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value); got += value.length;
+    fill.style.width = (Math.min(1, got / TOTAL) * 90).toFixed(1) + '%';
+    show('Downloading… ' + (got / 1048576).toFixed(1) + ' / ' + (TOTAL / 1048576).toFixed(1) + ' MB');
+  }
+  return new Blob(chunks);
+}
+async function unzip(blob) {
+  const h = new DataView(await blob.slice(0, 30).arrayBuffer());
+  if (h.getUint32(0, true) !== 0x04034b50) throw new Error('Unexpected file format from the asset store');
+  const method = h.getUint16(8, true), csize = h.getUint32(18, true);
+  const start = 30 + h.getUint16(26, true) + h.getUint16(28, true);
+  const body = blob.slice(start, start + csize);
+  if (method === 0) return body.arrayBuffer();
+  return new Response(body.stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer();
+}
+async function assemble(key, fresh) {
+  const blobs = [];
+  for (const p of PARTS[key]) blobs.push(await grab(p, fresh));
+  return new Response(new Blob(blobs).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+}
+// If the pieces don't unpack (e.g. a mix of old and new cached files), download them all fresh once.
+async function assembleSafe(key) {
+  try { return await assemble(key, false); }
+  catch (e) {
+    console.warn('Unpacking ' + key + ' failed (' + e + '); downloading fresh copies', e);
+    for (const p of PARTS[key]) got -= SIZES[p] || 0;
+    show('Refreshing game files…');
+    try { return await assemble(key, true); }
+    catch (e2) { throw new Error('The game files could not be unpacked. Try a hard refresh (Ctrl+Shift+R). Details: ' + e2); }
+  }
+}
+
+// Hand Godot the decompressed files when it asks for index.wasm / index.pck
+const ready = {};
+const realFetch = window.fetch.bind(window);
+window.fetch = (input, init) => {
+  const url = typeof input === 'string' ? input : input.url;
+  const key = Object.keys(PARTS).find(k => url.split('?')[0].endsWith(k));
+  if (!key) return realFetch(input, init);
+  return ready[key].then(buf => new Response(buf, { status: 200, headers: {
+    'Content-Type': key.endsWith('.wasm') ? 'application/wasm' : 'application/octet-stream',
+    'Content-Length': String(buf.byteLength) } }));
+};
+
+function idbOK() {
+  try { return !!window.indexedDB && !!indexedDB.open('wk-probe'); } catch (e) { return false; }
+}
+
+(async () => {
+  try {
+    if (!('DecompressionStream' in window)) throw new Error('This browser is missing DecompressionStream; please use a recent Chrome, Edge, Firefox or Safari.');
+    ready['index.wasm'] = assembleSafe('index.wasm');
+    await ready['index.wasm'];
+    ready['index.pck'] = assembleSafe('index.pck');
+    await ready['index.pck'];
+    show('Starting engine…'); fill.style.width = '95%';
+    const persistent = idbOK();
+    const engine = new Engine({
+      args: [], canvasResizePolicy: 2, executable: 'index', experimentalVK: false,
+      fileSizes: {}, focusCanvas: true, gdextensionLibs: [], serviceWorker: '',
+      ensureCrossOriginIsolationHeaders: false,
+      persistentPaths: persistent ? ['/userfs'] : [],
+      persistentDrops: false,
+    });
+    await engine.startGame({
+      onProgress: (c, t) => { if (t > 0) fill.style.width = (95 + 5 * c / t).toFixed(1) + '%'; },
+    });
+    document.getElementById('boot').remove();
+    if (!persistent) console.warn('IndexedDB unavailable here: progress will not be saved between visits.');
+  } catch (e) { fail(e); }
+})();
+
+const hint = document.getElementById('hint');
+document.addEventListener('pointerdown', () => hint && hint.remove(), { once: true });
+}
+</script>
+</body>
+</html>
