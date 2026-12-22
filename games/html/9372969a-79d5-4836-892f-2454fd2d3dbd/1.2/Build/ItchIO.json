@@ -1,0 +1,10 @@
+{
+    "TOTAL_MEMORY": 1073741824,
+    "dataUrl": "https://media.githubusercontent.com/media/EmulatorOS/gfile/main/drift/Build/ItchIO.data.unityweb",
+    "asmCodeUrl": "ItchIO.asm.code.bin",
+    "asmMemoryUrl": "ItchIO.asm.memory.bin",
+    "asmFrameworkUrl": "ItchIO.asm.framework.bin",
+    "backgroundUrl": "ItchIO.jpg",
+    "splashScreenStyle": "Light",
+    "backgroundColor": "#FFFFFF"
+    }
