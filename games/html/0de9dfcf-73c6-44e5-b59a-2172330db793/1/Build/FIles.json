@@ -1,0 +1,11 @@
+{
+"TOTAL_MEMORY": 268435456,
+"dataUrl": "FIles.data.bin",
+"asmCodeUrl": "FIles.asm.code.bin",
+"asmMemoryUrl": "FIles.asm.memory.bin",
+"asmFrameworkUrl": "FIles.asm.framework.bin",
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Light",
+"backgroundColor": "#FFFFFF"
+}

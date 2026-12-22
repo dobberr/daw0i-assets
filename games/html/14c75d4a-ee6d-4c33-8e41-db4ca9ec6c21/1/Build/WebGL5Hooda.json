@@ -1,0 +1,21 @@
+{
+  "companyName": "Mofunzone",
+  "productName": "Duck Life: Space",
+  "dataUrl": "WebGL5Hooda.data.bin",
+  "asmCodeUrl": "WebGL5Hooda.asm.code.bin",
+  "asmMemoryUrl": "WebGL5Hooda.asm.memory.bin",
+  "asmFrameworkUrl": "WebGL5Hooda.asm.framework.bin",
+  "TOTAL_MEMORY": 536870912,
+  "graphicsAPI": [
+    "WebGL 2.0",
+    "WebGL 1.0"
+  ],
+  "webglContextAttributes": {
+    "preserveDrawingBuffer": false
+  },
+  "splashScreenStyle": "Dark",
+  "backgroundColor": "#231F20",
+  "cacheControl": {
+    "dataUrl": "must-revalidate"
+  }
+}

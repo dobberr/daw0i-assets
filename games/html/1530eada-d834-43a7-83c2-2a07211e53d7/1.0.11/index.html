@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>
+    // The app lives under a sub-path and every URL is relative: make sure the document URL ends in "/"
+    // (".../dropshop" would resolve "Build/..." against the parent folder).
+    (function () {
+      var p = location.pathname;
+      if (!/\/$/.test(p) && !/\.html?$/i.test(p)) location.replace(p + '/' + location.search + location.hash);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="application-name" content="Drop Shop">
+  <meta name="theme-color" content="#181425">
+  <meta name="color-scheme" content="dark">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="Drop Shop - a pixel-art pachinko roguelite. Build your peg board, beat the bosses, score millions. Play free in your browser.">
+  <title>Drop Shop</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="TemplateData/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="TemplateData/apple-touch-icon.png">
+  <link rel="preload" href="TemplateData/logo.png" as="image">
+  <style>
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%;
+      overflow: hidden; background: #181425; color: #ffffff;
+      overscroll-behavior: none; touch-action: none;
+      -webkit-text-size-adjust: 100%; text-size-adjust: 100%;
+    }
+    body { position: fixed; top: 0; right: 0; bottom: 0; left: 0; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-user-select: none; user-select: none;
+      -webkit-touch-callout: none;
+      -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    }
+    /* The game only ever occupies the safe area (JS keeps the exact size in whole CSS px). */
+    #game {
+      position: fixed; overflow: hidden; background: #181425; touch-action: none;
+      top: env(safe-area-inset-top, 0px); right: env(safe-area-inset-right, 0px);
+      bottom: env(safe-area-inset-bottom, 0px); left: env(safe-area-inset-left, 0px);
+    }
+    #unity-canvas {
+      position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+      display: block; background: #181425; outline: none; border: 0; touch-action: none;
+    }
+    #loader {
+      position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+      display: block; touch-action: none; opacity: 1;
+      image-rendering: -webkit-optimize-contrast; image-rendering: crisp-edges; image-rendering: pixelated;
+      transition: opacity 0.32s steps(4, end);
+    }
+    #loader.fade { opacity: 0; pointer-events: none; }
+    #loader.gone { display: none; }
+    /* Portrait only: phones held sideways get a pixel "rotate" card, the game keeps running beneath. */
+    #rotate {
+      display: none; position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 10;
+      background: #181425; touch-action: none;
+    }
+    #rotate canvas {
+      position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block;
+      image-rendering: -webkit-optimize-contrast; image-rendering: crisp-edges; image-rendering: pixelated;
+    }
+    @media (orientation: landscape) and (pointer: coarse) and (max-height: 600px) {
+      #rotate { display: block; }
+    }
+    html.landscape #rotate { display: block; }
+    /* a hosting site that wants no rotate card (DropShopHost.rotatePrompt = false): the portrait view stays, pillarboxed */
+    html.no-rotate #rotate { display: none !important; }
+    #safe-probe {
+      position: fixed; left: 0; top: 0; width: 0; height: 0; visibility: hidden; pointer-events: none;
+      padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    }
+    .sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  </style>
+</head>
+<body>
+  <div id="game">
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+    <canvas id="loader" aria-hidden="true"></canvas>
+  </div>
+  <div id="rotate" aria-hidden="true"><canvas id="rotate-canvas"></canvas></div>
+  <div id="safe-probe"></div>
+  <div id="a11y" class="sr" role="status" aria-live="polite">Loading Drop Shop</div>
+  <noscript><p style="font-family:monospace;padding:24px;color:#fee761">Drop Shop needs JavaScript.</p></noscript>
+  <script>
+    // ------------------------------------------------------------------------------------------------
+    // THE HOSTING SITE'S SETTINGS (the game's WEB EDITION reads them: Assets/Plugins/WebGL/DropShopWeb.jslib).
+    // Tools/Web/package_web.py rewrites the object between the two markers for each place the game is put:
+    //   storeLinks     false = this site allows no links out of the game (GET THE FULL VERSION only names the stores)
+    //   serviceWorker  false = no offline cache (anywhere the game sits in someone else's frame)
+    //   rotatePrompt   false = no "rotate your phone" card in landscape (the portrait view stays, pillarboxed)
+    //   fill           false = the old phone-shaped canvas in the middle of a wide window (blank bars beside it).
+    //                  Default: the canvas is the whole window and the game fills the sides itself (PixelDisplay.WebFit)
+    //   ads            optional { rewardedReady(), interstitialReady(), showRewarded(placement, done), showInterstitial(placement, done) }
+    //   gameplay       optional function (playing)
+    // A site's own SDK glue (its script tag and an `ads` adapter) goes right after this block.
+    window.DropShopHost = /*__HOST__*/{storeLinks: true, serviceWorker: false, rotatePrompt: true}/*__HOST_END__*/;
+  </script>
+  <!--__HOST_SCRIPTS__-->
+  <script>
+  (function () {
+    'use strict';
+    var HOST = window.DropShopHost || {};
+
+    // ------------------------------------------------------------------------------------------------
+    // Build identity. The build script replaces the stamp token below (here and in ServiceWorker.js)
+    // with a UTC timestamp; an unstamped build never registers the service worker (it could go stale).
+    var BUILD_STAMP = '20261202T185201Z';
+    var STAMPED = BUILD_STAMP !== '__BUILD_' + 'STAMP__';
+    var VERSION = "1.0.11";
+
+    var buildUrl = 'Build';
+    var loaderUrl = buildUrl + '/8cb6eb7ead2b41a6a61693d99a008f44.loader.js';
+    var config = {
+      arguments: [],
+      dataUrl: buildUrl + '/f135d7ea36c9bda523218647ed33f415.data.bin',
+      frameworkUrl: buildUrl + '/5e30f8200dc77e001531ab62fe0254b3.framework.js.bin',
+      codeUrl: buildUrl + '/c8ebdf8901b94052522a6b0e8a24adcf.wasm.bin',
+      streamingAssetsUrl: 'StreamingAssets',
+      companyName: "DropShop",
+      productName: "Drop Shop",
+      productVersion: "1.0.11",
+      // The game renders pixel art into a small render texture and integer-upscales it itself,
+      // so the backbuffer must be native resolution and follow the canvas' CSS size.
+      matchWebGLToCanvasSize: true,
+      devicePixelRatio: window.devicePixelRatio || 1,
+      autoSyncPersistentDataPath: true,
+      showBanner: onUnityBanner,
+      errorHandler: onUnityRuntimeError
+    };
+
+    // ------------------------------------------------------------------------------------------------
+    // Palette (ENDESGA 32, Scripts/Core/Palette.cs)
+    var C = {
+      ink: '#181425', night: '#262b44', dslate: '#3a4466', slate: '#5a6988', gray: '#8b9bb4',
+      lgray: '#c0cbdc', white: '#ffffff', navy: '#124e89', blue: '#0099db', cyan: '#2ce8f5',
+      yellow: '#fee761', amber: '#feae34', red: '#e43b44', dred: '#a22633', green: '#63c74d'
+    };
+
+    // Bitmap fonts exported from Scripts/Pixel/PixelFont.cs (width digit + one base-32 digit per row, MSB = left).
+    var FB={"A":"5ehhvhhh","B":"5uhhuhhu","C":"5ehggghe","D":"5uhhhhhu","E":"5vgguggv","F":"5vgguggg","G":"5ehgnhhf","H":"5hhhvhhh","I":"37222227","J":"57222iic","K":"5hikokih","L":"5ggggggv","M":"5hrllhhh","N":"5hpljhhh","O":"5ehhhhhe","P":"5uhhuggg","Q":"5ehhhlid","R":"5uhhukih","S":"5fgge11u","T":"5v444444","U":"5hhhhhhe","V":"5hhhhha4","W":"5hhhllla","X":"5hha4ahh","Y":"5hha4444","Z":"5v1248gv","0":"5ehjlphe","1":"32622227","2":"5eh1248v","3":"5u11e11u","4":"526aiv22","5":"5vgu11he","6":"5egguhhe","7":"5v124888","8":"5ehhehhe","9":"5ehhf11e",".":"10000001",",":"20000012",":":"10010010",";":"20010012","!":"11111101","?":"5eh12404","'":"11100000","\"":"35500000","-":"4000f000","+":"5044v440","=":"400f0f00","/":"511248gg","(":"21222221",")":"22111112","[":"23222223","]":"23111113","%":"5pp248jj","$":"54fke5u4","#":"5aavavaa","*":"50level0","<":"41248421",">":"48421248","_":"5000000v","&":"5cik8lid","@":"5ehnlnge","×":"500ha4ah","^":"54el4440","↑":"54el4440","↓":"5444le40","→":"5042v240","←":"5048v840","♥":"50rvve40","●":"50evvve0","○":"50ehhhe0","★":"544veah0","▶":"5gosusog"};
+    var FT={"A":"325755","B":"365656","C":"334443","D":"365556","E":"374647","F":"374644","G":"334553","H":"355755","I":"372227","J":"311152","K":"355655","L":"344447","M":"357755","N":"365555","O":"325552","P":"365644","Q":"325563","R":"365655","S":"334216","T":"372222","U":"355557","V":"355552","W":"355775","X":"355255","Y":"355222","Z":"371247","0":"375557","1":"326227","2":"361247","3":"361216","4":"355711","5":"374616","6":"334757","7":"371222","8":"375757","9":"375716",".":"100001",",":"100011",":":"101010","!":"111101","?":"361202","-":"300700","+":"302720","=":"307070","/":"311244","×":"305250","*":"305250","$":"336236","%":"351245","(":"212221",")":"221112","'":"111000","<":"312421",">":"342124","^":"327220","↑":"327220","↓":"322720","●":"307770","♥":"357720","★":"327250"};
+
+    function makeFont(src, h, line, space) {
+      var g = {};
+      for (var k in src) {
+        var s = src[k], rows = [];
+        for (var i = 1; i < s.length; i++) rows.push(parseInt(s.charAt(i), 32));
+        g[k] = { w: +s.charAt(0), rows: rows };
+      }
+      return { g: g, h: h, line: line, space: space };
+    }
+    var BIG = makeFont(FB, 7, 9, 3), TINY = makeFont(FT, 5, 7, 2);
+
+    // SpriteDefs.Ball (7x7)
+    var BALL = ['..KKK..', '.KWWwK.', 'KWWwwgK', 'KWwwwgK', 'KwwwggK', '.KggSK.', '..KKK..'];
+    var BALL_COL = { K: C.ink, W: C.white, w: C.lgray, g: C.gray, S: C.slate };
+
+    // ------------------------------------------------------------------------------------------------
+    var doc = document, root = doc.documentElement;
+    var game = doc.getElementById('game');
+    var canvas = doc.getElementById('unity-canvas');
+    var lc = doc.getElementById('loader'), lctx = lc.getContext('2d');
+    var rc = doc.getElementById('rotate-canvas'), rctx = rc.getContext('2d');
+    var probe = doc.getElementById('safe-probe');
+    var a11y = doc.getElementById('a11y');
+
+    var ua = navigator.userAgent || '';
+    var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var standalone = navigator.standalone === true || mq('(display-mode: standalone)') || mq('(display-mode: fullscreen)');
+    var coarse = mq('(pointer: coarse)');
+    var LANDSCAPE_Q = '(orientation: landscape) and (pointer: coarse) and (max-height: 600px)';
+    var ROTATE_ON = HOST.rotatePrompt !== false;
+    if (!ROTATE_ON) root.classList.add('no-rotate');
+
+    var logo = new Image();
+    logo.onload = function () { dirty = true; kick(); };
+    logo.src = 'TemplateData/logo.png';
+
+    var unityInstance = null;   // set once createUnityInstance resolves
+    var gameStarted = false;    // never reload for an update after this
+    var progress = 0, shown = 0, lastProgressAt = now();
+    var err = null;             // {title, body, detail, fatal}
+    var loaderState = 'loading';// loading | done | error | hidden
+    var dirty = true;
+
+    function mq(q) { try { return window.matchMedia(q).matches; } catch (e) { return false; } }
+    function now() { return (window.performance && performance.now) ? performance.now() : Date.now(); }
+    function noop() {}
+
+    // ------------------------------------------------------------------------------------------------
+    // WebAudio: iOS only starts/resumes an AudioContext inside a user gesture, and suspends it again
+    // ("interrupted") after the app was backgrounded. Track every context Unity creates and resume it
+    // on any tap. Installed before the Unity framework runs.
+    var audioContexts = [];
+    (function () {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      try {
+        var Tracked = function () {
+          var args = [null].concat(Array.prototype.slice.call(arguments));
+          var ctx = new (Function.prototype.bind.apply(AC, args))();
+          audioContexts.push(ctx);
+          return ctx;
+        };
+        Tracked.prototype = AC.prototype;
+        if (window.AudioContext) window.AudioContext = Tracked;
+        if (window.webkitAudioContext) window.webkitAudioContext = Tracked;
+      } catch (e) { /* keep the native constructor */ }
+    })();
+    function resumeAudio() {
+      for (var i = 0; i < audioContexts.length; i++) {
+        var ctx = audioContexts[i];
+        if (ctx.state === 'running' || ctx.state === 'closed') continue;
+        try { var p = ctx.resume(); if (p && p.catch) p.catch(noop); } catch (e) {}
+      }
+    }
+    ['touchend', 'pointerup', 'mouseup', 'click', 'keydown'].forEach(function (type) {
+      doc.addEventListener(type, resumeAudio, true);
+    });
+
+    // ------------------------------------------------------------------------------------------------
+    // No scrolling, rubber-banding, pinch / double-tap zoom, selection loupe or callouts.
+    var nonPassive = { passive: false };
+    ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (type) {
+      doc.addEventListener(type, function (e) { e.preventDefault(); }, nonPassive);
+    });
+    doc.addEventListener('touchmove', function (e) { if (e.cancelable) e.preventDefault(); }, nonPassive);
+    doc.addEventListener('dblclick', function (e) { e.preventDefault(); }, nonPassive);
+    doc.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    doc.addEventListener('selectstart', function (e) { e.preventDefault(); });
+    // On the game canvas: kills the long-press magnifier / callout and the emulated mouse events after a tap
+    // (the game reads the Touchscreen device directly).
+    canvas.addEventListener('touchstart', function (e) { if (e.cancelable) e.preventDefault(); }, nonPassive);
+
+    // ------------------------------------------------------------------------------------------------
+    // Layout: #game = the safe area in whole CSS px (the whole window; with DropShopHost.fill = false, clamped to a
+    // phone shape in the middle); Unity sizes its backbuffer from the canvas CSS size x devicePixelRatio.
+    function readInsets() {
+      var cs = window.getComputedStyle(probe);
+      return {
+        t: Math.round(parseFloat(cs.paddingTop) || 0), r: Math.round(parseFloat(cs.paddingRight) || 0),
+        b: Math.round(parseFloat(cs.paddingBottom) || 0), l: Math.round(parseFloat(cs.paddingLeft) || 0)
+      };
+    }
+    var lastLayout = '';
+    function layout() {
+      var vw = window.innerWidth || root.clientWidth, vh = window.innerHeight || root.clientHeight;
+      var dpr = window.devicePixelRatio || 1;
+      var land = ROTATE_ON && mq(LANDSCAPE_Q);
+      if (land !== root.classList.contains('landscape')) root.classList.toggle('landscape', land);
+      if (land) { sizeCanvas(rc, vw, vh, dpr); rotateDirty = true; }
+      else if (rc.width > 1) { rc.width = rc.height = 1; }   // free the backing store
+      // Sideways phone: the game stays exactly as it was under the rotate card (no resize / relayout of a drop in
+      // flight, no render-texture rebuild twice per accidental tilt). Only a first launch in landscape lays out here.
+      if (land && lastLayout) { kick(); return; }
+      var s = readInsets();
+      var aw = Math.max(1, vw - s.l - s.r), ah = Math.max(1, vh - s.t - s.b);
+      // (the game takes the whole window and keeps its own column in the middle: PixelDisplay.WebFit, 2026-12-02)
+      var maxAspect = HOST.fill !== false ? 1e9 : (coarse ? 0.75 : 0.5625);
+      var w = Math.max(1, Math.floor(Math.min(aw, ah * maxAspect))), h = Math.max(1, Math.floor(ah));
+      var left = Math.round(s.l + (aw - w) / 2), top = s.t;
+      var key = [left, top, w, h, dpr].join(',');
+      if (key !== lastLayout) {
+        lastLayout = key;
+        game.style.left = left + 'px'; game.style.top = top + 'px';
+        game.style.width = w + 'px'; game.style.height = h + 'px';
+        game.style.right = 'auto'; game.style.bottom = 'auto';
+        config.devicePixelRatio = dpr;
+        if (unityInstance && unityInstance.Module) unityInstance.Module.devicePixelRatio = dpr;
+        if (loaderState !== 'hidden') sizeCanvas(lc, w, h, dpr);
+        dirty = true;
+      }
+      kick();
+    }
+    function sizeCanvas(c, cssW, cssH, dpr) {
+      var W = Math.max(1, Math.round(cssW * dpr)), H = Math.max(1, Math.round(cssH * dpr));
+      if (c.width !== W) c.width = W;
+      if (c.height !== H) c.height = H;
+    }
+    function relayoutSoon() {
+      layout();
+      // iOS reports the new size a little after rotating
+      setTimeout(layout, 120); setTimeout(layout, 350); setTimeout(layout, 800);
+    }
+    window.addEventListener('resize', relayoutSoon);
+    window.addEventListener('orientationchange', relayoutSoon);
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', relayoutSoon);
+    // The safe-area insets can settle after the last resize event (rotation, status bar): the probe's padding box
+    // is exactly the insets, so watch it directly.
+    try { if (window.ResizeObserver) new ResizeObserver(function () { layout(); }).observe(probe, { box: 'border-box' }); } catch (e) {}
+
+    // ------------------------------------------------------------------------------------------------
+    // Pixel drawing. Same grid as the game (PixelDisplay): zoom = min(W/216, H/384) in device px,
+    // virtual size rounded down to even, centred. Everything is drawn with integer fillRects.
+    function grid(W, H, minW, minH) {
+      var z = Math.max(1, Math.min(Math.floor(W / minW), Math.floor(H / minH)));
+      var vw = Math.max(2, Math.floor(W / z) & ~1), vh = Math.max(2, Math.floor(H / z) & ~1);
+      return { z: z, vw: vw, vh: vh, ox: Math.floor((W - vw * z) / 2), oy: Math.floor((H - vh * z) / 2) };
+    }
+    function rect(ctx, x, y, w, h, col) { ctx.fillStyle = col; ctx.fillRect(x, y, w, h); }
+    function glyph(font, ch) {
+      var g = font.g[ch];
+      if (!g) { var up = ch.toUpperCase(); if (up !== ch) g = font.g[up]; }
+      return g;
+    }
+    function charW(font, ch) { if (ch === ' ') return font.space; var g = glyph(font, ch); return g ? g.w : font.space; }
+    function measure(font, s) {
+      var w = 0;
+      for (var i = 0; i < s.length; i++) { if (i > 0) w += 1; w += charW(font, s.charAt(i)); }
+      return w;
+    }
+    function text(ctx, font, s, x, y, col, shadow) {
+      if (shadow) text(ctx, font, s, x, y + 1, shadow, null);
+      ctx.fillStyle = col;
+      var cx = x;
+      for (var i = 0; i < s.length; i++) {
+        var ch = s.charAt(i), g = ch === ' ' ? null : glyph(font, ch);
+        if (g) {
+          for (var r = 0; r < g.rows.length; r++) {
+            var bits = g.rows[r], run = -1;
+            for (var c = 0; c <= g.w; c++) {
+              var on = c < g.w && ((bits >> (g.w - 1 - c)) & 1);
+              if (on && run < 0) run = c;
+              else if (!on && run >= 0) { ctx.fillRect(cx + run, y + r, c - run, 1); run = -1; }
+            }
+          }
+        }
+        cx += (g ? g.w : font.space) + 1;
+      }
+    }
+    function textC(ctx, font, s, cx, y, col, shadow) { text(ctx, font, s, Math.floor(cx - measure(font, s) / 2), y, col, shadow); }
+    function wrap(font, s, maxW) {
+      var out = [];
+      String(s).split('\n').forEach(function (para) {
+        var words = para.split(/\s+/).filter(Boolean), line = '';
+        words.forEach(function (w) {
+          while (measure(font, w) > maxW && w.length > 1) {   // hard-break very long words (urls)
+            var cut = w.length - 1;
+            while (cut > 1 && measure(font, w.slice(0, cut)) > maxW) cut--;
+            if (line) { out.push(line); line = ''; }
+            out.push(w.slice(0, cut)); w = w.slice(cut);
+          }
+          var t = line ? line + ' ' + w : w;
+          if (measure(font, t) <= maxW) line = t; else { if (line) out.push(line); line = w; }
+        });
+        if (line) out.push(line);
+      });
+      return out;
+    }
+    function sprite(ctx, rows, cols, x, y) {
+      for (var r = 0; r < rows.length; r++)
+        for (var c = 0; c < rows[r].length; c++) {
+          var col = cols[rows[r].charAt(c)];
+          if (col) rect(ctx, x + c, y + r, 1, 1, col);
+        }
+    }
+    function beginGrid(c, ctx, g) {
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.imageSmoothingEnabled = false;
+      ctx.fillStyle = C.ink; ctx.fillRect(0, 0, c.width, c.height);
+      ctx.setTransform(g.z, 0, 0, g.z, g.ox, g.oy);
+    }
+
+    // ------------------------------------------------------------------------------------------------
+    // Loading screen / error panel (same canvas)
+    var BAR_W = 128, BAR_H = 10, SEGS = 25;
+    var buttons = [], pressedBtn = -1, lastKey = '', lastGrid = null;
+
+    function drawLogo(ctx, x, y) {
+      if (logo.complete && logo.naturalWidth) ctx.drawImage(logo, x, y);
+    }
+    function drawBar(ctx, x, y, p, t) {
+      rect(ctx, x + 1, y, BAR_W - 2, 1, C.dslate); rect(ctx, x + 1, y + BAR_H - 1, BAR_W - 2, 1, C.dslate);
+      rect(ctx, x, y + 1, 1, BAR_H - 2, C.dslate); rect(ctx, x + BAR_W - 1, y + 1, 1, BAR_H - 2, C.dslate);
+      rect(ctx, x + 1, y + 1, BAR_W - 2, BAR_H - 2, C.ink);
+      var done = p >= 1, filled = p * SEGS, full = done ? SEGS : Math.floor(filled);
+      var blink = Math.floor(t * 6) % 2 === 0;
+      for (var i = 0; i < SEGS; i++) {
+        var sx = x + 2 + i * 5, sy = y + 2;
+        if (done) { rect(ctx, sx, sy, 4, 6, C.yellow); rect(ctx, sx, sy, 4, 1, C.white); rect(ctx, sx, sy + 5, 4, 1, C.amber); }
+        else if (i < full) { rect(ctx, sx, sy, 4, 6, C.blue); rect(ctx, sx, sy, 4, 1, C.cyan); rect(ctx, sx, sy + 5, 4, 1, C.navy); }
+        else if (i === full) {
+          rect(ctx, sx, sy, 4, 6, blink ? C.yellow : C.night);
+          if (blink) rect(ctx, sx, sy + 5, 4, 1, C.amber);
+        }
+        else rect(ctx, sx, sy, 4, 6, C.night);
+      }
+      return full;
+    }
+
+    function loadingKey(g, t) {
+      var p = shown, bob = Math.round(Math.sin(t * 2.4));
+      var bounce = Math.round(Math.abs(Math.sin(t * 5)) * 12);
+      return [g.vw, g.vh, g.z, Math.floor(p * SEGS), Math.floor(p * 100), Math.floor(t * 6) % 2, Math.floor(t * 3) % 4,
+              bob, bounce, stallText()].join('|');
+    }
+    function stallText() {
+      if (loaderState !== 'loading' || shown >= 0.9) return '';
+      if (navigator.onLine === false) return "YOU'RE OFFLINE";
+      return now() - lastProgressAt > 15000 ? 'SLOW CONNECTION...' : '';
+    }
+
+    function drawLoading(ctx, g, t) {
+      var vw = g.vw, vh = g.vh, cx = vw / 2;
+      var cy = Math.floor(vh * 0.44);
+      var bob = Math.round(Math.sin(t * 2.4));
+      drawLogo(ctx, (vw - 136) / 2, cy - 70 + bob);
+
+      var bx = (vw - BAR_W) / 2, by = cy + 30;
+      var head = drawBar(ctx, bx, by, shown, t);
+      if (loaderState === 'loading') {
+        var seg = Math.min(head, SEGS - 1);
+        var bounce = Math.round(Math.abs(Math.sin(t * 5)) * 12);
+        sprite(ctx, BALL, BALL_COL, bx + 1 + seg * 5, by - 7 - bounce);
+      }
+
+      var starting = shown >= 0.9 || loaderState === 'done';
+      var word = starting ? 'STARTING' : 'LOADING';
+      var full = word + '...', dots = loaderState === 'done' ? 3 : Math.floor(t * 3) % 4;
+      text(ctx, BIG, word + '...'.slice(0, dots), Math.floor(cx - measure(BIG, full) / 2), by + BAR_H + 8, C.white, C.dslate);
+      textC(ctx, TINY, Math.floor(shown * 100) + '%', cx, by + BAR_H + 22, C.yellow, null);
+      var stall = stallText();
+      if (stall) textC(ctx, TINY, stall, cx, by + BAR_H + 33, C.gray, null);
+
+      // footer: version, and on iOS Safari (not installed yet) how to install
+      var y = vh - 9;
+      textC(ctx, TINY, 'V' + VERSION, cx, y, C.dslate, null);
+      if (isIOS && !standalone) {
+        var lines = wrap(TINY, "FOR FULL SCREEN: TAP SHARE ↑\nTHEN 'ADD TO HOME SCREEN'", vw - 24);
+        for (var i = lines.length - 1; i >= 0; i--) { y -= 8; textC(ctx, TINY, lines[i], cx, y, C.gray, null); }
+      }
+    }
+
+    function drawButton(ctx, b, pressed) {
+      var x = b.x, y = b.y + (pressed ? 1 : 0), w = b.w, h = b.h - (pressed ? 1 : 0);
+      var st = b.style === 'blue' ? [C.blue, C.cyan, C.navy] : [C.slate, C.gray, C.dslate];
+      rect(ctx, x + 1, y, w - 2, h, C.ink); rect(ctx, x, y + 1, w, h - 2, C.ink);
+      rect(ctx, x + 1, y + 1, w - 2, h - 2, st[0]);
+      rect(ctx, x + 2, y + 1, w - 4, 1, st[1]);
+      if (!pressed) rect(ctx, x + 1, y + h - 3, w - 2, 2, st[2]);
+      textC(ctx, BIG, b.label, x + w / 2, y + 4, C.white, C.ink);
+    }
+
+    function drawError(ctx, g) {
+      var vw = g.vw, vh = g.vh, cx = vw / 2;
+      var pw = Math.min(vw - 16, 196) & ~1, inner = pw - 16;
+      var title = wrap(BIG, err.title, inner), body = wrap(BIG, err.body, inner);
+      var detail = err.detail ? wrap(TINY, err.detail, inner).slice(0, 8) : [];
+      var bh = 17;
+      var ph = 9 + title.length * 9 + 5 + body.length * 9 + (detail.length ? 4 + detail.length * 7 : 0) + 9 + bh + 9;
+      var logoRoom = vh - ph >= 120;
+      var py = Math.max(6, Math.floor((vh - ph) / 2) + (logoRoom ? 36 : 0));
+      var px = (vw - pw) / 2;
+      if (logoRoom) drawLogo(ctx, (vw - 136) / 2, py - 92);
+
+      rect(ctx, px + 1, py, pw - 2, ph, C.dslate); rect(ctx, px, py + 1, pw, ph - 2, C.dslate);
+      rect(ctx, px + 1, py + 1, pw - 2, ph - 2, C.night);
+      rect(ctx, px + 2, py + 1, pw - 4, 1, C.slate);
+
+      var y = py + 9;
+      title.forEach(function (l) { textC(ctx, BIG, l, cx, y, C.red, C.ink); y += 9; });
+      y += 5;
+      body.forEach(function (l) { textC(ctx, BIG, l, cx, y, C.white, null); y += 9; });
+      if (detail.length) { y += 4; detail.forEach(function (l) { text(ctx, TINY, l, px + 8, y, C.gray, null); y += 7; }); }
+      y += 9 - 2;
+
+      var labels = err.fatal ? [['RELOAD', 'blue', 'reload']] : [['CONTINUE', 'slate', 'continue'], ['RELOAD', 'blue', 'reload']];
+      var widths = labels.map(function (l) { return measure(BIG, l[0]) + 16; });
+      var total = widths.reduce(function (a, b) { return a + b; }, 0) + (labels.length - 1) * 6;
+      var bx = Math.floor(cx - total / 2);
+      buttons = labels.map(function (l, i) {
+        var b = { label: l[0], style: l[1], action: l[2], x: bx, y: y, w: widths[i], h: bh };
+        bx += widths[i] + 6;
+        return b;
+      });
+      buttons.forEach(function (b, i) { drawButton(ctx, b, i === pressedBtn); });
+    }
+
+    function drawLoader(t) {
+      if (loaderState === 'hidden') return;
+      var g = grid(lc.width, lc.height, 216, 384);
+      var key = loaderState === 'error' ? 'err|' + g.vw + '|' + g.vh + '|' + g.z + '|' + pressedBtn : loadingKey(g, t);
+      if (!dirty && key === lastKey) return;
+      dirty = false; lastKey = key; lastGrid = g;
+      beginGrid(lc, lctx, g);
+      if (loaderState === 'error' && err) drawError(lctx, g); else drawLoading(lctx, g, t);
+    }
+
+    // Button input on the error panel
+    function toVirtual(e) {
+      var r = lc.getBoundingClientRect(), g = lastGrid;
+      if (!g || !r.width) return null;
+      var sx = lc.width / r.width, sy = lc.height / r.height;
+      return { x: ((e.clientX - r.left) * sx - g.ox) / g.z, y: ((e.clientY - r.top) * sy - g.oy) / g.z };
+    }
+    function hit(e) {
+      var p = toVirtual(e);
+      if (!p) return -1;
+      for (var i = 0; i < buttons.length; i++) {
+        var b = buttons[i];
+        if (p.x >= b.x - 3 && p.x < b.x + b.w + 3 && p.y >= b.y - 4 && p.y < b.y + b.h + 4) return i;
+      }
+      return -1;
+    }
+    lc.addEventListener('pointerdown', function (e) {
+      if (loaderState !== 'error') return;
+      pressedBtn = hit(e); dirty = true; kick();
+    });
+    lc.addEventListener('pointerup', function (e) {
+      if (loaderState !== 'error') return;
+      var i = hit(e), was = pressedBtn;
+      pressedBtn = -1; dirty = true; kick();
+      if (i >= 0 && i === was) buttonAction(buttons[i].action);
+    });
+    lc.addEventListener('pointercancel', function () { pressedBtn = -1; dirty = true; kick(); });
+    lc.addEventListener('touchstart', function (e) { if (e.cancelable) e.preventDefault(); }, nonPassive);
+
+    function buttonAction(action) {
+      if (action === 'reload') { location.reload(); return; }
+      if (action === 'continue') {
+        err = null; buttons = [];
+        if (gameStarted) hideLoader(); else { loaderState = 'loading'; dirty = true; kick(); }
+      }
+    }
+
+    function showLoaderCanvas() {
+      lc.classList.remove('gone', 'fade');
+      var r = game.getBoundingClientRect();
+      sizeCanvas(lc, r.width, r.height, window.devicePixelRatio || 1);
+      dirty = true;
+    }
+    function hideLoader() {
+      loaderState = 'hidden';
+      lc.classList.add('fade');
+      setTimeout(function () {
+        if (loaderState === 'hidden') { lc.classList.add('gone'); lc.width = lc.height = 1; }   // free the backing store
+      }, 400);
+    }
+
+    // ------------------------------------------------------------------------------------------------
+    // Rotate overlay
+    var rotateDirty = true, lastRotateKey = '';
+    function phone(ctx, x, y, portrait, lit, bob) {
+      var w = portrait ? 15 : 25, h = portrait ? 25 : 15;
+      var edge = lit ? C.lgray : C.dslate, screen = lit ? C.blue : C.night, hi = lit ? C.cyan : C.dslate;
+      rect(ctx, x + 1, y, w - 2, h, edge); rect(ctx, x, y + 1, w, h - 2, edge);
+      rect(ctx, x + 1, y + 1, w - 2, h - 2, C.ink);
+      if (portrait) {
+        rect(ctx, x + 2, y + 3, w - 4, h - 6, screen); rect(ctx, x + 2, y + 3, w - 4, 1, hi);
+        rect(ctx, x + 6, y + 1, 3, 1, C.slate);
+        if (lit) sprite(ctx, BALL, BALL_COL, x + 4, y + 9 + bob);
+      } else {
+        rect(ctx, x + 3, y + 2, w - 6, h - 4, screen); rect(ctx, x + 3, y + 2, w - 6, 1, hi);
+        rect(ctx, x + 1, y + 6, 1, 3, C.slate);
+      }
+    }
+    function drawRotate(t) {
+      if (!root.classList.contains('landscape')) return false;
+      var g = grid(rc.width, rc.height, 200, 110);
+      var bob = Math.round(Math.sin(t * 3)) , arrowOn = Math.floor(t * 2) % 2 === 0;
+      var key = [g.vw, g.vh, g.z, bob, arrowOn].join('|');
+      if (!rotateDirty && key === lastRotateKey) return true;
+      rotateDirty = false; lastRotateKey = key;
+      beginGrid(rc, rctx, g);
+      var cx = g.vw / 2, cy = Math.floor(g.vh / 2);
+      var rowW = 25 + 8 + 5 + 8 + 15, x0 = Math.floor(cx - rowW / 2), top = cy - 27;   // block is 54 px tall
+      phone(rctx, x0, top + 5, false, false, 0);
+      text(rctx, BIG, '→', x0 + 33, top + 9, arrowOn ? C.yellow : C.amber, null);
+      phone(rctx, x0 + 46, top + bob, true, true, 0);
+      textC(rctx, BIG, 'ROTATE YOUR PHONE', cx, top + 36, C.white, C.dslate);
+      textC(rctx, TINY, 'DROP SHOP PLAYS IN PORTRAIT', cx, top + 49, C.gray, null);
+      return true;
+    }
+
+    // ------------------------------------------------------------------------------------------------
+    // One rAF loop for both overlays; it stops by itself when neither is visible.
+    var looping = false, lastT = 0;
+    function kick() { if (!looping) { looping = true; requestAnimationFrame(frame); } }
+    function frame(ts) {
+      var t = ts / 1000, dt = lastT ? Math.min(0.1, t - lastT) : 0;
+      lastT = t;
+      if (shown < progress) shown = Math.min(progress, shown + Math.max(0.004, (progress - shown) * Math.min(1, dt * 7)));
+      var busy = false;
+      if (loaderState !== 'hidden') { drawLoader(t); busy = true; }
+      if (drawRotate(t)) busy = true;
+      if (busy) requestAnimationFrame(frame); else { looping = false; lastT = 0; }
+    }
+
+    // ------------------------------------------------------------------------------------------------
+    // Errors: readable pixel panel instead of alert()
+    var netTrouble = false;
+    function classify(msg) {
+      var m = String(msg || '');
+      if (/does not support WebGL\.|WebGL is not supported|no webgl/i.test(m) && !/WebGL 2/i.test(m))
+        return { title: 'NO WEBGL', body: "THIS BROWSER CAN'T DRAW THE GAME. TRY SAFARI OR CHROME.", fatal: true };
+      if (/WebGL 2|WebAssembly|multithreading/i.test(m) && /support/i.test(m))
+        return { title: 'UPDATE NEEDED', body: 'DROP SHOP NEEDS A NEWER BROWSER. UPDATE IOS (OR YOUR BROWSER) AND TRY AGAIN.', fatal: true };
+      if (/Cannot enlarge memory|out of memory|could not allocate|Invalid array buffer length|Invalid typed array length|Array buffer allocation failed/i.test(m))
+        return { title: 'OUT OF MEMORY', body: 'CLOSE SOME OTHER APPS OR TABS, THEN TRY AGAIN.', fatal: true };
+      if (netTrouble || /Failed to download|Unable to load file|Unable to parse|NetworkError|Load failed|Failed to fetch|network/i.test(m))
+        return { title: "CAN'T REACH THE SHOP", body: navigator.onLine === false ? "YOU'RE OFFLINE. CONNECT ONCE SO THE GAME CAN INSTALL, THEN IT PLAYS OFFLINE." : 'CHECK YOUR CONNECTION AND TRY AGAIN.', fatal: true };
+      return { title: 'SOMETHING BROKE', body: 'TAP RELOAD TO START AGAIN.', fatal: true };
+    }
+    function plain(msg) {
+      return String(msg || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 360);
+    }
+    function showError(info, detail) {
+      if (reloadingForUpdate) return;           // an update reload is already on its way
+      if (err && err.fatal) return;             // keep the first fatal error
+      err = { title: info.title, body: info.body, detail: plain(detail), fatal: info.fatal !== false };
+      loaderState = 'error'; pressedBtn = -1;
+      showLoaderCanvas(); kick();
+      a11y.textContent = err.title + '. ' + err.body;
+    }
+    function onUnityBanner(msg, type) {
+      if (type === 'error') { console.error(msg); showError(classify(msg), msg); }
+      else if (type === 'warning') console.warn(msg);
+      else console.log(msg);
+    }
+    // Uncaught errors while the game runs (startup errors reject createUnityInstance instead).
+    function onUnityRuntimeError(message, filename, lineno) {
+      var m = String(message || '');
+      if (/ResizeObserver loop|^Script error\.?$/i.test(m)) return true;
+      if (/fullscreen error/i.test(m)) return true;
+      console.error('[Drop Shop] runtime error', message, filename, lineno);
+      var info = classify(m);
+      if (info.title === 'SOMETHING BROKE') {
+        // a WASM abort is fatal; anything else might be survivable
+        info.fatal = /RuntimeError|abort\(|unreachable|DISABLE_EXCEPTION_CATCHING|null function|memory access out of bounds/i.test(m);
+        if (!info.fatal) info.body = 'TAP CONTINUE TO KEEP PLAYING, OR RELOAD IF THE GAME STOPPED.';
+      }
+      showError(info, m);
+      return true;   // handled: no alert()
+    }
+    canvas.addEventListener('webglcontextlost', function () {
+      showError({ title: 'GRAPHICS RESET', body: 'THE GAME LOST ITS SCREEN. TAP RELOAD TO KEEP PLAYING.', fatal: true }, 'webglcontextlost');
+    }, false);
+
+    // Watch the network while loading so failed downloads read as "connection" problems.
+    var origFetch = window.fetch;
+    if (origFetch) {
+      window.fetch = function () {
+        return origFetch.apply(window, arguments).then(function (res) {
+          if (!gameStarted && res && res.status >= 400) netTrouble = true;
+          return res;
+        }, function (e) {
+          if (!gameStarted) netTrouble = true;
+          throw e;
+        });
+      };
+    }
+
+    // ------------------------------------------------------------------------------------------------
+    // Page lifecycle -> game (contract: GameObject "WebBridge", OnPageHidden / OnPageVisible, no args)
+    var bridgeHidden = false;
+    function sendBridge(method) {
+      if (!unityInstance) return false;
+      try { unityInstance.SendMessage('WebBridge', method); return true; } catch (e) { console.warn('[Drop Shop] SendMessage failed', e); return false; }
+    }
+    function pageHidden() {
+      if (bridgeHidden) return;
+      if (sendBridge('OnPageHidden')) bridgeHidden = true;
+    }
+    function pageVisible() {
+      if (!bridgeHidden) return;
+      bridgeHidden = false;
+      sendBridge('OnPageVisible');
+    }
+    doc.addEventListener('visibilitychange', function () {
+      if (doc.visibilityState === 'hidden') pageHidden();
+      else { pageVisible(); relayoutSoon(); checkForUpdate(); }
+    });
+    window.addEventListener('pagehide', pageHidden);
+    window.addEventListener('pageshow', function () {
+      if (doc.visibilityState !== 'hidden') { pageVisible(); relayoutSoon(); }
+    });
+
+    // ------------------------------------------------------------------------------------------------
+    // Service worker (offline + updates). The page never reloads mid-game: a new version is activated
+    // (and the page reloaded once) only while the loading screen is up, otherwise on the next launch.
+    // (off where the hosting site says so: DropShopHost.serviceWorker = false)
+    var SW = HOST.serviceWorker !== false && ('serviceWorker' in navigator) && window.isSecureContext !== false ? navigator.serviceWorker : null;
+    var swReg = null, updateRequested = false, reloadingForUpdate = false, lastUpdateCheck = 0;
+    var RELOAD_KEY = 'dropshop.swReloadAt';
+
+    function recentlyReloaded() {
+      try { return Date.now() - (+sessionStorage.getItem(RELOAD_KEY) || 0) < 30000; } catch (e) { return false; }
+    }
+    function canUpdateNow() { return !gameStarted && !recentlyReloaded(); }
+    function promote(worker) {
+      if (!worker || !SW.controller || !canUpdateNow()) return false;
+      updateRequested = true;
+      worker.postMessage({ type: 'SKIP_WAITING' });
+      return true;
+    }
+    function track(worker) {
+      if (!worker) return;
+      worker.addEventListener('statechange', function () { if (worker.state === 'installed') promote(worker); });
+    }
+    function watch(reg) {
+      if (!reg || reg === swReg) return;
+      swReg = reg;
+      if (reg.waiting) promote(reg.waiting);
+      track(reg.installing);   // an update may already be downloading
+      reg.addEventListener('updatefound', function () { track(reg.installing); });
+    }
+    if (SW) {
+      SW.addEventListener('controllerchange', function () {
+        // first install claiming the page, or someone else's update: nothing to do
+        if (!updateRequested || reloadingForUpdate || gameStarted) return;
+        reloadingForUpdate = true;
+        try { sessionStorage.setItem(RELOAD_KEY, String(Date.now())); } catch (e) {}
+        location.reload();
+      });
+    }
+    function registerSW() {
+      if (!SW || !STAMPED) {
+        if (SW && !STAMPED) console.warn('[Drop Shop] build is not stamped (__BUILD_' + 'STAMP__ not replaced): service worker disabled');
+        return;
+      }
+      SW.register('ServiceWorker.js', { scope: './', updateViaCache: 'none' }).then(watch, function (e) {
+        console.warn('[Drop Shop] service worker registration failed', e);
+      });
+    }
+    function checkForUpdate() {
+      if (!swReg || now() - lastUpdateCheck < 10 * 60 * 1000) return;
+      lastUpdateCheck = now();
+      try { var p = swReg.update(); if (p && p.catch) p.catch(noop); } catch (e) {}
+    }
+
+    // ------------------------------------------------------------------------------------------------
+    // iOS launch image for the home-screen app (generated once, in Safari, before "Add to Home Screen").
+    // The logo is placed where the loading screen will draw it: inside the standalone safe area
+    // (status bar / notch inset by screen height in pt, 34 pt home indicator).
+    var TOP_INSET = { 812: 44, 844: 47, 852: 59, 874: 62, 896: 48, 926: 47, 932: 59, 956: 62 };
+    function makeLaunchImage() {
+      if (!isIOS || standalone || !logo.naturalWidth) return;
+      try {
+        var dpr = window.devicePixelRatio || 1;
+        var sw = Math.min(screen.width, screen.height), sh = Math.max(screen.width, screen.height);
+        var top = TOP_INSET[sh] || (sh >= 812 ? 47 : 20), bottom = sh >= 812 ? 34 : 0;
+        var c = doc.createElement('canvas');
+        c.width = Math.round(sw * dpr); c.height = Math.round(sh * dpr);
+        var ctx = c.getContext('2d');
+        var g = grid(c.width, Math.round((sh - top - bottom) * dpr), 216, 384);
+        g.oy += Math.round(top * dpr);
+        beginGrid(c, ctx, g);
+        drawLogo(ctx, (g.vw - 136) / 2, Math.floor(g.vh * 0.44) - 70);
+        var link = doc.createElement('link');
+        link.rel = 'apple-touch-startup-image';
+        link.href = c.toDataURL('image/png');
+        doc.head.appendChild(link);
+        c.width = c.height = 1;
+      } catch (e) { /* optional */ }
+    }
+
+    // ------------------------------------------------------------------------------------------------
+    // Boot
+    function onProgress(p) {
+      if (p > progress) { progress = Math.min(1, p); lastProgressAt = now(); }
+      kick();
+    }
+    function onReady(instance) {
+      unityInstance = instance;
+      window.unityInstance = instance;   // handy from the Safari Web Inspector console
+      gameStarted = true;
+      netTrouble = false;
+      if (origFetch) window.fetch = origFetch;
+      progress = 1; shown = 1; loaderState = 'done'; dirty = true; kick();
+      a11y.textContent = 'Drop Shop is ready';
+      if (doc.visibilityState === 'hidden') pageHidden();
+      setTimeout(function () { if (loaderState === 'done') hideLoader(); }, 260);
+      registerSW();
+      try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(noop); } catch (e) {}
+      try { if (screen.orientation && screen.orientation.lock) screen.orientation.lock('portrait').catch(noop); } catch (e) {}
+      setTimeout(makeLaunchImage, 1500);
+    }
+    function onFail(message) {
+      console.error('[Drop Shop] startup failed', message);
+      showError(classify(message), message);
+    }
+    function startUnity() {
+      if (startUnity.done || reloadingForUpdate) return;
+      startUnity.done = true;
+      var script = doc.createElement('script');
+      script.src = loaderUrl;
+      script.onload = function () {
+        if (typeof createUnityInstance !== 'function') { netTrouble = true; onFail('Unable to load file ' + loaderUrl); return; }
+        createUnityInstance(canvas, config, onProgress).then(onReady).catch(onFail);
+      };
+      script.onerror = function () { netTrouble = true; onFail('Unable to load file ' + loaderUrl); };
+      doc.body.appendChild(script);
+    }
+    function boot() {
+      layout();
+      kick();
+      if (!SW || !STAMPED) { startUnity(); return; }
+      // Returning visitor with a new version already installed and waiting: switch to it before
+      // loading anything (controllerchange reloads the page). Never block the game on the SW API for long.
+      var decided = false;
+      var safety = setTimeout(function () { decided = true; startUnity(); }, 1500);
+      SW.getRegistration('./').then(function (reg) {
+        clearTimeout(safety);
+        if (reg) watch(reg);
+        if (decided) return;
+        decided = true;
+        if (updateRequested) setTimeout(startUnity, 3000); else startUnity();
+      }, function () {
+        clearTimeout(safety);
+        if (!decided) { decided = true; startUnity(); }
+      });
+    }
+    boot();
+  })();
+  </script>
+</body>
+</html>
