@@ -1,0 +1,13 @@
+{
+"companyName": "Parsec Productions",
+"productName": "Slender",
+"dataUrl": "Build.data.bin",
+"asmCodeUrl": "Build.asm.code.bin",
+"asmMemoryUrl": "Build.asm.memory.bin",
+"asmFrameworkUrl": "Build.asm.framework.bin",
+"TOTAL_MEMORY": 268435456,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#000000"
+}
