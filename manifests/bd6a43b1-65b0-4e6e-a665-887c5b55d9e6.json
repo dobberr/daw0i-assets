@@ -1,0 +1,52 @@
+{
+  "id": "bd6a43b1-65b0-4e6e-a665-887c5b55d9e6",
+  "version": "1",
+  "totalBytes": 43954773,
+  "files": [
+    {
+      "path": "html/bd6a43b1-65b0-4e6e-a665-887c5b55d9e6/1/index.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/bd6a43b1-65b0-4e6e-a665-887c5b55d9e6/1/index.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/bd6a43b1-65b0-4e6e-a665-887c5b55d9e6/1/index.html",
+      "size": 9507,
+      "sha256": "893264b0ba243edf0da89ae5a9d686e434cc835fcb9704c6f613b91ac2f37d55"
+    },
+    {
+      "path": "html/bd6a43b1-65b0-4e6e-a665-887c5b55d9e6/1/index.icon.png",
+      "size": 2306,
+      "sha256": "96a8d315c636a4544deeb3a3f2a1e9e4a2c208a57ccdd0e6a39d086484f039b6"
+    },
+    {
+      "path": "html/bd6a43b1-65b0-4e6e-a665-887c5b55d9e6/1/index.js",
+      "size": 305185,
+      "sha256": "8a7c7d57f7da69bb71da9de302480b87e4c7ecb467ce643665b4a288683cd18f"
+    },
+    {
+      "path": "html/bd6a43b1-65b0-4e6e-a665-887c5b55d9e6/1/index.pck",
+      "size": 5544944,
+      "sha256": "a24aea8d3355518ce87df7cf2c89261cb05816acf8d080c2b895a989cc6bfa77"
+    },
+    {
+      "path": "html/bd6a43b1-65b0-4e6e-a665-887c5b55d9e6/1/index.png",
+      "size": 48280,
+      "sha256": "96f0a8d60738e1bbd81c91dd0b0117aedffed38f4c6df4440d891d427b2b9dfd"
+    },
+    {
+      "path": "html/bd6a43b1-65b0-4e6e-a665-887c5b55d9e6/1/index.wasm.part1",
+      "size": 19922944,
+      "sha256": "a928924fbecabe596bbc4ad89c39599e677981d2c5457011db9c0df5952a163c"
+    },
+    {
+      "path": "html/bd6a43b1-65b0-4e6e-a665-887c5b55d9e6/1/index.wasm.part2",
+      "size": 18111336,
+      "sha256": "937aa1ac3689ea06f50749cf77c48aae380306014218d7fa3f607e59b5a0c34a"
+    }
+  ]
+}

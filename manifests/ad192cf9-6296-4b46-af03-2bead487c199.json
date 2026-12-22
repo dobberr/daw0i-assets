@@ -1,0 +1,56 @@
+{
+  "id": "ad192cf9-6296-4b46-af03-2bead487c199",
+  "version": "1",
+  "totalBytes": 70364458,
+  "files": [
+    {
+      "path": "html/ad192cf9-6296-4b46-af03-2bead487c199/1/Build/CustomerSupportPort.data",
+      "size": 34517226,
+      "sha256": "848742b441a1d56938996b8b67809c82d829395ea3a882ee5551be45f3d88f38",
+      "chunks": [
+        {
+          "path": "html/ad192cf9-6296-4b46-af03-2bead487c199/1/Build/CustomerSupportPort.data.part000",
+          "size": 20971520,
+          "sha256": "876e2b763004a642e1f78be10f0edc830335cdde303c8d9c8e046b18e84de0cf"
+        },
+        {
+          "path": "html/ad192cf9-6296-4b46-af03-2bead487c199/1/Build/CustomerSupportPort.data.part001",
+          "size": 13545706,
+          "sha256": "24364d114133627892b9fed510e84f70714f81183c429d4ef880067c1973740d"
+        }
+      ]
+    },
+    {
+      "path": "html/ad192cf9-6296-4b46-af03-2bead487c199/1/Build/CustomerSupportPort.framework.js",
+      "size": 401945,
+      "sha256": "4d15143e2130b08b66def533f4e635aea4d0d3657efb351c9b94cd298243249e"
+    },
+    {
+      "path": "html/ad192cf9-6296-4b46-af03-2bead487c199/1/Build/CustomerSupportPort.loader.js",
+      "size": 26416,
+      "sha256": "865f12ae35e42d988573e64ae6bb852ef08d94700c36a6f3a37284062c7e6d3e"
+    },
+    {
+      "path": "html/ad192cf9-6296-4b46-af03-2bead487c199/1/Build/CustomerSupportPort.wasm",
+      "size": 35416905,
+      "sha256": "4e9774b706c7ee6d839e9b91367c9d98e4c8ceb444d7204641ca4fcba1f3dcdb",
+      "chunks": [
+        {
+          "path": "html/ad192cf9-6296-4b46-af03-2bead487c199/1/Build/CustomerSupportPort.wasm.part000",
+          "size": 20971520,
+          "sha256": "46daeccfdfb3143d410741724a99d0f5bd2ba063f69aad12e05a03df8f8958fd"
+        },
+        {
+          "path": "html/ad192cf9-6296-4b46-af03-2bead487c199/1/Build/CustomerSupportPort.wasm.part001",
+          "size": 14445385,
+          "sha256": "e8be406fd77ac7a1c9a301ddf3849f8a87c63af92be9cd77223cecc03017821f"
+        }
+      ]
+    },
+    {
+      "path": "html/ad192cf9-6296-4b46-af03-2bead487c199/1/index.html",
+      "size": 1966,
+      "sha256": "4e92474a2461bbfc30b313ddd86cde6aaffbaafb5a9651555879cd70520e230c"
+    }
+  ]
+}

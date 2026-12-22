@@ -1,0 +1,62 @@
+{
+  "id": "91c42003-fb27-4e0e-80a9-f75cfbf46ecc",
+  "version": "1.0",
+  "totalBytes": 20322556,
+  "files": [
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/Build/BitLife.data.unityweb",
+      "size": 14311375,
+      "sha256": "836990e2ba3677c3cad34135b85185c60f4615a5c2cbf16f5e667de9e14e3bf5"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/Build/BitLife.json",
+      "size": 516,
+      "sha256": "eec7fd62f607708bf3f86331054da55bb77aea75b1b7043c3bab45a79f2b142a"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/Build/BitLife.wasm.code.unityweb",
+      "size": 5599663,
+      "sha256": "a3db95ed62e59f379742429e7a4dbd7ce3fbd3c5d4775967f6cc9fb50393b645"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/Build/BitLife.wasm.framework.unityweb",
+      "size": 75773,
+      "sha256": "5d004d98721084de6e4420adf2a04f30537910a9445dd10567f331d9b54ea3be"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/Build/UnityLoader.js",
+      "size": 213987,
+      "sha256": "5b5646e87a4b360060820431ad56ecd7a7de37e110a43fe2894789c34ed70b9a"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/TemplateData/UnityProgress.js",
+      "size": 1167,
+      "sha256": "760e8236a9ed7c1db5f57c728705189e4c60606ab2a0811009f2a3bb8886f64b"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/TemplateData/progressEmpty.Dark.png",
+      "size": 113,
+      "sha256": "f4d520773ff94cde773f49340d5255279e5899386a6f6e8751ae0e5094dcccc7"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/TemplateData/progressFull.Dark.png",
+      "size": 75,
+      "sha256": "ab7536a847e6859fbc4a05040281a5dbcc15565d30f457e04ec8150062362276"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/index.html",
+      "size": 6202,
+      "sha256": "95878677bdc1a59c2de1a39fe0920a0bc7b90fc3f1dd28737b76edd1e4940ab5"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/logo.png",
+      "size": 44363,
+      "sha256": "3774d8367b7b64904f63189bbdcada45a5bf0fe0ba52b2ce511a9e0c899a5527"
+    },
+    {
+      "path": "html/91c42003-fb27-4e0e-80a9-f75cfbf46ecc/1.0/splash.png",
+      "size": 69322,
+      "sha256": "bbd8c464b0b20b545994a3af491a41e76fe8882479ed76e9a2e1fc3d36294bea"
+    }
+  ]
+}

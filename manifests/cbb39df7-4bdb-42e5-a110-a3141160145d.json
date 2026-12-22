@@ -1,0 +1,81 @@
+{
+  "id": "cbb39df7-4bdb-42e5-a110-a3141160145d",
+  "version": "1",
+  "totalBytes": 50529012,
+  "files": [
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/Build/10MinutesTillDawnWebGL.data.unityweb",
+      "size": 27343110,
+      "sha256": "bfa18bfdc2c283b79ddfbb8e08305b476617fe6e01648865063c937ca855afbd",
+      "chunks": [
+        {
+          "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/Build/10MinutesTillDawnWebGL.data.unityweb.part000",
+          "size": 20971520,
+          "sha256": "7d5c82b27f03a8655d685d7423b2ecd2a95abc9fdf699a927d13592cbc1fa281"
+        },
+        {
+          "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/Build/10MinutesTillDawnWebGL.data.unityweb.part001",
+          "size": 6371590,
+          "sha256": "015ab4fd45e656e21ed7aec23064ec0612783357c37e46a95a1972d98146752e"
+        }
+      ]
+    },
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/Build/10MinutesTillDawnWebGL.json",
+      "size": 578,
+      "sha256": "05cf84578fd5c135af7f0fdc636c3caeb21134c3f7ca50cf468022b0bdc9f756"
+    },
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/Build/10MinutesTillDawnWebGL.wasm.code.unityweb",
+      "size": 22479428,
+      "sha256": "81c2e5e5fe393a6b36549bd548bf5f5f9f7b1d01f59360be4107371960bba044",
+      "chunks": [
+        {
+          "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/Build/10MinutesTillDawnWebGL.wasm.code.unityweb.part000",
+          "size": 20971520,
+          "sha256": "b0c663fdfbe578b00c7cddb00423d6d9a602c2fe811ede6fff8e4a686398de09"
+        },
+        {
+          "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/Build/10MinutesTillDawnWebGL.wasm.code.unityweb.part001",
+          "size": 1507908,
+          "sha256": "edb9b85db702f6ce0208af78477f0e3e74dee386bac271c9b823f71716de7ce3"
+        }
+      ]
+    },
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/Build/10MinutesTillDawnWebGL.wasm.framework.unityweb",
+      "size": 498105,
+      "sha256": "0fc49d72a64ba83c07f90fc1052664e1b82eab91ea3d11369af6c696579bce5e"
+    },
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/Build/UnityLoader.js",
+      "size": 159436,
+      "sha256": "832dda725022a8f51703b96b182277e9cb7b5345bcd236d21f31007c6edb6fc1"
+    },
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/background.png",
+      "size": 9410,
+      "sha256": "e0f3326f45183599bb5141113460899d9062e592e2eb9dd7f141aeb6a21ff200"
+    },
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/icon.png",
+      "size": 2451,
+      "sha256": "7e6ae4346d3da00f9562e8f4cb15f6d2ff5968ca4fece8a4d434b09bb2d21708"
+    },
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/index.html",
+      "size": 2366,
+      "sha256": "40f6d16254dc5cf184c957cfe3a69f8d65ac2ff677119b68a6b47cd47a380930"
+    },
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/media.png",
+      "size": 14782,
+      "sha256": "5b516f6480b3a259d9eb3f46bdcaefac79b9af5599a9e28f44129a4aa4ce41e0"
+    },
+    {
+      "path": "html/cbb39df7-4bdb-42e5-a110-a3141160145d/1/splash.png",
+      "size": 19346,
+      "sha256": "75de2bbe730d0da1cfee2196d4f21d5ce6840a6b4c30a4b76819c42fb92e29d9"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "883557ab-0de8-4231-bdf5-748e353b8fb5",
+  "version": "1",
+  "totalBytes": 64594934,
+  "files": [
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/Build/b70.data.unityweb.part000",
+      "size": 19000000,
+      "sha256": "22f1a2ea78f4f83e48e74dea505c566d7ecff01b2fa3d42693d6f7afe2dfc388"
+    },
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/Build/b70.data.unityweb.part001",
+      "size": 19000000,
+      "sha256": "aeb1b27ff800d8d8979fe2564d78330d59e13529f94d8ca0566b23de044676f6"
+    },
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/Build/b70.data.unityweb.part002",
+      "size": 16830475,
+      "sha256": "d9742e04912dc2eae75550106593b179c3a07ae5caba3d118f4d02c132366cb4"
+    },
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/Build/b70.framework.js.unityweb",
+      "size": 81021,
+      "sha256": "542f6750f73788e045fb252257d8330dd8feec7b115ccbff6e18e66d7cbb5cf0"
+    },
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/Build/b70.loader.js",
+      "size": 117365,
+      "sha256": "3ac73b4a18fd5273cf1086c41feca7c8992493c6efdc8830d0b98a2568864904"
+    },
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/Build/b70.wasm.unityweb",
+      "size": 8352093,
+      "sha256": "782445893fa9896e7c68ed60c7fad10e17c4b76934eb4c1acd6a40124b670cb9"
+    },
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/StreamingAssets/UnityServicesProjectConfiguration.json",
+      "size": 1203,
+      "sha256": "d0315e8ac248e6a8948cd8bd806765138a9452ed06dbc2164fcff3a19fafeb4a"
+    },
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/StreamingAssets/opening-cutscene.mp4",
+      "size": 1174588,
+      "sha256": "b93a568c7157f3dbf28f8b1f3493f410b7d98aab51dcaa3d30457fa2a4e13b23"
+    },
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/TMFDS.svg",
+      "size": 20827,
+      "sha256": "4947979562699934c65063bccac3b37b697a50797247127791e1cb6de9413b85"
+    },
+    {
+      "path": "html/883557ab-0de8-4231-bdf5-748e353b8fb5/1/index.html",
+      "size": 17362,
+      "sha256": "b3f2e8e151aa7cfdb1771ebb64d37818e2bb35f7352702a17784ae73ce65217a"
+    }
+  ]
+}

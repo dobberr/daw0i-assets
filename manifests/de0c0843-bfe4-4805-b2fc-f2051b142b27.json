@@ -1,0 +1,42 @@
+{
+  "id": "de0c0843-bfe4-4805-b2fc-f2051b142b27",
+  "version": "1.2",
+  "totalBytes": 39481263,
+  "files": [
+    {
+      "path": "html/de0c0843-bfe4-4805-b2fc-f2051b142b27/1.2/game.unx",
+      "size": 3579308,
+      "sha256": "8403fae7eaae466453d29d79584cccbb05735c44e517e3b61f3332a15afc942e"
+    },
+    {
+      "path": "html/de0c0843-bfe4-4805-b2fc-f2051b142b27/1.2/index.html",
+      "size": 12003,
+      "sha256": "36c34a33316d573816ab1df7ee0890115f27806be45b48c867afb56bcb66bdc7"
+    },
+    {
+      "path": "html/de0c0843-bfe4-4805-b2fc-f2051b142b27/1.2/index.js",
+      "size": 17334,
+      "sha256": "55322f59033aebbb53931096af6435a3fba982561c28f8e0a8d6ae97c51d784d"
+    },
+    {
+      "path": "html/de0c0843-bfe4-4805-b2fc-f2051b142b27/1.2/runner.data.part1",
+      "size": 20866662,
+      "sha256": "4b245118e3be80c3f31d84896bc404508834f48e08ef9cb1db144d7ba9db7f6a"
+    },
+    {
+      "path": "html/de0c0843-bfe4-4805-b2fc-f2051b142b27/1.2/runner.data.part2",
+      "size": 10218126,
+      "sha256": "22cdbb62fd717560ed52b641f99d7f26fa3dde2e09f1d9e8636edefef02f6dc8"
+    },
+    {
+      "path": "html/de0c0843-bfe4-4805-b2fc-f2051b142b27/1.2/runner.js",
+      "size": 167372,
+      "sha256": "cf260face2b4120db087226d00b8b6e7b845f9cc5391fdd77c84022b83c27050"
+    },
+    {
+      "path": "html/de0c0843-bfe4-4805-b2fc-f2051b142b27/1.2/runner.wasm",
+      "size": 4620458,
+      "sha256": "273bbba8e247bacf747f49616ff99d7c8b09c2ec90fee5da581d5a2444849bc2"
+    }
+  ]
+}

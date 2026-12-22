@@ -1,0 +1,62 @@
+{
+  "id": "d00a1d79-170a-425b-8cf3-6c7d19b86593",
+  "version": "1",
+  "totalBytes": 64627904,
+  "files": [
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.apple-touch-icon.png",
+      "size": 4517,
+      "sha256": "d3793bf35e64198d93bc1bf39044cc9c33cb7ffc15013a60d8ef10537aea3bec"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.html",
+      "size": 7568,
+      "sha256": "11239623b57c0255dde97ce26dc2585014370685b9c12f9a390d06ac5b2ee558"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.icon.png",
+      "size": 53005,
+      "sha256": "228ae44a556856fd0f07bffe608ca1ae68b8e0474d222ef2d6082c00ae887084"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.js",
+      "size": 279925,
+      "sha256": "8ee40f1dfac8ea4d9828cbe4f17fbf4834ba3e7708c1fe5a96c3388977f5ef38"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.pck.part1",
+      "size": 14206552,
+      "sha256": "21f34626f985c7d534b39b3deec7b5b09de982f7cd8f481d29c9b102ba2e2cf8"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.pck.part2",
+      "size": 14206552,
+      "sha256": "05e9914e1b72b070f0a423952aa4cc55e6eaf93d2952bb6f1c36204fc6919c9b"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.png",
+      "size": 110333,
+      "sha256": "1d1a3142ac7b67d4ba8c6867f75e0cfd1e1da78c6d82ea124976b21f1cca2056"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.wasm.part1",
+      "size": 17874591,
+      "sha256": "2d251e405f93581fc83242670e5adcf82393f68f52a718f33fe07e5c9f53dc32"
+    },
+    {
+      "path": "html/d00a1d79-170a-425b-8cf3-6c7d19b86593/1/index.wasm.part2",
+      "size": 17874590,
+      "sha256": "30837c5954872a2aa3ef97e43b37ca83dc5827961959b2d326efdfe14384bddc"
+    }
+  ]
+}

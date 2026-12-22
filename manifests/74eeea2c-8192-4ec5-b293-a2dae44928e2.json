@@ -1,0 +1,91 @@
+{
+  "id": "74eeea2c-8192-4ec5-b293-a2dae44928e2",
+  "version": "1.2",
+  "totalBytes": 103904350,
+  "files": [
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.apple-touch-icon.png",
+      "size": 5562,
+      "sha256": "8c5c070345c9e5143aec519949e4b0e569d9cddd6f9211feb5b0a1a9ee8574fb"
+    },
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.html",
+      "size": 5446,
+      "sha256": "edfcebf777bd8a55698347b177d096bfbd26a438a18c5606d288b713c3ca7112"
+    },
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.icon.png",
+      "size": 4896,
+      "sha256": "188cd1ccecb012c60c9d0ec3686dbea1ab60ff311ca67fcaf37dd99d0bbc81e3"
+    },
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.js",
+      "size": 5552456,
+      "sha256": "6f82979fe020d616ad6cdc547d61fdc53aaaf054556bad5d161cc1484d85449f"
+    },
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.pck",
+      "size": 54541948,
+      "sha256": "4b8b6a81573f369d7a1c5b5d19bc66194eacd01cc416c7926ec55653b292de3a",
+      "chunks": [
+        {
+          "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.pck.part000",
+          "size": 20971520,
+          "sha256": "1901efac536e80938b87a1ed72ee26f95d656059c14ce6cc3c86984024783935"
+        },
+        {
+          "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.pck.part001",
+          "size": 20971520,
+          "sha256": "ccef9d8bf6fea0c01a05ac197a8c62e543d659f8481129e49b804528332e9243"
+        },
+        {
+          "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.pck.part002",
+          "size": 12598908,
+          "sha256": "fb5da0a0991365af7de9e8b4bde1934c757ba753fe4e49d8e7ab103996f8bc85"
+        }
+      ]
+    },
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.png",
+      "size": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.side.wasm",
+      "size": 42252770,
+      "sha256": "70f105120b29bf387ee5bc9a515852fc810374be6a649590659f21a87090e9aa",
+      "chunks": [
+        {
+          "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.side.wasm.part000",
+          "size": 20971520,
+          "sha256": "be3ca965d432da921ec7e85d54cd8734424de4eb66c42ae728768dcc1b3a126f"
+        },
+        {
+          "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.side.wasm.part001",
+          "size": 20971520,
+          "sha256": "1fa344b7b9ef66771a7fcf525b5fdabcd3299fad4c19895042d67b1cb2a2a489"
+        },
+        {
+          "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.side.wasm.part002",
+          "size": 309730,
+          "sha256": "64169d0ed3330c738af4eb087043161079ef88dbed1e2f55fcb3495d9fecd606"
+        }
+      ]
+    },
+    {
+      "path": "html/74eeea2c-8192-4ec5-b293-a2dae44928e2/1.2/index.wasm",
+      "size": 1509558,
+      "sha256": "9c50d494628b80586f585292048331268076b74c403bcb066519f8ce2102cc35"
+    }
+  ]
+}

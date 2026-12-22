@@ -1,0 +1,67 @@
+{
+  "id": "1530eada-d834-43a7-83c2-2a07211e53d7",
+  "version": "1.0.11",
+  "totalBytes": 26809129,
+  "files": [
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/Build/5e30f8200dc77e001531ab62fe0254b3.framework.js.unityweb",
+      "size": 95042,
+      "sha256": "18477fee0294df429f1c5fd9ac217e6f7ba4d84441843e5dc563a7d2d2c88b5e"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/Build/8cb6eb7ead2b41a6a61693d99a008f44.loader.js",
+      "size": 40316,
+      "sha256": "d67639a58fbc8ae8fb0c46f2db4ea2838ba1aedea38bbd35caba7220817f785c"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/Build/c8ebdf8901b94052522a6b0e8a24adcf.wasm.unityweb",
+      "size": 14693211,
+      "sha256": "66cc2776d4fcc2d5ee08d2c122ca990566e5abc5dbec375756b6810f5520263f"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/Build/f135d7ea36c9bda523218647ed33f415.data.unityweb",
+      "size": 11913823,
+      "sha256": "79a107d617e4691c8fa63d9acced09ded0011c52efecb6996725ae4774070365"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/StreamingAssets/UnityServicesProjectConfiguration.json",
+      "size": 2610,
+      "sha256": "8a82b726da9b590c9bc854b7ad7e57c5a545b428460cb9c1ec92c1fb06c5a697"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/TemplateData/apple-touch-icon.png",
+      "size": 3443,
+      "sha256": "ca35cc710213760ce7d529807a8e0dbbeb0b72c4d8e05d52144a4863e0235f9c"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/TemplateData/favicon.png",
+      "size": 589,
+      "sha256": "479d6e89c0ba22a5c69f2cfecb34b894c36af06f51cbba1bcec826e688f6ea71"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/TemplateData/icon-192.png",
+      "size": 3581,
+      "sha256": "d42b2129ded1053ba9d2081ab77d77bfff65ec239a806e4bc464fb4c9ccba11e"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/TemplateData/icon-512-maskable.png",
+      "size": 5591,
+      "sha256": "b07ab49334ab47fcd36f634b61253c0a22f322c1c4f6995b3cdcc99575a00d29"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/TemplateData/icon-512.png",
+      "size": 5541,
+      "sha256": "3ecc705b1cd7e783996906c18bc3f79b4ff99e8f794cfb1f5e60867842c2a6f9"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/TemplateData/logo.png",
+      "size": 1676,
+      "sha256": "e833e1ab4f57fbd0b24b8f210379055cf758732a3a1d27a71e696b6118324dac"
+    },
+    {
+      "path": "html/1530eada-d834-43a7-83c2-2a07211e53d7/1.0.11/index.html",
+      "size": 43706,
+      "sha256": "b6be1850e17b7c45165ff29d525c74ab13f01c49a604f065b31a66c173830b41"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "c789859f-0d0e-4405-aba5-5b684edc92ed",
+  "version": "1.1.2",
+  "totalBytes": 47074348,
+  "files": [
+    {
+      "path": "html/c789859f-0d0e-4405-aba5-5b684edc92ed/1.1.2/index.data",
+      "size": 38197592,
+      "sha256": "6e1bda5d99d8cb240a0e6bb42ad6c417ce7ce4393572252e51744367f12f573c",
+      "chunks": [
+        {
+          "path": "html/c789859f-0d0e-4405-aba5-5b684edc92ed/1.1.2/index.data.part000",
+          "size": 20971520,
+          "sha256": "4b7af3ee5b456bb533fb064ee2fc820e007c2a4643dc5d7242e97e6e9c09297f"
+        },
+        {
+          "path": "html/c789859f-0d0e-4405-aba5-5b684edc92ed/1.1.2/index.data.part001",
+          "size": 17226072,
+          "sha256": "f7bf8e669fc7e2678ef3b5ef52d04992b3382dbec8de142f067f1dc7a8795a1a"
+        }
+      ]
+    },
+    {
+      "path": "html/c789859f-0d0e-4405-aba5-5b684edc92ed/1.1.2/index.html",
+      "size": 6307,
+      "sha256": "4cfa948d233f77112e764bb8ec463cf73dbde8b8b125672ff16f0f74ee374d69"
+    },
+    {
+      "path": "html/c789859f-0d0e-4405-aba5-5b684edc92ed/1.1.2/index.js",
+      "size": 435217,
+      "sha256": "0131749b7d8cd3f623a5dbae0d816b797d339151c7392bd075382a257a4b9d8f"
+    },
+    {
+      "path": "html/c789859f-0d0e-4405-aba5-5b684edc92ed/1.1.2/index.wasm",
+      "size": 8435232,
+      "sha256": "1547c6a7ef802e0e6d862a792537d73b44a139c260c195c6c7723d5aa343bde3"
+    }
+  ]
+}

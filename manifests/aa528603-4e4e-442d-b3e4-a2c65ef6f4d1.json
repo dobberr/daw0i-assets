@@ -1,0 +1,57 @@
+{
+  "id": "aa528603-4e4e-442d-b3e4-a2c65ef6f4d1",
+  "version": "1",
+  "totalBytes": 48690576,
+  "files": [
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.apple-touch-icon.png",
+      "size": 5814,
+      "sha256": "6c6b240b788d89e779ee3e86823b8e96f96b09db282a7914be76162d31535a04"
+    },
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.html",
+      "size": 7859,
+      "sha256": "febbe3c53aab38742e41ffe4e8523eaf936fd0a32df21d12a5fff1a1574df0d3"
+    },
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.icon.png",
+      "size": 7700,
+      "sha256": "4088bd9ef524ab49aec930a22585b0cda9b32ea13dc52cdba2d89ffcd2f3842a"
+    },
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.js",
+      "size": 250999,
+      "sha256": "ba37e9cfa2c4f02776263c5843ba5bffe5455c320973ce723eedd0ad80a82b34"
+    },
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.pck.part-0000",
+      "size": 20000000,
+      "sha256": "07755e77bdd05554b4c2bdf818abc3db4d159b7af653e26e0b21ffb2e2d38fef"
+    },
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.pck.part-0001",
+      "size": 10894372,
+      "sha256": "d30d7a8cdd5706729cdb7480f3db906634bd9e174373a7ec2f19d6d7d642f038"
+    },
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.png",
+      "size": 38417,
+      "sha256": "0540a975e6ce0f6df2ce0016e7b78ff85d8c2eea722986bb51ab2c197940423f"
+    },
+    {
+      "path": "html/aa528603-4e4e-442d-b3e4-a2c65ef6f4d1/1/index.wasm",
+      "size": 17475144,
+      "sha256": "f830f17d04595854d485fd166bc36ea05a20f2f6558918663470f8123d9bd137"
+    }
+  ]
+}

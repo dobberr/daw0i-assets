@@ -1,0 +1,92 @@
+{
+  "id": "0fadf838-41d1-4e48-a8d1-f9576b852e3c",
+  "version": "1",
+  "totalBytes": 21558499,
+  "files": [
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/audio-worklet.js",
+      "size": 2097,
+      "sha256": "66d7d7d375fb91a187fbdee72fba28243d21f0e82499d0028195df63cf5dffbb"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/boards/504-games.png",
+      "size": 2757,
+      "sha256": "6904886d52436d6b832baf9caeb5a2d849018c0326ff0c68fd901d98bc8633cb"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/boards/boards.json",
+      "size": 44,
+      "sha256": "0f023083db4bd5ac67d3168436b08b2197ad19b2ed5cdcc781be483e75efe6a4"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/boards/stevie-g-123.png",
+      "size": 1799,
+      "sha256": "b99b3ebb470cec9ac0113cdad2bd4f45294fdb88a08fc7def42a254b0dc90747"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/coi-sw.js",
+      "size": 1017,
+      "sha256": "5bbe579d1f2a8ac7291ead2da90f13b094a404536364c64ddfb2f456eeb8677a"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/index.html",
+      "size": 18295,
+      "sha256": "464c0daddf85828d1bf55776b4442d67f4ec28e8c98de2143fc8f2d4164dde27"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/input.js",
+      "size": 11515,
+      "sha256": "8c5e706564de1ee1f55079605931f815f098f659b8c36096dcb7adcb3cc1da22"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/main.js",
+      "size": 28022,
+      "sha256": "6ba54db93a74cab1cfd3187c33c2e9d73c5364f8d4419d07fc670b57cd5a345c"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/nba.js",
+      "size": 85825,
+      "sha256": "f71857c6e2a1cae6f8359f582fa8df39ccee2f718ff20c7a4b0388f9be0a2bc9"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/nba.wasm",
+      "size": 4494435,
+      "sha256": "318411159c43c51ba338f8eeb6f8e1e00aa2f5a77fc454c5c8aca95d3cf0188f"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/netplay.js",
+      "size": 23854,
+      "sha256": "471ea2f75c9bde2b3681a103d9c3a98dc059ce7887575ee190761954ed0febcc"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/peerjs.min.js",
+      "size": 86948,
+      "sha256": "7604d8c31bec4f134b0d15c2d80b1d095ea18af005354f439f14291fcd7b4168"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/renderer.js",
+      "size": 20839,
+      "sha256": "7a71160dd9fef8db7fd2a134cc6aa04c94741eb5b8558c8d2b1e93a4515cf5ef"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/rom.js",
+      "size": 3686,
+      "sha256": "460be630694bdc93ce0362627486f9352d9de119e65ec683c0a54c3f865d57fb"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/rom/manifest.json",
+      "size": 150,
+      "sha256": "36cdc4831090be45dc0226fc5b1f3c8335d2012e98974e73b8120927d48243e4"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/rom/part00.bin",
+      "size": 9437184,
+      "sha256": "fea97903081bbb9dd3f29e02d7710c6d1c755135c8a7914d3f0cecadfe53a930"
+    },
+    {
+      "path": "html/0fadf838-41d1-4e48-a8d1-f9576b852e3c/1/rom/part01.bin",
+      "size": 7340032,
+      "sha256": "843643c0eeb09aa26cd32fedb854e070dcb7c2ba8785ac5a9382acbf21fd8a46"
+    }
+  ]
+}

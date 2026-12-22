@@ -1,0 +1,87 @@
+{
+  "id": "21316fad-b42d-4d3d-9818-fcbb8e79bb6b",
+  "version": "1",
+  "totalBytes": 89976803,
+  "files": [
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/Build/253cc6f68dece82b7c6005da0838880d.wasm.br.part1",
+      "size": 20866662,
+      "sha256": "d0bbce2fb14a82f5db8b20fd58b036b9c8bcaee9951f0842d13d7e6f98c00bb4"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/Build/253cc6f68dece82b7c6005da0838880d.wasm.br.part2",
+      "size": 20866662,
+      "sha256": "23951cb060cecae9d35e5c22ffc61311e2667e65d327ab0be3578162dd077d19"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/Build/253cc6f68dece82b7c6005da0838880d.wasm.br.part3",
+      "size": 266768,
+      "sha256": "0f3be95ab8af1532da6c50b3f611bb79a5d4b71a464912139c123d0351810fb4"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/Build/682bc52a65349c15851d7efbeabd68ca.jpg",
+      "size": 17398,
+      "sha256": "ea296f91b43f157b9c7eb281653f0e3154825229a4e002506a1cbe2c4bb8e46c"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/Build/6d41885525432ff3b29106e00c136a2e.data.br.part1",
+      "size": 20866662,
+      "sha256": "56e36e4788d1b01cf1d9d486e75c27ac4dc5e58f71be8ecf0a862b70315ca97e"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/Build/6d41885525432ff3b29106e00c136a2e.data.br.part2",
+      "size": 20866662,
+      "sha256": "eba1ace57c330bef1f1b90f58e6dcd7176fc9be5a5535e9dd8665382854f81d1"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/Build/6d41885525432ff3b29106e00c136a2e.data.br.part3",
+      "size": 5284016,
+      "sha256": "aeedfd2bfba17c10da8adb1633eb4f93db8d6b8ab748887c828356f4784ddc61"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/Build/7a2dbded24d57e056180125b1583e7c4.loader.js",
+      "size": 20680,
+      "sha256": "95d413ec942c6764ee89174a13da7a4c7f80567f6a4fb43992a6e8273c3b93d2"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/Build/97bcf5a3640d35b4615548522a7c02fa.framework.js",
+      "size": 770768,
+      "sha256": "1a1565f6d216e08242b2ac1b4dec160aaa1bcca332d74b4c7e3d4a9da3f87b73"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/TemplateData/favicon.ico",
+      "size": 71649,
+      "sha256": "154ccf2a3fde575a35a47ae42e13b64bb60f73dcf3e9944ba1db69b7547ca20a"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/TemplateData/icons/unity-logo-dark.png",
+      "size": 71649,
+      "sha256": "154ccf2a3fde575a35a47ae42e13b64bb60f73dcf3e9944ba1db69b7547ca20a"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/TemplateData/progress-bar-empty-dark.png",
+      "size": 96,
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/TemplateData/progress-bar-full-dark.png",
+      "size": 74,
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/TemplateData/style.css",
+      "size": 2923,
+      "sha256": "5f2a4297a038ba7fc25c639af8d92dc9c0b7ceb8a17cca14f2d253a30ff4daba"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/index.html",
+      "size": 3743,
+      "sha256": "da0f0c45b41f51482581dbef79892e29c0895b29f2879c7b12b84e86f177fcde"
+    },
+    {
+      "path": "html/21316fad-b42d-4d3d-9818-fcbb8e79bb6b/1/manifest.webmanifest",
+      "size": 391,
+      "sha256": "6bf1f2322751eb459342cfd6a435b45f817f9d824d885929c1e3b7ba86eb9198"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a",
+  "version": "1",
+  "totalBytes": 46060290,
+  "files": [
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/Build/Muddy%20Heights.data",
+      "size": 13163637,
+      "sha256": "19055cb53cf36dcf12bd739c3ab4870e05c293465782d23ab373aa51fe15dfaa"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/Build/Muddy%20Heights.framework.js",
+      "size": 408994,
+      "sha256": "a4ffd133e5342d6b2d8038c4c0811def271f759768fea196f296d57072321327"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/Build/Muddy%20Heights.loader.js",
+      "size": 20642,
+      "sha256": "86ea62283e54262ba471d7fccfd1af877ef7a09ec4d047afbd9ddbb6d315d169"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/Build/Muddy%20Heights.wasm",
+      "size": 32444563,
+      "sha256": "0365c8f64cf580b72ad60e5411954dd15e3fe966157d279e345cebc8e1f0a9fa",
+      "chunks": [
+        {
+          "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/Build/Muddy%20Heights.wasm.part000",
+          "size": 20971520,
+          "sha256": "f375a64d55360ea6468ed2ba4c8dafd7876a379160b485113764b0eeead0ea5f"
+        },
+        {
+          "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/Build/Muddy%20Heights.wasm.part001",
+          "size": 11473043,
+          "sha256": "b25ed66a3847a9eaa711f9dfe9eb10d5fcba9f3d3599ed60cbd0fd0a9ca22aeb"
+        }
+      ]
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/StreamingAssets/UnityServicesProjectConfiguration.json",
+      "size": 1410,
+      "sha256": "8321ba0d5e9a7383aa89dd0f51ef4132cfb66d97ff69ecd997f763bf7618a398"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/MemoryProfiler.png",
+      "size": 665,
+      "sha256": "0ce87be20d0c24ab6cb73b57de2004da261cc2a641e69319c6ae3fe11fc85483"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/favicon.ico",
+      "size": 2305,
+      "sha256": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/fullscreen-button.png",
+      "size": 175,
+      "sha256": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/progress-bar-empty-dark.png",
+      "size": 96,
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/progress-bar-empty-light.png",
+      "size": 109,
+      "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/progress-bar-full-dark.png",
+      "size": 74,
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/progress-bar-full-light.png",
+      "size": 84,
+      "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/style.css",
+      "size": 1428,
+      "sha256": "559f02d7d6043ab00a138da24459416038d6c931afbaec0a342c08e95c2104fe"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/unity-logo-dark.png",
+      "size": 3042,
+      "sha256": "c1b72d26c096487dabc948b54bc203f8dac7ed4e3f5733918798e858acb4b159"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/unity-logo-light.png",
+      "size": 3077,
+      "sha256": "002990aea0d946833cadc1519d5b7e50a4570bd537a0517dd79a59d3eec84da7"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/webgl-logo.png",
+      "size": 2947,
+      "sha256": "b30c3af2a4538c6edf5f2411953760641dfa257f2a4cc5b88d671aa243b1f12f"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/TemplateData/webmemd-icon.png",
+      "size": 1670,
+      "sha256": "c56f5494640cedda273aad38d58e6ab9da625d5b3f4d875c0ff92c6192a569c2"
+    },
+    {
+      "path": "html/2f8ff0f6-e6da-4052-8b56-1b84d6d49d3a/1/index.html",
+      "size": 5372,
+      "sha256": "9829aa32fcbe6dadea54d1c9725fa84bea2df2b6a92de438cbba6c39babb4be5"
+    }
+  ]
+}

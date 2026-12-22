@@ -1,0 +1,57 @@
+{
+  "id": "649b8ef1-abb1-41d6-aa22-e7a918677020",
+  "version": "4.0.6b",
+  "totalBytes": 55038294,
+  "files": [
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/data00.bin",
+      "size": 8000000,
+      "sha256": "69b2689964fc70fea440c2a15969ea35de499d5f6d84aac097ddd40716f06b63"
+    },
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/data01.bin",
+      "size": 8000000,
+      "sha256": "bafe8a275a18d3fedef9ba478fa88302d25a2fcf80ea5a1795e132f0f013865d"
+    },
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/data02.bin",
+      "size": 8000000,
+      "sha256": "085633037d48893a302298952bcffba56a56c79da9fb645ce678f8818fcc3511"
+    },
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/data03.bin",
+      "size": 8000000,
+      "sha256": "fe71bb12557e8540c00b4d07416e95806890b712550085341c8ec5ad3460f207"
+    },
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/data04.bin",
+      "size": 8000000,
+      "sha256": "b1f4c7403da32d5abc7f59e03577563f38f6c437c772ec1226d12fead664636c"
+    },
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/data05.bin",
+      "size": 6694678,
+      "sha256": "c931e08a9a1a431bd4788ad9bc8d6bad1fab24252f8e4dcabd57fa5fe4f35305"
+    },
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/engine00.bin",
+      "size": 7997635,
+      "sha256": "12b74076c5390634cb7ad6521c41f72077dadbbd848585c243c312c042d5739e"
+    },
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/index.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/index.html",
+      "size": 7188,
+      "sha256": "34030db540d1d5e1ebf4eab12d49b3d3c7707a51077e3e4063afadad06bc7f23"
+    },
+    {
+      "path": "html/649b8ef1-abb1-41d6-aa22-e7a918677020/4.0.6b/index.js",
+      "size": 331495,
+      "sha256": "8b649683883a8be172e229a0479503d50cd5245ebf87aa71fda70bf720824075"
+    }
+  ]
+}

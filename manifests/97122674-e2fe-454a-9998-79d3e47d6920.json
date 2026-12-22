@@ -1,0 +1,49 @@
+{
+  "id": "97122674-e2fe-454a-9998-79d3e47d6920",
+  "version": "1",
+  "totalBytes": 48250445,
+  "files": [
+    {
+      "path": "html/97122674-e2fe-454a-9998-79d3e47d6920/1/Build/UnityLoader.js",
+      "size": 255678,
+      "sha256": "910dc7fcf2240f96083b4d72abb7c3f21f3d50444e6662ceba173c20bb1260c0"
+    },
+    {
+      "path": "html/97122674-e2fe-454a-9998-79d3e47d6920/1/Build/tyj.data.unityweb",
+      "size": 19576517,
+      "sha256": "1154757dd72554a3918afeae492eebba6a9318067371cbd069aa060a66f569be"
+    },
+    {
+      "path": "html/97122674-e2fe-454a-9998-79d3e47d6920/1/Build/tyj.json",
+      "size": 416,
+      "sha256": "e7239cda3cbc50a3f7058f0e39759ce5d8cc164644d810e77b82f1cd2975f7d9"
+    },
+    {
+      "path": "html/97122674-e2fe-454a-9998-79d3e47d6920/1/Build/tyj.wasm.code",
+      "size": 27622671,
+      "sha256": "dc270c7452b4480aa59a1cfdbb21ae9374ce2b420b4122df1ae534b9d81c5d25",
+      "chunks": [
+        {
+          "path": "html/97122674-e2fe-454a-9998-79d3e47d6920/1/Build/tyj.wasm.code.part000",
+          "size": 20971520,
+          "sha256": "9cb25ab7181fcc758db05c016afefd2d2df0252c6472fa41f443eb5c7bdbe7fa"
+        },
+        {
+          "path": "html/97122674-e2fe-454a-9998-79d3e47d6920/1/Build/tyj.wasm.code.part001",
+          "size": 6651151,
+          "sha256": "3e0db477490d548b4dcff38132acd986fbe58385e15b35df58db7f8b2160b9d1"
+        }
+      ]
+    },
+    {
+      "path": "html/97122674-e2fe-454a-9998-79d3e47d6920/1/Build/tyj.wasm.framework.js",
+      "size": 793052,
+      "sha256": "a5155ecb15e5074f76e2370994c620b63eede574bbb06b913e148f5cbdd8f311"
+    },
+    {
+      "path": "html/97122674-e2fe-454a-9998-79d3e47d6920/1/index.html",
+      "size": 2111,
+      "sha256": "ccf20ab5ddc090b6e9492717757b7ba1dd5bb4649bb5710d16ee67ec68256e15"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "c0fa4f72-6948-4a4e-be8c-329cf3b80d01",
+  "version": "1",
+  "totalBytes": 49605755,
+  "files": [
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/Build/Gladihoppers.data.unityweb",
+      "size": 24739996,
+      "sha256": "51e578ced1295f8362e57c0558c90791f93dc1194015f8d15be57ff573e1164c",
+      "chunks": [
+        {
+          "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/Build/Gladihoppers.data.unityweb.part000",
+          "size": 20971520,
+          "sha256": "28866fd832cfdb591ca254dc001f5f948d5abfbf7ac2b7f72dfe4dc800786e19"
+        },
+        {
+          "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/Build/Gladihoppers.data.unityweb.part001",
+          "size": 3768476,
+          "sha256": "508243e8d81cfbea04ec38d859a2f74ed4538312f3365782150e9ec3d12e178d"
+        }
+      ]
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/Build/Gladihoppers.json",
+      "size": 522,
+      "sha256": "dd48d2b3dcfa4831ad2d0df67b5e6404ee83b18c6e09739b98d650d9283b3bff"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/Build/Gladihoppers.wasm.code.unityweb",
+      "size": 22620489,
+      "sha256": "92dac0bc37f3c1ea48c56d534ae89ffffdd329ed9f99980570218d3734fb93fb",
+      "chunks": [
+        {
+          "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/Build/Gladihoppers.wasm.code.unityweb.part000",
+          "size": 20971520,
+          "sha256": "3cc2ee13f74fda47f8604f26e52dc27277e7be85b45c0c9fe4a01e51cda108e2"
+        },
+        {
+          "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/Build/Gladihoppers.wasm.code.unityweb.part001",
+          "size": 1648969,
+          "sha256": "2e6fe9c8b91a1712794b7007fe075b1315cc5df9519c2811ef69c5af9f70ad38"
+        }
+      ]
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/Build/Gladihoppers.wasm.framework.unityweb",
+      "size": 510131,
+      "sha256": "3144f865ffea00de9268ae0c3c55d66d5ba4308c44985f53bf0ba1af800e7fef"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/UnityLoader.2019.2.js",
+      "size": 159248,
+      "sha256": "87e9e7fc4a3c00c699838f74b2dacd35e596c35673981424252eaf4e0730701d"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/fonts/thumb.png",
+      "size": 416232,
+      "sha256": "dcbf8ca819c38e3671863201301f7f2e3525cd8a209abb275d48e4549682a517"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/fonts/torus-bold-webfont.woff2",
+      "size": 23064,
+      "sha256": "af95aaf09528c2abfc0203c1fd9a56f9d6090fa969abdb65b4d0b73b5c905dd5"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/index.html",
+      "size": 678,
+      "sha256": "b7e7a0bcf84ebc289445b3ef9e30fbd22b40f96651539e67858022677cf61607"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/master-loader.js",
+      "size": 1389,
+      "sha256": "6e43c1885281ac4d83d25c2b313e456583e3403c453a5f983950c1c4ef9c000d"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/poki-sdk-core.js",
+      "size": 238797,
+      "sha256": "6b35c9f699743a3117b3b8a4b8dea6e47af0f03acf3a72be692b5bf380b814e2"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/poki-sdk.js",
+      "size": 5595,
+      "sha256": "f5ac96b75421700c91f8dbc293c7d0f4726c41ebc24e60e143135b00aaffb5ec"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/screenshots/1-small.jpg",
+      "size": 5615,
+      "sha256": "8df4d6739778715347f1113ee008ac66ab58b9f5612e2b4d8f8c2ad2fdb72daa"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/screenshots/1.jpg",
+      "size": 227839,
+      "sha256": "b66de465da2b33a2ab9cee8a588d99be1d16ab0d2ecab235316672a8a28235e0"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/screenshots/2-small.jpg",
+      "size": 5621,
+      "sha256": "f5385e577073830785408d77cf164d983991a955c83f11ffba70c53f8e74bdfd"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/screenshots/2.jpg",
+      "size": 184816,
+      "sha256": "2c5beaa6c2f36d4158059840328bf0a0c0d2449ffef3645bcf15d0b87677bfd6"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/screenshots/3-small.jpg",
+      "size": 6101,
+      "sha256": "65425df679141905f4707fc996fca8af8268a0fddf2d536a1dcb11e1626a7e1c"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/screenshots/4-small.jpg",
+      "size": 5307,
+      "sha256": "cd8e1c8088015f3023a0cfb475ec1fb2837c3618ec542d059e1885fc2e02c963"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/screenshots/5-small.jpg",
+      "size": 6802,
+      "sha256": "aa3fb4845f94ef9d6c2c36bf47cdb4d721415c5d690e6095bc016a8da63d1b43"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/thumb.png",
+      "size": 416232,
+      "sha256": "dcbf8ca819c38e3671863201301f7f2e3525cd8a209abb275d48e4549682a517"
+    },
+    {
+      "path": "html/c0fa4f72-6948-4a4e-be8c-329cf3b80d01/1/unity.js",
+      "size": 31281,
+      "sha256": "5e533f6ee7b615327b143e9d60e7260c3ea3e962de3881f9d73fc0ec19aa4498"
+    }
+  ]
+}

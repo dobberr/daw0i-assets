@@ -1,0 +1,81 @@
+{
+  "id": "314730ae-223b-4368-bcfd-8f709cdd3a7e",
+  "version": "1.0.7",
+  "totalBytes": 81430227,
+  "files": [
+    {
+      "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.apple-touch-icon.png",
+      "size": 76574,
+      "sha256": "a821555671ad97116ef0fb9b696a386b48218a4ba38733f8506b5a5d044ffb00"
+    },
+    {
+      "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.icon.png",
+      "size": 143508,
+      "sha256": "2aae0a1decb0ffcf9ca8c9ff4ca68eff9485c178d26e864858b6963514b8d0be"
+    },
+    {
+      "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.js",
+      "size": 279925,
+      "sha256": "8ee40f1dfac8ea4d9828cbe4f17fbf4834ba3e7708c1fe5a96c3388977f5ef38"
+    },
+    {
+      "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.pck",
+      "size": 45088696,
+      "sha256": "c435549afd24dbb5b8ab5d1e6a5aaaa5f425c080a7d2ce2044f960dfb7d82650",
+      "chunks": [
+        {
+          "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.pck.part000",
+          "size": 20971520,
+          "sha256": "a987b19be439af67dc02a06ac4805f0fcf2b3c014e39b15a3bbc31725313b334"
+        },
+        {
+          "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.pck.part001",
+          "size": 20971520,
+          "sha256": "83e908d768e3e368eff41ab74962541e3242c0b8ad238c77be8e8a8f5e8be12a"
+        },
+        {
+          "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.pck.part002",
+          "size": 3145656,
+          "sha256": "4b7770bd4196f50e5f57b715e0aa8aae01a767075a6ad1568366b18cb55429e6"
+        }
+      ]
+    },
+    {
+      "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.png",
+      "size": 86059,
+      "sha256": "274bcf826af998558d94c0480857c82631611c8d321a684c22fc2a6560b8d32f"
+    },
+    {
+      "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.wasm",
+      "size": 35739700,
+      "sha256": "148a6727fe28ae28f2cac38484a6d42acf1d3da969f2527268817caecf87a985",
+      "chunks": [
+        {
+          "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.wasm.part000",
+          "size": 20971520,
+          "sha256": "351038a6906e5052236b29b690b7a389899035111aa7b81f7e06d7555ce625af"
+        },
+        {
+          "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/UpstreamGame.wasm.part001",
+          "size": 14768180,
+          "sha256": "abce3326f2d29aec912474be70be41796aed42ab06c11e19c2154ca10017e2f0"
+        }
+      ]
+    },
+    {
+      "path": "html/314730ae-223b-4368-bcfd-8f709cdd3a7e/1.0.7/index.html",
+      "size": 5494,
+      "sha256": "6c677b5c57956959392d9a4c301f921ce405ee685616f7dc030eaed172688f2c"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ef532bdd-d463-4703-92ef-367dbe9d43df",
+  "version": "1.10.0",
+  "totalBytes": 34904417,
+  "files": [
+    {
+      "path": "html/ef532bdd-d463-4703-92ef-367dbe9d43df/1.10.0/README.md",
+      "size": 87,
+      "sha256": "15bb34d3e83bdd870707331b7e8f8164f0511c2071632a4cde0d0a9df93558d0"
+    },
+    {
+      "path": "html/ef532bdd-d463-4703-92ef-367dbe9d43df/1.10.0/YourOnlyMoveIsHUSTLE.pck",
+      "size": 20682096,
+      "sha256": "c20e175767a0bf00396718c777ba899a9f062dd51226b8f11f1486f9ee0b54e9"
+    },
+    {
+      "path": "html/ef532bdd-d463-4703-92ef-367dbe9d43df/1.10.0/godot.audio.worklet.js",
+      "size": 7153,
+      "sha256": "8b3e52c1f0806bc623f174cfa2989ba1d6f63e44022d7923580579a1b88cab37"
+    },
+    {
+      "path": "html/ef532bdd-d463-4703-92ef-367dbe9d43df/1.10.0/godot.js",
+      "size": 350571,
+      "sha256": "35f01e5ec008c982bba820257571e008f21afad05baf8874a2ad05be41517ccc"
+    },
+    {
+      "path": "html/ef532bdd-d463-4703-92ef-367dbe9d43df/1.10.0/godot.offline.html",
+      "size": 1000,
+      "sha256": "af9d2a5ad331fcfec0e0a28743901179e336649520eff443180595994deb5222"
+    },
+    {
+      "path": "html/ef532bdd-d463-4703-92ef-367dbe9d43df/1.10.0/godot.service.worker.js",
+      "size": 3892,
+      "sha256": "df5424471ad313b5af96ab48e7ec662c3981f662eff5789669645ec091bbb706"
+    },
+    {
+      "path": "html/ef532bdd-d463-4703-92ef-367dbe9d43df/1.10.0/godot.wasm",
+      "size": 13793958,
+      "sha256": "aa9c78b233f756452c937caceb79b272736a6667e20301e05b23689b88db6c2e"
+    },
+    {
+      "path": "html/ef532bdd-d463-4703-92ef-367dbe9d43df/1.10.0/index.html",
+      "size": 65660,
+      "sha256": "fad2f1371ba2e9d4d7a0c43bdad4853008d0de4ff04bbf9e1ff1b433f0270589"
+    }
+  ]
+}

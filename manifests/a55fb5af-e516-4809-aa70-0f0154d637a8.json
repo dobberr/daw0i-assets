@@ -1,0 +1,32 @@
+{
+  "id": "a55fb5af-e516-4809-aa70-0f0154d637a8",
+  "version": "1",
+  "totalBytes": 51178421,
+  "files": [
+    {
+      "path": "html/a55fb5af-e516-4809-aa70-0f0154d637a8/1/Rider158_original_v2.bin",
+      "size": 851579,
+      "sha256": "e7bffc7578779a124d1b0734d0d294469401b51dab8005661faa84270625475d"
+    },
+    {
+      "path": "html/a55fb5af-e516-4809-aa70-0f0154d637a8/1/Rider158_original_v2.data.part0",
+      "size": 20971520,
+      "sha256": "b61001d091625dde30ecb568311657bad6d02cc0ebdf732524088c714d4c47c3"
+    },
+    {
+      "path": "html/a55fb5af-e516-4809-aa70-0f0154d637a8/1/Rider158_original_v2.data.part1",
+      "size": 20971520,
+      "sha256": "2b88214b00e697b259813ed5440c738fd8d69ef58f370be371cb5f8e9940523f"
+    },
+    {
+      "path": "html/a55fb5af-e516-4809-aa70-0f0154d637a8/1/Rider158_original_v2.data.part2",
+      "size": 8360347,
+      "sha256": "8d1958ccbc9a0047cba939dd30f6ec619cbdd1d55fb919b91369855515bc4e6e"
+    },
+    {
+      "path": "html/a55fb5af-e516-4809-aa70-0f0154d637a8/1/index.html",
+      "size": 23455,
+      "sha256": "26af0a429265314e73b10a6b0e19286e183c08293880eb04a173a28a73c447aa"
+    }
+  ]
+}

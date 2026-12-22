@@ -1,0 +1,111 @@
+{
+  "id": "0e488b8f-9400-4a8e-9b44-0e1d12554943",
+  "version": "1.0.3.4",
+  "totalBytes": 103302351,
+  "files": [
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/.DS_Store",
+      "size": 6148,
+      "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/godot_rapier.wasm",
+      "size": 2751606,
+      "sha256": "5ff6933670c1377c24dcbac30d67758a307165eacdcbd33b25bf01669577c4c2"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/horsesingle.html",
+      "size": 13180,
+      "sha256": "e7201272567dbb30aa37735807d81b86aac345a09b4a6656fc22e57ade8a3ba8"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.144x144.png",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.html",
+      "size": 6392,
+      "sha256": "7673ffa3e60f49681e6898e6d2ca541ab5a5b34d1014ac17fb5f8d2d5938f201"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.icon.png",
+      "size": 77181,
+      "sha256": "d33e423735fd7f2b76e01fefa07a142a87dd4bed4be2edb48efd74c97201740d"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.js",
+      "size": 2859484,
+      "sha256": "631bbecee5e5136b5f29ed7dedb31a5d022d65da4b639b6e52a48d0c5e3d3154"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.manifest.json",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.pck",
+      "size": 51971404,
+      "sha256": "8370b4a13a75c1d089d93719c113d3f41d55710690d724616ae6f934f7548ed6",
+      "chunks": [
+        {
+          "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.pck.part000",
+          "size": 20971520,
+          "sha256": "271362c0f7ba50fe4dfad916952bf96d77f3a32d3cf62293a370f0785706c6b8"
+        },
+        {
+          "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.pck.part001",
+          "size": 20971520,
+          "sha256": "1f1573002c833e9a8d232233f33bc6ad9538a9be3cdca08bb7fd68788861f361"
+        },
+        {
+          "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.pck.part002",
+          "size": 10028364,
+          "sha256": "edf98962feb626c9ac42e9b34d4b1051fa8977d26c31483df7c360c50897473b"
+        }
+      ]
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.png",
+      "size": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.side.wasm",
+      "size": 44077147,
+      "sha256": "7e4df20e1d767f033a2267b94dddcf82718d38dd8b69f6d45c60a6fc90d464f6",
+      "chunks": [
+        {
+          "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.side.wasm.part000",
+          "size": 20971520,
+          "sha256": "02a5d4382dc60a0f216fc4274469ca6f60faabaedd8f75a1a58a24c7120e649d"
+        },
+        {
+          "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.side.wasm.part001",
+          "size": 20971520,
+          "sha256": "9590528e828d1863b9fff8a675ebeadf05070c8eef1dd9c590526638572c9c9d"
+        },
+        {
+          "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.side.wasm.part002",
+          "size": 2134107,
+          "sha256": "37cfc9cbfb50efc0d79ae905972b48ab73a8acb65cd81860b2b1ab95cefa9ecf"
+        }
+      ]
+    },
+    {
+      "path": "html/0e488b8f-9400-4a8e-9b44-0e1d12554943/1.0.3.4/index.wasm",
+      "size": 1508095,
+      "sha256": "d37e06f7126849a81fa099f1cf89f0d8ccbb87502b8c857492490dff66fad95a"
+    }
+  ]
+}

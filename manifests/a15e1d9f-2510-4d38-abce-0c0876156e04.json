@@ -1,0 +1,62 @@
+{
+  "id": "a15e1d9f-2510-4d38-abce-0c0876156e04",
+  "version": "1",
+  "totalBytes": 62809962,
+  "files": [
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/index.html",
+      "size": 6002,
+      "sha256": "18f061126f6487f719bdec56e16d772d8e4d2acaba4c88c4e6d485ee2e32fea8"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/index.icon.png",
+      "size": 6315,
+      "sha256": "1d399852d1088d9bd80693c6a0955b0a13acc6ff9669725d97af95da04a256b3"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/the%20morning%20tea.apple-touch-icon.png",
+      "size": 20550,
+      "sha256": "88febef66c7d7769ed732c187391061083199e09c3755bed4abe1fbd728cbca3"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/the%20morning%20tea.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/the%20morning%20tea.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/the%20morning%20tea.js",
+      "size": 279925,
+      "sha256": "8ee40f1dfac8ea4d9828cbe4f17fbf4834ba3e7708c1fe5a96c3388977f5ef38"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/the%20morning%20tea.pck.part1",
+      "size": 13355432,
+      "sha256": "94a72bebc0dd5c8948e90a737c809727e9973f0364bbc8ae0d3f46f1a5853c9b"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/the%20morning%20tea.pck.part2",
+      "size": 13355432,
+      "sha256": "7948ac50a0c2dd1d8a276d4ef21486944948a878791005ce619f91b1bbb647f7"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/the%20morning%20tea.png",
+      "size": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/the%20morning%20tea.wasm.part1",
+      "size": 17877296,
+      "sha256": "25d2b98ad6a70f1d9dea66a8991d779631599e4edf02b080c1ffaf351650eafe"
+    },
+    {
+      "path": "html/a15e1d9f-2510-4d38-abce-0c0876156e04/1/the%20morning%20tea.wasm.part2",
+      "size": 17877296,
+      "sha256": "e3cf876a441d6bc17d00f33c30a07cd3e0ba68722e13092e75f15b1baa906a6e"
+    }
+  ]
+}

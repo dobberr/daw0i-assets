@@ -1,0 +1,67 @@
+{
+  "id": "ce462a76-144b-4555-90a2-f870520f150e",
+  "version": "1",
+  "totalBytes": 2940241,
+  "files": [
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/Jump_Gamemonetize.js",
+      "size": 12790,
+      "sha256": "d7dc484cd4c4d16dc82c815397935f11f4ca8f5769f2d17ac059f8213b51f399"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/favicon.ico",
+      "size": 1406,
+      "sha256": "8adf298073e8937621ae90447f3a45fee8b06346badd283f4802733c65d823c0"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/index.html",
+      "size": 1782,
+      "sha256": "cf1daf72bb7bf2a62f1bc39a4dd251688e0abeca06d207cb914cc5fb79ddb676"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/logo.jpg",
+      "size": 39335,
+      "sha256": "91c1bff5de2e3448cad177b9f7c10dba277a66ccf57a7798d0110b68a2b134c9"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/webapp/baloo2.woff",
+      "size": 24072,
+      "sha256": "89fa817f0aa813456b98ba2d34435022bb0fd9747f0a6197f1d64c614f66177b"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/webapp/cover.jpg",
+      "size": 10642,
+      "sha256": "be97b0404863a57225efe62a45bb3309f787b6a32c59fd55100f0956a0f5a469"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/webapp/e.html",
+      "size": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/webapp/fancade.css",
+      "size": 4625,
+      "sha256": "2c9acb385ecd5107a7b3db811581fd2cf62a1d9a9cc06f3f1d226dd29346be7a"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/webapp/index.data",
+      "size": 717057,
+      "sha256": "a47bc6d455d2d1997dd1093a73a046f1353a965eba3e2436baa4e338644d8c63"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/webapp/index.js",
+      "size": 226828,
+      "sha256": "bf7745371534d9adca98b66da7c514abc2d71b1aba904fce08a8b4225bb8df9f"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/webapp/index.wasm",
+      "size": 1889790,
+      "sha256": "bac08f118aa21f4a80c9debbb442461e042a07cd8d145346918c425d26cf9f79"
+    },
+    {
+      "path": "html/ce462a76-144b-4555-90a2-f870520f150e/1/webapp/source_min.js",
+      "size": 11913,
+      "sha256": "211a3ebc4c3a7cbf4ecc9817cb522d885c9eb74677dde6f7781185ff451c5cf7"
+    }
+  ]
+}

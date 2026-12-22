@@ -1,0 +1,59 @@
+{
+  "id": "46ae5e3b-d048-4783-b71e-26613c351dfd",
+  "version": "1",
+  "totalBytes": 67802842,
+  "files": [
+    {
+      "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/Build/UnityLoader.js",
+      "size": 158244,
+      "sha256": "672fde19f20a085a4cbddcc51c44ac2f68d2eabbff124cee28cda0df838f76b1"
+    },
+    {
+      "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/Build/WebGL.asm.code.unityweb",
+      "size": 7985905,
+      "sha256": "1dc39f78553c2d31db6252343090888fcf654dc8adb3874c444b5912727bbf3f"
+    },
+    {
+      "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/Build/WebGL.asm.framework.unityweb",
+      "size": 97690,
+      "sha256": "2d34c1b65a28201e015abbd48037a2012e0899827c7c7c4fd63bd0aabf612ac0"
+    },
+    {
+      "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/Build/WebGL.asm.memory.unityweb",
+      "size": 654281,
+      "sha256": "19de3381e092857793880520979b3fbfcaaa50d72be8d6bc3ab32b2fef7643f1"
+    },
+    {
+      "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/Build/WebGL.data.unityweb",
+      "size": 58882940,
+      "sha256": "d0b53dd06b3d77ba4ca235cb75785b818612c2a18e8acdd01a4f69b4c61bb132",
+      "chunks": [
+        {
+          "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/Build/WebGL.data.unityweb.part000",
+          "size": 20971520,
+          "sha256": "9b9199d9296b3429db4edbd583b7a650a7482d69d8b79e000326ba5056c828f7"
+        },
+        {
+          "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/Build/WebGL.data.unityweb.part001",
+          "size": 20971520,
+          "sha256": "235d039e19adfa03adc48d75da72e472dcda68c130343c148b25d5f844cef2a4"
+        },
+        {
+          "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/Build/WebGL.data.unityweb.part002",
+          "size": 16939900,
+          "sha256": "84b22ec7142dc2dd861aad99405c36bdfb1860de3b1285fc9938dd8fb005add4"
+        }
+      ]
+    },
+    {
+      "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/Build/WebGL.json",
+      "size": 406,
+      "sha256": "16951aefcea52004b97630223420b0b3329934df4d0177797af6294b59a7c772"
+    },
+    {
+      "path": "html/46ae5e3b-d048-4783-b71e-26613c351dfd/1/index.html",
+      "size": 23376,
+      "sha256": "a4a5ec63fab246e5d5a8ceaa612bdcef628e6bc6c60f363370c4c49ae0384857"
+    }
+  ]
+}

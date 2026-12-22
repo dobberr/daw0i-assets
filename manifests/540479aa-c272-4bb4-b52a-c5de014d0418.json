@@ -1,0 +1,57 @@
+{
+  "id": "540479aa-c272-4bb4-b52a-c5de014d0418",
+  "version": "1",
+  "totalBytes": 56775295,
+  "files": [
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/Build/UnityLoader.js",
+      "size": 159279,
+      "sha256": "4ba453861a74858ac53aadaa670f79ca95c073924ae8e956f5d7478be9fe8199"
+    },
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/Build/slenderina.data.unityweb00",
+      "size": 10000000,
+      "sha256": "5f5d8500c7067c6471f22db8e86ade7e53b009275c703f80ae4da5bd607236fe"
+    },
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/Build/slenderina.data.unityweb01",
+      "size": 10000000,
+      "sha256": "01ffdf9b7d64be905afeea38aacad31412fc281afa15c67a877fd4c473b4d81b"
+    },
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/Build/slenderina.data.unityweb02",
+      "size": 10000000,
+      "sha256": "34acfbbc5b391af07c618034d548dbd145413f8185ca3bb98e0e8743d0f3a577"
+    },
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/Build/slenderina.data.unityweb03",
+      "size": 10000000,
+      "sha256": "b7b5ab1d86e3ca17b6c1f11b3b06d738adbbeaace8d731e2f6f5d4bac005829c"
+    },
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/Build/slenderina.data.unityweb04",
+      "size": 9875691,
+      "sha256": "ae284ab956da39a1b990cad8b0f5df7f54afa9295e05856cccd74b5acbd17a0f"
+    },
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/Build/slenderina.json",
+      "size": 465,
+      "sha256": "babcd97e6cfe7ef439c530c1806b45bad91cf4ff11c2054019f06e48d430c3b3"
+    },
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/Build/slenderina.wasm.code.unityweb",
+      "size": 6633619,
+      "sha256": "12a4a9099f5960940c7b5defef2ba59f566a20cfa08351c9a7a7c85e45b9839a"
+    },
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/Build/slenderina.wasm.framework.unityweb",
+      "size": 94355,
+      "sha256": "2ecdd86a52e09788a877dc2162e66bc83f61b5e464b53f6632d83f4f46bd75f5"
+    },
+    {
+      "path": "html/540479aa-c272-4bb4-b52a-c5de014d0418/1/index.html",
+      "size": 11886,
+      "sha256": "3926e891e82daad12d0616036a13950bac42297a8524e8e5ac79e807d4c39f42"
+    }
+  ]
+}

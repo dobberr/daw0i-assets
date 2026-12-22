@@ -1,0 +1,44 @@
+{
+  "id": "4b9b35d7-c8eb-4507-b224-2a1fb000f24d",
+  "version": "1.0.6",
+  "totalBytes": 51258302,
+  "files": [
+    {
+      "path": "html/4b9b35d7-c8eb-4507-b224-2a1fb000f24d/1.0.6/Muddy%20Heights%202.data",
+      "size": 19801702,
+      "sha256": "a6b2e4011afc0e3e56db2ec285e2ace41882bbdf492f6166d47daaf5fcd48d8b"
+    },
+    {
+      "path": "html/4b9b35d7-c8eb-4507-b224-2a1fb000f24d/1.0.6/Muddy%20Heights%202.framework.js",
+      "size": 419547,
+      "sha256": "1b8270e5ceaa9d07b95c6e408c36b91bed68029004175e0b28ab12b03790b42f"
+    },
+    {
+      "path": "html/4b9b35d7-c8eb-4507-b224-2a1fb000f24d/1.0.6/Muddy%20Heights%202.loader.js",
+      "size": 13076,
+      "sha256": "942b2fc7f68cc79f9a5f22d4e7e00278b2b35aa1332789c790c6c6998cd1cc15"
+    },
+    {
+      "path": "html/4b9b35d7-c8eb-4507-b224-2a1fb000f24d/1.0.6/Muddy%20Heights%202.wasm",
+      "size": 31020291,
+      "sha256": "218ebe3c7aaf9e0122a480543fb750c3cb21ab3d437eb1f303f581380eaa9a2d",
+      "chunks": [
+        {
+          "path": "html/4b9b35d7-c8eb-4507-b224-2a1fb000f24d/1.0.6/Muddy%20Heights%202.wasm.part000",
+          "size": 20971520,
+          "sha256": "df7900589a34623faa0f1b23ca4aa1ab16d92f6ab8fb0150a88f60cc505bbfcb"
+        },
+        {
+          "path": "html/4b9b35d7-c8eb-4507-b224-2a1fb000f24d/1.0.6/Muddy%20Heights%202.wasm.part001",
+          "size": 10048771,
+          "sha256": "02e48d6e3f6f532c9186e20c47973b1aeb23a60fbc09baadbc38a7b8c864960e"
+        }
+      ]
+    },
+    {
+      "path": "html/4b9b35d7-c8eb-4507-b224-2a1fb000f24d/1.0.6/index.html",
+      "size": 3686,
+      "sha256": "04af78387897f89cb3cecf9de87b15257d9308c35c4f9b2b808b244d3422cfd0"
+    }
+  ]
+}

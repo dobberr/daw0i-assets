@@ -1,0 +1,97 @@
+{
+  "id": "58afd3c4-b29d-46fc-9cc1-db075fd43892",
+  "version": "2019.2.15.1.0",
+  "totalBytes": 20694518,
+  "files": [
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/Build/AmongUSWebPortByTSProllyFinalBuild9.data.unityweb",
+      "size": 15779211,
+      "sha256": "3c8acb4b2158d060faa9427992805837673c55c28f2751d44860663e7f9350ab"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/Build/AmongUSWebPortByTSProllyFinalBuild9.json",
+      "size": 500,
+      "sha256": "74d1fe9b88a52d943dab1a47f1fd6ce5ac4af06683c15d9962dbd9fac246b9aa"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/Build/AmongUSWebPortByTSProllyFinalBuild9.wasm.code.unityweb",
+      "size": 4555722,
+      "sha256": "c1319a941626d365e4dc79af570644a38ff0745a7e128463dee411514ed78efe"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/Build/AmongUSWebPortByTSProllyFinalBuild9.wasm.framework.unityweb",
+      "size": 81638,
+      "sha256": "82f2cfa5a4243cd7ba61b003691a4fe315eeb222092b4b900e3be3dab7df4414"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/Build/UnityLoader.js",
+      "size": 157128,
+      "sha256": "09cf226e3d59b235f51dceec11eccd0cab4e415a132af33a2eaa3e5354deddd9"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/StreamingAssets/peer.js",
+      "size": 92865,
+      "sha256": "ad5d8870d1e389914f9cba8d35be313c4327c69ee0a221e482e9bf7621136fe5"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/UnityProgress.js",
+      "size": 1186,
+      "sha256": "d0f54aef33f34fd123d1ebc048cf152e01294cb71809ce276e3e1304ba4e2830"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/favicon.ico",
+      "size": 13275,
+      "sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/fullscreen.png",
+      "size": 345,
+      "sha256": "922b2a609219c96962e2e7af9d27c1f1935881de617c9d5cb08fdb0d034cafdc"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/progressEmpty.Dark.png",
+      "size": 155,
+      "sha256": "3c901e72986f57b3dd474c5b8db981da26ec1d9ad92af9edc722172678c07d44"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/progressEmpty.Light.png",
+      "size": 159,
+      "sha256": "efbfdb9313bdc0489d96339cf4352c1a80bc953050cf9a6c06a7ced0c0f1a4e2"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/progressFull.Dark.png",
+      "size": 137,
+      "sha256": "2832fafec86b420ee29e0e2126b95767a22bff85d30dc90ed8de36246b395fd8"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/progressFull.Light.png",
+      "size": 142,
+      "sha256": "706765aced698c9790bb31eafd12b8161fadc46a62214926788a7a84cdc5fb51"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/progressLogo.Dark.png",
+      "size": 2343,
+      "sha256": "b95da4db2adc10af8bee6bfccb5246cc356b3164ce7caf6c7581c1002d64b71b"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/progressLogo.Light.png",
+      "size": 2259,
+      "sha256": "270d4f3c53ec8acbef1657520116e9bbd5efe074e4fc12db05fdb9a745ae96bb"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/style.css",
+      "size": 1668,
+      "sha256": "164c7f8cb3cbbbc7ff04bb9497dbcccaa535c43a46e7178ae53e6b46058bb9b4"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/TemplateData/webgl-logo.png",
+      "size": 3587,
+      "sha256": "f02bcd2abdd299a100ab8e2a339b3f414727816901ecda211d68cb7ba0705da0"
+    },
+    {
+      "path": "html/58afd3c4-b29d-46fc-9cc1-db075fd43892/2019.2.15.1.0/index.html",
+      "size": 2198,
+      "sha256": "d58e55f35f70064db0bd8bffc3e83ee1ee8aaf3ebaa178a3171d57b040b0b26d"
+    }
+  ]
+}

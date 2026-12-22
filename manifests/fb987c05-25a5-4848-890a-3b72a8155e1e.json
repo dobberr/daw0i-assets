@@ -1,0 +1,49 @@
+{
+  "id": "fb987c05-25a5-4848-890a-3b72a8155e1e",
+  "version": "2.5",
+  "totalBytes": 73004904,
+  "files": [
+    {
+      "path": "html/fb987c05-25a5-4848-890a-3b72a8155e1e/2.5/VVVVVV.data",
+      "size": 8423507,
+      "sha256": "b19640f2acdbd40a9d536fae5e67963f11af6c213012c1d86322d3968bb367e4"
+    },
+    {
+      "path": "html/fb987c05-25a5-4848-890a-3b72a8155e1e/2.5/VVVVVV.js",
+      "size": 254292,
+      "sha256": "ca76dc7262ef8d2f45196857d6db3dd07579271e3b39cfbd3bfd5ab465f5cf3c"
+    },
+    {
+      "path": "html/fb987c05-25a5-4848-890a-3b72a8155e1e/2.5/VVVVVV.wasm",
+      "size": 2918457,
+      "sha256": "4f8d8fd4eb9a78d30ba3adc7c968eba903a84938a0cbc5cd6004662895f1caa1"
+    },
+    {
+      "path": "html/fb987c05-25a5-4848-890a-3b72a8155e1e/2.5/data.zip",
+      "size": 61405423,
+      "sha256": "c767809594f6472da9f56136e76657e38640d584164a46112250ac6293ecc0ea",
+      "chunks": [
+        {
+          "path": "html/fb987c05-25a5-4848-890a-3b72a8155e1e/2.5/data.zip.part000",
+          "size": 20971520,
+          "sha256": "e95b83ba85b60f12d238acddd15db9b3fd6ee6f6a851793ce74f07ed5a57b625"
+        },
+        {
+          "path": "html/fb987c05-25a5-4848-890a-3b72a8155e1e/2.5/data.zip.part001",
+          "size": 20971520,
+          "sha256": "bab0334ed710a662caaed987a1f4227ad37844a6befc31cbe9846ff617d9fbcd"
+        },
+        {
+          "path": "html/fb987c05-25a5-4848-890a-3b72a8155e1e/2.5/data.zip.part002",
+          "size": 19462383,
+          "sha256": "7e856fda8156be53f9ae6804b5a02d59a23fff8ab1942cc4bcd2c3fafd029398"
+        }
+      ]
+    },
+    {
+      "path": "html/fb987c05-25a5-4848-890a-3b72a8155e1e/2.5/index.html",
+      "size": 3225,
+      "sha256": "cf701057978e66888da4903c65f7846a21221e05f57847e0f280eab364cb166b"
+    }
+  ]
+}

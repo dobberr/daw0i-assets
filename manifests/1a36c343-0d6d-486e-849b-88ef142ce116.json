@@ -1,0 +1,27 @@
+{
+  "id": "1a36c343-0d6d-486e-849b-88ef142ce116",
+  "version": "1",
+  "totalBytes": 7051126,
+  "files": [
+    {
+      "path": "html/1a36c343-0d6d-486e-849b-88ef142ce116/1/SpaceCadetPinball.data",
+      "size": 2285418,
+      "sha256": "53eea8defa123fc74d602fb89fea87afdaedd93ab8d106f46c75130ce5afd902"
+    },
+    {
+      "path": "html/1a36c343-0d6d-486e-849b-88ef142ce116/1/SpaceCadetPinball.js",
+      "size": 218317,
+      "sha256": "7b79176a84fda4463f53d0bf3588aac57596d63715166904ad32dd3978db5610"
+    },
+    {
+      "path": "html/1a36c343-0d6d-486e-849b-88ef142ce116/1/SpaceCadetPinball.wasm",
+      "size": 4539452,
+      "sha256": "842e7313bf64f22bf1b0214ced3d143a13e5b0f06113996a3b4a19e6f7c1c857"
+    },
+    {
+      "path": "html/1a36c343-0d6d-486e-849b-88ef142ce116/1/index.html",
+      "size": 7939,
+      "sha256": "6cb71d9e48e652f35d4fc205bec737dfbb9afbee41009b8bd6c439b8a9a09ced"
+    }
+  ]
+}

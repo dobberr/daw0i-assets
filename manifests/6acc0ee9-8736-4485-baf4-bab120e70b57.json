@@ -1,0 +1,47 @@
+{
+  "id": "6acc0ee9-8736-4485-baf4-bab120e70b57",
+  "version": "1",
+  "totalBytes": 30157533,
+  "files": [
+    {
+      "path": "html/6acc0ee9-8736-4485-baf4-bab120e70b57/1/index.apple-touch-icon.png",
+      "size": 18440,
+      "sha256": "7ed165a07dc3dbc26705ba0405a9c5f7d1ab0e2f7adb604b92bad6917139dc72"
+    },
+    {
+      "path": "html/6acc0ee9-8736-4485-baf4-bab120e70b57/1/index.audio.worklet.js",
+      "size": 7124,
+      "sha256": "622d3f3fb82742d463a384c275af5e7d7a61164f1d6976c4543891aee89167f4"
+    },
+    {
+      "path": "html/6acc0ee9-8736-4485-baf4-bab120e70b57/1/index.html",
+      "size": 3590,
+      "sha256": "1084ed29e43eee643ce582dcda5b1febd3fb02395cd469f6419f7a51248ca0f7"
+    },
+    {
+      "path": "html/6acc0ee9-8736-4485-baf4-bab120e70b57/1/index.icon.png",
+      "size": 18553,
+      "sha256": "8353a648fdd0d3691f27ab37438cc48636283739d33bd5225c91e51b1a8b9011"
+    },
+    {
+      "path": "html/6acc0ee9-8736-4485-baf4-bab120e70b57/1/index.js",
+      "size": 356357,
+      "sha256": "7b65774c717aa302667b24d906ba5bded5970191e3331ab31d222f45f9337743"
+    },
+    {
+      "path": "html/6acc0ee9-8736-4485-baf4-bab120e70b57/1/index.pck",
+      "size": 16401888,
+      "sha256": "7fbd0a1d02f6b4378eb03453cd901ee5a931250e159793a5c0b43106b331a218"
+    },
+    {
+      "path": "html/6acc0ee9-8736-4485-baf4-bab120e70b57/1/index.png",
+      "size": 122,
+      "sha256": "57745f80280a52379c1c6233d56f4ce7ae15f0493c78e4c86022b78916614068"
+    },
+    {
+      "path": "html/6acc0ee9-8736-4485-baf4-bab120e70b57/1/index.wasm",
+      "size": 13351459,
+      "sha256": "f33819d5d87dff916629461a33b831165a12abc654a9ba04fdb0036f6dd9a7d3"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "d4fbbcf1-f1cd-41b7-b771-1223dc4a25f7",
+  "version": "0.1.5c",
+  "totalBytes": 26012655,
+  "files": [
+    {
+      "path": "html/d4fbbcf1-f1cd-41b7-b771-1223dc4a25f7/0.1.5c/Build/WebBuilds.data",
+      "size": 9280260,
+      "sha256": "0f78d7006db609be3ecf19286474095ea1f45ba34fad31c71bb3c93e2b1e1a40"
+    },
+    {
+      "path": "html/d4fbbcf1-f1cd-41b7-b771-1223dc4a25f7/0.1.5c/Build/WebBuilds.framework.js",
+      "size": 499838,
+      "sha256": "e3e32b1ef429bbd9858525e4fe6a4b663c6cec056922bd3d46ba0904ad3761af"
+    },
+    {
+      "path": "html/d4fbbcf1-f1cd-41b7-b771-1223dc4a25f7/0.1.5c/Build/WebBuilds.loader.js",
+      "size": 10565,
+      "sha256": "05d8b994b4602e3c7498fee1cfb2a4231cb858d5011976593a03a9adfb6e1282"
+    },
+    {
+      "path": "html/d4fbbcf1-f1cd-41b7-b771-1223dc4a25f7/0.1.5c/Build/WebBuilds.wasm",
+      "size": 16219318,
+      "sha256": "9dbad6df561c313044f617a8096a93dd403c1b002d80f866ce1b3de21f6aabce"
+    },
+    {
+      "path": "html/d4fbbcf1-f1cd-41b7-b771-1223dc4a25f7/0.1.5c/index.html",
+      "size": 2674,
+      "sha256": "e753ac8184ff947c71177ebeda62eaaca9c953b6c62acdc0a3412ff7970ce5a9"
+    }
+  ]
+}

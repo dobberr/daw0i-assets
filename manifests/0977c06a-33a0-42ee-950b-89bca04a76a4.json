@@ -1,0 +1,92 @@
+{
+  "id": "0977c06a-33a0-42ee-950b-89bca04a76a4",
+  "version": "1.05",
+  "totalBytes": 98071558,
+  "files": [
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/.DS_Store",
+      "size": 6148,
+      "sha256": "67463528486204420395fe4108f4638329fe1fb19e588f6d661c0c1d35b37739"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/Build/ultrakill.data.unityweb.part1",
+      "size": 20866662,
+      "sha256": "87e730fed44b2edc7b93c0602d12916b7582ff4b70c91bb1116941f52107b4d6"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/Build/ultrakill.data.unityweb.part2",
+      "size": 20866662,
+      "sha256": "027de586fc9d090f6b4376ef68da61aa45ad5a720328e0fd4cb2a26d308e7215"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/Build/ultrakill.data.unityweb.part3",
+      "size": 20866662,
+      "sha256": "1935176f119043601aff4eb6a8d2ad7aabaec4a0731cb3e32bc2321230866a67"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/Build/ultrakill.data.unityweb.part4",
+      "size": 10636979,
+      "sha256": "4431c0bc3c6be945f5441123776241b9f96d85d28b99a7b1b92d0d65993eeeea"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/Build/ultrakill.framework.js.unityweb",
+      "size": 401879,
+      "sha256": "7b36a53c65e18f0c76c3da542620f8379a88ee15e2e42397d77ccbcf9f99253f"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/Build/ultrakill.loader.js",
+      "size": 42615,
+      "sha256": "372631dbc7ded5c793e83546c9b554170e3dd71f19b4bfa2aedd5414de6029a5"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/Build/ultrakill.wasm.unityweb.part1",
+      "size": 20866662,
+      "sha256": "cf9d3ef841ad658487979cabf43e219adb48dcdf8be5920d7c138b06229f3b28"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/Build/ultrakill.wasm.unityweb.part2",
+      "size": 3503426,
+      "sha256": "0ccb9d56015728882a3506c23a2c22ef72bf75e07e1b61d8e2b06f00cf6a8ff1"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/TemplateData/favicon.ico",
+      "size": 2305,
+      "sha256": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/TemplateData/fullscreen-button.png",
+      "size": 175,
+      "sha256": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/TemplateData/progress-bar-empty-dark.png",
+      "size": 96,
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/TemplateData/progress-bar-full-dark.png",
+      "size": 74,
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/TemplateData/style.css",
+      "size": 1428,
+      "sha256": "53080c2b597e94c25ffccbb95dd6de27f71159e18623cc33b375c203233f5a20"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/TemplateData/unity-logo-dark.png",
+      "size": 3042,
+      "sha256": "c1b72d26c096487dabc948b54bc203f8dac7ed4e3f5733918798e858acb4b159"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/TemplateData/webgl-logo.png",
+      "size": 2947,
+      "sha256": "b30c3af2a4538c6edf5f2411953760641dfa257f2a4cc5b88d671aa243b1f12f"
+    },
+    {
+      "path": "html/0977c06a-33a0-42ee-950b-89bca04a76a4/1.05/index.html",
+      "size": 3796,
+      "sha256": "5b23bc75ce999051462d60e34f54153a909f6dc534864b9ff98e07ace413957f"
+    }
+  ]
+}

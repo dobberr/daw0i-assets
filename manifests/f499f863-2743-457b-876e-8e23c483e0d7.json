@@ -1,0 +1,127 @@
+{
+  "id": "f499f863-2743-457b-876e-8e23c483e0d7",
+  "version": "1",
+  "totalBytes": 83342535,
+  "files": [
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/Build/countryballs.data.part1",
+      "size": 20866662,
+      "sha256": "f30d3f4dd5ea50161ba9005eeb8dd93f474d539f2226161a6e30a1698c2c908d"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/Build/countryballs.data.part2",
+      "size": 17948373,
+      "sha256": "5fe97ac1b6128da7d819fdf49be9d8c035af89968891e398cc3359a84cb6f598"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/Build/countryballs.framework.js",
+      "size": 440672,
+      "sha256": "27a5fb7931a3b65be0b1152fe2fd37a4804ca124049994dd1ee7ed8520c64ab5"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/Build/countryballs.loader.js",
+      "size": 23804,
+      "sha256": "3cbef11a3bdde2dfdb2c19ba3be4350607e8b9ace39e3daf71420fe78dc974a7"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/Build/countryballs.wasm.part1",
+      "size": 20866662,
+      "sha256": "108c6621fafcf2ff735e1ca263317bbf1ff905dd48d211189ec6f87851eeb3ec"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/Build/countryballs.wasm.part2",
+      "size": 20866662,
+      "sha256": "2f6157204e1616f77a5a208f669e0961a517f0a20f9787f0c7ae7f89449e9a9d"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/Build/countryballs.wasm.part3",
+      "size": 2217273,
+      "sha256": "e8cbb10d44777777fb0192c8dea129c1dd90b1c94ef5dbd357a0e4a15105029c"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/StreamingAssets/english_mainMenu.json",
+      "size": 15885,
+      "sha256": "2f520474759ca2199504ddd3a17816aa8c44c953a7e307ff0e6494cb7bd4a8df"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/StreamingAssets/google-services-desktop.json",
+      "size": 904,
+      "sha256": "cb575dfe20ad2e2176a1d1ad2710aa3f112bba1cd73fcfbc9110a29949f39911"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/StreamingAssets/hindi_mainMenu.json",
+      "size": 25692,
+      "sha256": "da2176603013ad485697c9b1f3fa7cd1f3881ef1e8fd75c5e3b6d973377f933b"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/StreamingAssets/marathi_1.json",
+      "size": 148,
+      "sha256": "d923694233758320c997cfdf0f7282ca49af45f79463a20a038d0bfeee9a8c53"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/StreamingAssets/marathi_mainMenu.json",
+      "size": 41094,
+      "sha256": "753db1664fa6277e6270e936dd9707f1408d3d3c1cf14978cb87ede6da4fc607"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/favicon.ico",
+      "size": 2305,
+      "sha256": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/icons/unity-logo-dark.png",
+      "size": 5615,
+      "sha256": "2a17a891a3b95af68c081f18842ac29b562a383caf70fdd29f7cdfd8b372c936"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/icons/unity-logo-light.png",
+      "size": 5589,
+      "sha256": "1f99c24a7017ee876ce7c000b69b334a778dd3f6d79262a114143332847ed5b5"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/progress-bar-empty-dark.png",
+      "size": 96,
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/progress-bar-empty-light.png",
+      "size": 109,
+      "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/progress-bar-full-dark.png",
+      "size": 74,
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/progress-bar-full-light.png",
+      "size": 84,
+      "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/style.css",
+      "size": 1287,
+      "sha256": "b84eeebbeb76d563611037c28ddde2d6f6ef541439c8a40fb50c6bc7216f2101"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/unity-logo-dark.png",
+      "size": 3042,
+      "sha256": "c1b72d26c096487dabc948b54bc203f8dac7ed4e3f5733918798e858acb4b159"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/unity-logo-light.png",
+      "size": 3077,
+      "sha256": "002990aea0d946833cadc1519d5b7e50a4570bd537a0517dd79a59d3eec84da7"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/TemplateData/webmemd-icon.png",
+      "size": 1670,
+      "sha256": "c56f5494640cedda273aad38d58e6ab9da625d5b3f4d875c0ff92c6192a569c2"
+    },
+    {
+      "path": "html/f499f863-2743-457b-876e-8e23c483e0d7/1/index.html",
+      "size": 5756,
+      "sha256": "64e46c966a76bcc5f7f6508d967c7768e8e5cf9af73f01c6dd4cdd8056d816aa"
+    }
+  ]
+}

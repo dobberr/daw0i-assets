@@ -1,0 +1,81 @@
+{
+  "id": "627d6c52-7f04-4889-bb3b-78c15aa0e151",
+  "version": "1",
+  "totalBytes": 83383337,
+  "files": [
+    {
+      "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.apple-touch-icon.png",
+      "size": 9697,
+      "sha256": "b2a099f439efe3dfe3cc2d9c76ddd99ed2526263a9dd4f427314365c03c4c76b"
+    },
+    {
+      "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.html",
+      "size": 5444,
+      "sha256": "80eb50024067b36334f64d69839b1dde2f804f06ae6618de498032a5dce53f02"
+    },
+    {
+      "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.icon.png",
+      "size": 14423,
+      "sha256": "6cd6763f98731d434678a14bc662d6658187b84a82a5b9477313b8f8743ff967"
+    },
+    {
+      "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.js",
+      "size": 315645,
+      "sha256": "ffc3898b59fba6f5af0c02f76e5ee526cc061e65c7d2d6f4f98186876cea15c4"
+    },
+    {
+      "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.pck",
+      "size": 45109436,
+      "sha256": "98cbdf9a77d9e50f40e4d24a1186f90bcd617a118581ffc8e6437c27a08591cf",
+      "chunks": [
+        {
+          "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.pck.part000",
+          "size": 20971520,
+          "sha256": "3b95c4c37b3264705ee62ad1da9ad47fc214a0dccace42bc5cfb70b65e8a18e3"
+        },
+        {
+          "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.pck.part001",
+          "size": 20971520,
+          "sha256": "b7cd5cd797fb2497f7a1a6484ac2ba0032a57f3334a3160b6a7e14c90976d4b8"
+        },
+        {
+          "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.pck.part002",
+          "size": 3166396,
+          "sha256": "f72804ae4f8ec2ebc06daae2ab86ea5c41a6e8d92a3b3e9afcf8116ac4b8b1fa"
+        }
+      ]
+    },
+    {
+      "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.png",
+      "size": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.wasm",
+      "size": 37896978,
+      "sha256": "a7f772811c728a540ff559a91742ef025f9dc6de1947a09dd9f5cf8c93bf85c7",
+      "chunks": [
+        {
+          "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.wasm.part000",
+          "size": 20971520,
+          "sha256": "9b08482e602bb36fe8cdb3a5995304f2f4c3d074de0b37abd913c63632ff8c36"
+        },
+        {
+          "path": "html/627d6c52-7f04-4889-bb3b-78c15aa0e151/1/index.wasm.part001",
+          "size": 16925458,
+          "sha256": "a9cc6d3d4b68130376f939331d08a0d7b14166a205badb2d69f551abb8d089bf"
+        }
+      ]
+    }
+  ]
+}

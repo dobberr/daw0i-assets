@@ -1,0 +1,37 @@
+{
+  "id": "d71d4da5-d7f3-4071-9e6a-24c3501458f3",
+  "version": "1",
+  "totalBytes": 19173074,
+  "files": [
+    {
+      "path": "html/d71d4da5-d7f3-4071-9e6a-24c3501458f3/1/Build/UnityLoader.js",
+      "size": 157128,
+      "sha256": "09cf226e3d59b235f51dceec11eccd0cab4e415a132af33a2eaa3e5354deddd9"
+    },
+    {
+      "path": "html/d71d4da5-d7f3-4071-9e6a-24c3501458f3/1/Build/adofaiii4.data.unityweb",
+      "size": 13679647,
+      "sha256": "c7f892307ab913f38eec924103f698471290900c622b16d7124f827acaedc44f"
+    },
+    {
+      "path": "html/d71d4da5-d7f3-4071-9e6a-24c3501458f3/1/Build/adofaiii4.json",
+      "size": 480,
+      "sha256": "711cda744eb1ba67c95acd71b48127025936776be319fdf393f189e06b6bd41d"
+    },
+    {
+      "path": "html/d71d4da5-d7f3-4071-9e6a-24c3501458f3/1/Build/adofaiii4.wasm.code.unityweb",
+      "size": 5238989,
+      "sha256": "6ce8faa5dfd4734c1bd84b22d629ac222c0cf3a0d093fd8b3e606e390fc582a6"
+    },
+    {
+      "path": "html/d71d4da5-d7f3-4071-9e6a-24c3501458f3/1/Build/adofaiii4.wasm.framework.unityweb",
+      "size": 95636,
+      "sha256": "2f863694735141f8cb7970bb1556105b5bd7054aae8b93425007821b04c974ba"
+    },
+    {
+      "path": "html/d71d4da5-d7f3-4071-9e6a-24c3501458f3/1/index.html",
+      "size": 1194,
+      "sha256": "f486207cd0bb3200a43d75a0fbc53696f992e48616b7fcacfc168eb8f72c717c"
+    }
+  ]
+}

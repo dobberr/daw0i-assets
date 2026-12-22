@@ -1,0 +1,32 @@
+{
+  "id": "c915ea59-2ce9-4f48-825e-5d74e63d9702",
+  "version": "1",
+  "totalBytes": 19404700,
+  "files": [
+    {
+      "path": "html/c915ea59-2ce9-4f48-825e-5d74e63d9702/1/before%20close%20web.data.unityweb",
+      "size": 13340814,
+      "sha256": "429043a53d30dc32ed024cdffd0dcfe1a80027d1904e4c150be8a28cb30fac06"
+    },
+    {
+      "path": "html/c915ea59-2ce9-4f48-825e-5d74e63d9702/1/before%20close%20web.framework.js.unityweb",
+      "size": 70729,
+      "sha256": "0313081c858e8bd2713552149a7545feed042ae0d06019b4bb91a13e90377ed2"
+    },
+    {
+      "path": "html/c915ea59-2ce9-4f48-825e-5d74e63d9702/1/before%20close%20web.loader.js",
+      "size": 106810,
+      "sha256": "e3dfa404adfc5ce3e9e6b68ea31d7c85a6f100249aee05921617c394132823ff"
+    },
+    {
+      "path": "html/c915ea59-2ce9-4f48-825e-5d74e63d9702/1/before%20close%20web.wasm.unityweb",
+      "size": 5881413,
+      "sha256": "9f76b496e189a96f0da6f0c9dd24315a24f80f1cfb5d36726e5595983e2cb952"
+    },
+    {
+      "path": "html/c915ea59-2ce9-4f48-825e-5d74e63d9702/1/index.html",
+      "size": 4934,
+      "sha256": "7496b101a6e80f973146293fc4b0a27e25ce2dc44dfacb0699eb86d2b061f35c"
+    }
+  ]
+}

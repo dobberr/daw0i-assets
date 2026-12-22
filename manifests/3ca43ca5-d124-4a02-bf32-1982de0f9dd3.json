@@ -1,0 +1,182 @@
+{
+  "id": "3ca43ca5-d124-4a02-bf32-1982de0f9dd3",
+  "version": "1",
+  "totalBytes": 47212675,
+  "files": [
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/container-flats.glb",
+      "size": 2425896,
+      "sha256": "bc213fee19b947837019dd3f9dc8f36b3bbaaba6dcd4b01d92f85e73056532aa"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/corner-block.glb",
+      "size": 4727064,
+      "sha256": "7ab96f126901865910b11747c32e07e3e2ba99359fba72dd3580d5c40742554d"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/fire-stairs.glb",
+      "size": 1268512,
+      "sha256": "7ad9e211107a803e7773122b96cfe021aa56a0b32fdd7985c0c69eeb1c5f990f"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/hologram-fish.glb",
+      "size": 1027352,
+      "sha256": "0b2f0e36a2a62f7798299284c53f11d8da34d8f3493c294eb435a4db87f62f7a"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/neon-sign.glb",
+      "size": 616936,
+      "sha256": "58844385ee6d824aa1d30da452e086c9c3c21838425f54a431383a782c79f162"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/noodle-stall.glb",
+      "size": 1702732,
+      "sha256": "ff360c90bcc68a54550ab21c8017798a4e0874ec0d9f55bb29a1c0f3d9c384a0"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/pipe-wall.glb",
+      "size": 905736,
+      "sha256": "671706482e960dff1933eb88e4bb5512cd3a201fd338756e94eee84f926fd3d2"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/power-pole.glb",
+      "size": 1248508,
+      "sha256": "3d161d182aec4753f656b8e881e158c18805c1dc524e2d8e35bc7ced1b6372fa"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/rooftop-screen.glb",
+      "size": 1035112,
+      "sha256": "ad315bab889cba1c033decc5e0f9835d993ca37db91996ed19961cb978503412"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/sign-wall.glb",
+      "size": 1912448,
+      "sha256": "fd460819a580f0dab06e4ab044ec4cee8d513695703c12d357fa8f9a9eb7a2e2"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/skywalk.glb",
+      "size": 1345440,
+      "sha256": "5d4e17856a98d40901c0bdd901cc5243da1511f2cb4d438ddbc6b707b063fdb8"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/street-kiosk.glb",
+      "size": 1104416,
+      "sha256": "f0330f977cc37b31053122142cc8b2082c0b6bd408a24f80fc47ea3e064e8973"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/tower-block.glb",
+      "size": 7525988,
+      "sha256": "30b7ff5ef8f2d8d122c98fa22d6a7c19defa811a16ab766fb55559dbc9b79c02"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/cyber/vending-machines.glb",
+      "size": 1090016,
+      "sha256": "61e95f393f24baff1750526b1a212064fa748a29d7b61586543b6423c1997d0a"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/enemies/spider.bin",
+      "size": 1153164,
+      "sha256": "98e026eabc9d401a97620c11f28aa8e006fd9d1f840517db130a0dfef2589629"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/enemies/spider.json",
+      "size": 1765,
+      "sha256": "13feb7fde1170195f17043c7911f5f3a6192c6474a3218c6bba131f83613c60a"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/enemies/spider_base.webp",
+      "size": 344760,
+      "sha256": "c8643bddfd8163e70828c87c1f583bfb157686689493169c461b57fb9e5e3615"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/enemies/spider_nrm.webp",
+      "size": 156238,
+      "sha256": "9fad4fecdf5e86df3a89514bb9f5b8482231a2f95773883c0bfacc78cb344805"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/enemies/spider_orm.webp",
+      "size": 265508,
+      "sha256": "24d772252d4ded52912e343aba63b5cbe11faafedd7f102c40bc4d791dfbfabd"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/heli/uh60.glb",
+      "size": 3490380,
+      "sha256": "cf82f101e468b4842329cca4741d24bd31bb9e96ddcdcde1910c8e1fc351f4e2"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/icon.png",
+      "size": 114695,
+      "sha256": "569a36989a054dde45844969df7d68b42b047f1eae4435dd06bfbce061c05e05"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/icon.svg",
+      "size": 1479,
+      "sha256": "7cb1b36576a11a3751c7465c301f4583733f957d6e11d84734e83f2993074f51"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/menu/ep1.webp",
+      "size": 13578,
+      "sha256": "1879d19e3f0fd8490cdc2210c0c8c6a47e37d85778ed46bf0581b87ff1ebc828"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/menu/ep2.webp",
+      "size": 15636,
+      "sha256": "aad0f91c2599da005db05a9c0160233bf49ead60e072c19aa910e7bac8ae8618"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/menu/ep3.webp",
+      "size": 11068,
+      "sha256": "6728e3cfe9b2f6b5818d2f49fce8e8fb8cb9ba9a3c3617cd0da299cd0e846943"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/menu/ep4.webp",
+      "size": 1920,
+      "sha256": "10a1e5a31bcf5376177e9db73c5b83784ebc5330f08f07f105f37545866d9160"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/menu/ep5.webp",
+      "size": 20692,
+      "sha256": "b95ae210584f797493c8c25b55622591ea165762ff59ec4fee6ba5886a98ec4f"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/weapons/ak47.glb",
+      "size": 1239028,
+      "sha256": "679401131faf7356d40288aff60bf0926bc021cd09c73e8a747bbc222bfd4c7e"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/weapons/halyard.glb",
+      "size": 1192204,
+      "sha256": "f66c13a0de01f19a866c083c7de47311afcd3cf4031c379888c3881d8ac5b77b"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/weapons/m4.glb",
+      "size": 723892,
+      "sha256": "1b928a5f0bb6b438a13a8bb74b531af1e8960ee720e487122b7957fc3782db00"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/weapons/m4a1.glb",
+      "size": 1904392,
+      "sha256": "57777a09528c1fd610a94baca29865f5beb7b058d03557b357f4a63393597ce1"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/assets/weapons/quad.glb",
+      "size": 1684144,
+      "sha256": "7c0253ec59369c850cb99b55547de15c8f4bccb85b539344f801ebf7348e6121"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/game.js",
+      "size": 6855297,
+      "sha256": "2aa63cdea592ba9eae448e8b311b50025caeaa11f12fe8961bc330d71e6a5db7"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/index.html",
+      "size": 990,
+      "sha256": "d5f994db280aeddd943c4f28ae544f2fe45241e021758eb4352266551479e15e"
+    },
+    {
+      "path": "html/3ca43ca5-d124-4a02-bf32-1982de0f9dd3/1/styles.css",
+      "size": 85689,
+      "sha256": "b13a0c80cc29f177d4a58b892e1fe79ab6642135cb22472ec124ade67f9cb919"
+    }
+  ]
+}

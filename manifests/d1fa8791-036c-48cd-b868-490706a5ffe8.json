@@ -1,0 +1,89 @@
+{
+  "id": "d1fa8791-036c-48cd-b868-490706a5ffe8",
+  "version": "2025.08.11-01-PC",
+  "totalBytes": 100061087,
+  "files": [
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/11.4/compat/love.js",
+      "size": 325433,
+      "sha256": "384cfa486cb0179f7fe1ff2f2af4522a9911662c59c87618eced9e8058185983"
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/11.4/compat/love.wasm",
+      "size": 4720726,
+      "sha256": "bc467e26a4f018a57671bb20837b13c6e4a4df5108c39f67fef3920bd6208038"
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/11.4/release/love.js",
+      "size": 386177,
+      "sha256": "3ee8a8e8fed0ff779e1bfbece9ce590cabe685c0b7c99646bed8b1897a02c3b0"
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/11.4/release/love.wasm",
+      "size": 4746105,
+      "sha256": "85ac6d41577f18f84afec34fd32356e0aad43363078ff239f554d3d46cbe812d"
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/11.4/release/love.worker.js",
+      "size": 3422,
+      "sha256": "b30348257b16516b9dbc9eef7c538fc25b66fa044bda5b59ee9bed7d81a8cf32"
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/game.love",
+      "size": 89852548,
+      "sha256": "a06afbe17e1bc2abd58fcd179df9361de6675307b494c0df6d517aab6beb1a89",
+      "chunks": [
+        {
+          "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/game.love.part000",
+          "size": 20971520,
+          "sha256": "b8a4b435573762caa329f141c54a21e52d46f41a3bc901c3f4b4c957f48b709b"
+        },
+        {
+          "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/game.love.part001",
+          "size": 20971520,
+          "sha256": "baac85904a2959f5d5a59bed995081c9774f93ed52338763d38e736f9b282f41"
+        },
+        {
+          "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/game.love.part002",
+          "size": 20971520,
+          "sha256": "9e151e9875a34d23235c733d5678b30deda215c2f7c2706d98c838398db61b6c"
+        },
+        {
+          "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/game.love.part003",
+          "size": 20971520,
+          "sha256": "e6b7603e0b40969f1ec13c7f1dabc6e750ef51c6048724e2bfbac6b93d0ff3bb"
+        },
+        {
+          "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/game.love.part004",
+          "size": 5966468,
+          "sha256": "b4cde8a23ff1220076cbc82a732de880b8daaaf3329689f40dae6029d36fa9c0"
+        }
+      ]
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/index.html",
+      "size": 413,
+      "sha256": "9f5783d8a09ac4d275f28a7505b1f4d28655d46988ceb8e0810ce31cac2316cf"
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/lua/normalize1.lua",
+      "size": 3737,
+      "sha256": "ab67e3cff297217da24b508f3fca4fbd52fb44c3b068b1f49010c720df56820b"
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/lua/normalize2.lua",
+      "size": 2477,
+      "sha256": "b792a54348eccf050bdfe844ee99340209decc8b2facb12b078ce715e8e0cdfa"
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/player.js",
+      "size": 14814,
+      "sha256": "8d5a166325f3bae871dc0be5f28af1bb91b02130c03fe0c0321aa2d67def8684"
+    },
+    {
+      "path": "html/d1fa8791-036c-48cd-b868-490706a5ffe8/2025.08.11-01-PC/style.css",
+      "size": 5235,
+      "sha256": "384a689da71e9e26652eb7af4573ca882d26c51c99f94ed72ae4ed6815f0979f"
+    }
+  ]
+}

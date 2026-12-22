@@ -1,0 +1,52 @@
+{
+  "id": "0f2f96f6-09ad-47e8-a288-7df5eb8e8644",
+  "version": "1",
+  "totalBytes": 70855896,
+  "files": [
+    {
+      "path": "html/0f2f96f6-09ad-47e8-a288-7df5eb8e8644/1/Build/UnityLoader.js",
+      "size": 256018,
+      "sha256": "8a4a304f103812ca4eed96b9f2dc41013eb8706acf28e3c1bb07be5db51259a2"
+    },
+    {
+      "path": "html/0f2f96f6-09ad-47e8-a288-7df5eb8e8644/1/Build/jellydrift.data.unityweb.part1",
+      "size": 20866662,
+      "sha256": "4867c58ce66b1d80053be954fdf7e7989a74153626434762e854ee8b01d8cfaf"
+    },
+    {
+      "path": "html/0f2f96f6-09ad-47e8-a288-7df5eb8e8644/1/Build/jellydrift.data.unityweb.part2",
+      "size": 20866662,
+      "sha256": "10899cd893ee041806cb6a1cb4726c0e7ef57729585ad59765c0729000f97e18"
+    },
+    {
+      "path": "html/0f2f96f6-09ad-47e8-a288-7df5eb8e8644/1/Build/jellydrift.data.unityweb.part3",
+      "size": 2363275,
+      "sha256": "46f1cf229e719ac6fa098166dee4558e2b78d0391a4ac91fa9c4cc1d66ef874c"
+    },
+    {
+      "path": "html/0f2f96f6-09ad-47e8-a288-7df5eb8e8644/1/Build/jellydrift.json",
+      "size": 442,
+      "sha256": "06805e8e4caad8de625040d53a3914453c3abd1f05478ea1cbacb0dfff77ae3e"
+    },
+    {
+      "path": "html/0f2f96f6-09ad-47e8-a288-7df5eb8e8644/1/Build/jellydrift.wasm.code.unityweb.part1",
+      "size": 20866662,
+      "sha256": "5ce29febfc4681165e0b33af0b853773f51bd7f06ad3e304d9f3f961c6cee01c"
+    },
+    {
+      "path": "html/0f2f96f6-09ad-47e8-a288-7df5eb8e8644/1/Build/jellydrift.wasm.code.unityweb.part2",
+      "size": 4863463,
+      "sha256": "656bb9141d8ec8b2305feb5fe7371ecc2fa9a39ce619da9dc23ae3fed1210f9a"
+    },
+    {
+      "path": "html/0f2f96f6-09ad-47e8-a288-7df5eb8e8644/1/Build/jellydrift.wasm.framework.js",
+      "size": 769559,
+      "sha256": "8a6442996519a80c69dd7700beb7440b02bbb4587b33fd0ea8d06ab5c0699302"
+    },
+    {
+      "path": "html/0f2f96f6-09ad-47e8-a288-7df5eb8e8644/1/index.html",
+      "size": 3153,
+      "sha256": "0f830f711eebf0fb19ef073fefd387989dbf673dfd7f09ec46d74b2faeac21d4"
+    }
+  ]
+}

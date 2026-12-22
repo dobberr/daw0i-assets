@@ -1,0 +1,24 @@
+{
+  "id": "19a787b3-6e46-4fed-95a1-fb13e221a755",
+  "version": "1",
+  "totalBytes": 33554432,
+  "files": [
+    {
+      "path": "emulation/19a787b3-6e46-4fed-95a1-fb13e221a755/1/19a787b3-6e46-4fed-95a1-fb13e221a755.z64",
+      "size": 33554432,
+      "sha256": "49acd3885f13b0730119b78fb970911cc8aba614fe383368015c21565983368d",
+      "chunks": [
+        {
+          "path": "emulation/19a787b3-6e46-4fed-95a1-fb13e221a755/1/19a787b3-6e46-4fed-95a1-fb13e221a755.z64.part000",
+          "size": 20971520,
+          "sha256": "2500a87f2c5b6f518b21a20fd3d0017794e8184c3705816a2f53970b7e1bd45f"
+        },
+        {
+          "path": "emulation/19a787b3-6e46-4fed-95a1-fb13e221a755/1/19a787b3-6e46-4fed-95a1-fb13e221a755.z64.part001",
+          "size": 12582912,
+          "sha256": "02a6e793a362f0f9f7abecfe88d47cd4c07b72104dcc4a58a99c3bff01f6f401"
+        }
+      ]
+    }
+  ]
+}

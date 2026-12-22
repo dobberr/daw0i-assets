@@ -1,0 +1,44 @@
+{
+  "id": "bb50117c-c4f3-4370-b6b4-af8ea9f2ffc6",
+  "version": "1.1.2",
+  "totalBytes": 55612889,
+  "files": [
+    {
+      "path": "html/bb50117c-c4f3-4370-b6b4-af8ea9f2ffc6/1.1.2/index.data",
+      "size": 46736131,
+      "sha256": "9071a9b6e542961991a3dfa46df5583547d14fe83bcde22c7d686af15590247c",
+      "chunks": [
+        {
+          "path": "html/bb50117c-c4f3-4370-b6b4-af8ea9f2ffc6/1.1.2/index.data.part000",
+          "size": 20971520,
+          "sha256": "ff824515ca5566cf0ce95f928a9e24836ad9109a274370bf32aa256ea03171ad"
+        },
+        {
+          "path": "html/bb50117c-c4f3-4370-b6b4-af8ea9f2ffc6/1.1.2/index.data.part001",
+          "size": 20971520,
+          "sha256": "f731a79da97d923dbf63a0fb65b98c8eae0139acc52926ef40520966f40bf26c"
+        },
+        {
+          "path": "html/bb50117c-c4f3-4370-b6b4-af8ea9f2ffc6/1.1.2/index.data.part002",
+          "size": 4793091,
+          "sha256": "4a1a81e1bb683c1c5c9acf9d6d40bb2dfcb825e69c4d9b378f65ea61da305e46"
+        }
+      ]
+    },
+    {
+      "path": "html/bb50117c-c4f3-4370-b6b4-af8ea9f2ffc6/1.1.2/index.html",
+      "size": 6309,
+      "sha256": "e03ad5f4a3a88bd372400b835fda79d8be7a186c9dd03fd6d35c0b718961feae"
+    },
+    {
+      "path": "html/bb50117c-c4f3-4370-b6b4-af8ea9f2ffc6/1.1.2/index.js",
+      "size": 435217,
+      "sha256": "fa610494f9b1e9b17acbbf5c9dcbb4be5588a47322d018d03616857c871d2dc0"
+    },
+    {
+      "path": "html/bb50117c-c4f3-4370-b6b4-af8ea9f2ffc6/1.1.2/index.wasm",
+      "size": 8435232,
+      "sha256": "1ad0144b7993d3ee9b7f0f6b49061b351abea528387cabae11f12893b7d6580f"
+    }
+  ]
+}

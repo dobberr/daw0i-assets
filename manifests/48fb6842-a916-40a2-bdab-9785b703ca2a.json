@@ -1,0 +1,117 @@
+{
+  "id": "48fb6842-a916-40a2-bdab-9785b703ca2a",
+  "version": "1",
+  "totalBytes": 94349267,
+  "files": [
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/Raft-WEBGL-try3.json",
+      "size": 259,
+      "sha256": "abe8789da0ea2db74f87f8f762d460836d27fb145fd3167d0b7648fb5dca9c00"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/Raft-WEBGL.asm.code.unityweb.part1",
+      "size": 16481013,
+      "sha256": "503867befed3740f567388c5e19f3133bdc3c89a3e0b8814610e5344aca98984"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/Raft-WEBGL.asm.code.unityweb.part2",
+      "size": 16481012,
+      "sha256": "e4b96ad4abee3e25bc75a3a01f8f2ff252016c56207aade75a92317d94272f44"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/Raft-WEBGL.asm.framework.unityweb",
+      "size": 450306,
+      "sha256": "3481dc28220e97bdd1e87dff100ffa5752b6025b236be0a7b637169be1168d5b"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/Raft-WEBGL.asm.memory.unityweb",
+      "size": 1812017,
+      "sha256": "42117e78f9ca43eb92d023b850e1c8b3b5902c7a10980f2573feda860776eeac"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/Raft-WEBGL.data.unityweb.part1",
+      "size": 19623432,
+      "sha256": "df06248b66de163db3b49343a92b86de1713711f43943621f494a68590028fd4"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/Raft-WEBGL.data.unityweb.part2",
+      "size": 19623432,
+      "sha256": "08eaf6589cf9224b0fdb312b94e0e3ae38d79f92449c7c05cf62ea49909a8c12"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/Raft-WEBGL.data.unityweb.part3",
+      "size": 19623430,
+      "sha256": "98fb633f35a551d564722798cc95c2a120f9ce8c553238dbe659c9a2d808c03f"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/Raft-WEBGL.json",
+      "size": 259,
+      "sha256": "abe8789da0ea2db74f87f8f762d460836d27fb145fd3167d0b7648fb5dca9c00"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/Build/UnityLoader.js",
+      "size": 224816,
+      "sha256": "c04ac752b54eb64ff0650930416112e54158a90a1b038ac0381f95eda71ef3bf"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/UnityProgress.js",
+      "size": 1186,
+      "sha256": "d0f54aef33f34fd123d1ebc048cf152e01294cb71809ce276e3e1304ba4e2830"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/favicon.ico",
+      "size": 13275,
+      "sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/fullscreen.png",
+      "size": 345,
+      "sha256": "922b2a609219c96962e2e7af9d27c1f1935881de617c9d5cb08fdb0d034cafdc"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/progressEmpty.Dark.png",
+      "size": 155,
+      "sha256": "3c901e72986f57b3dd474c5b8db981da26ec1d9ad92af9edc722172678c07d44"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/progressEmpty.Light.png",
+      "size": 159,
+      "sha256": "efbfdb9313bdc0489d96339cf4352c1a80bc953050cf9a6c06a7ced0c0f1a4e2"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/progressFull.Dark.png",
+      "size": 137,
+      "sha256": "2832fafec86b420ee29e0e2126b95767a22bff85d30dc90ed8de36246b395fd8"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/progressFull.Light.png",
+      "size": 142,
+      "sha256": "706765aced698c9790bb31eafd12b8161fadc46a62214926788a7a84cdc5fb51"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/progressLogo.Dark.png",
+      "size": 2343,
+      "sha256": "b95da4db2adc10af8bee6bfccb5246cc356b3164ce7caf6c7581c1002d64b71b"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/progressLogo.Light.png",
+      "size": 2259,
+      "sha256": "270d4f3c53ec8acbef1657520116e9bbd5efe074e4fc12db05fdb9a745ae96bb"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/style.css",
+      "size": 1669,
+      "sha256": "bd487a85b8c46f09c610be56958e82ab6844dafa762c301006f42dda204ca85e"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/TemplateData/webgl-logo.png",
+      "size": 3587,
+      "sha256": "f02bcd2abdd299a100ab8e2a339b3f414727816901ecda211d68cb7ba0705da0"
+    },
+    {
+      "path": "html/48fb6842-a916-40a2-bdab-9785b703ca2a/1/index.html",
+      "size": 4034,
+      "sha256": "f50f86b8d009bcba39c0248e4c2be8c77218ac418e71f487d6ed73a5b3284fdf"
+    }
+  ]
+}

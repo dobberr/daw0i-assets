@@ -1,0 +1,67 @@
+{
+  "id": "af0c945d-1134-40ea-b722-85481fde67fa",
+  "version": "1.5f",
+  "totalBytes": 101247208,
+  "files": [
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/975MaruSC-Bold.ttf",
+      "size": 1149992,
+      "sha256": "a8730b4e062b63ff32024758923b7c692714734a06dcc36c0cb8d29b0e6814c8"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/Localized_text_PTC.csv",
+      "size": 218274,
+      "sha256": "821a68d5508fccf4f12d2cce8419213804889dd988d81fb59169c0efc6870274"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/audio-worklet.js",
+      "size": 491,
+      "sha256": "2778ebde816db029b39666f54a59ec8ea5aefa786c67f103b891a7668c35c9ab"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/game.unx.part1",
+      "size": 20866662,
+      "sha256": "58b36752e59388621a20793bae3dd98fbc3f8a2208bb8101c3f062c0e7fba6a9"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/game.unx.part2",
+      "size": 20866662,
+      "sha256": "19ff40c0de4119c6464a2b90f75e484976f7cc3932ecc41148d305e52d0e7ff4"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/game.unx.part3",
+      "size": 20866662,
+      "sha256": "df0e49ac146901e90ca844c8fb28e7b301ea6a4463d8b89249dbc26a3b1a8c5c"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/game.unx.part4",
+      "size": 20866662,
+      "sha256": "a6e947244142b5866df8136034dbb96f175513a209f90828ba43e95f9ce8de50"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/game.unx.part5",
+      "size": 10537402,
+      "sha256": "64b6bf575b2d7f201001c6f73da1d0c48c8066048e3a288236e0bef50df11697"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/index.html",
+      "size": 14727,
+      "sha256": "38cc2be6f0abe1b86250a9e690c2782b646c2a2e073be1cdfd45f4fbeb2ada80"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/options.ini",
+      "size": 70,
+      "sha256": "7a793a198719cf853350c232b4c2a6a6e1a4396ca4c699685fc5e2c6e27a395c"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/runner.js",
+      "size": 169393,
+      "sha256": "3398b8adf3713c5d27b71658a6fe5e4fe2f35a39371271990812508213d1bf4b"
+    },
+    {
+      "path": "html/af0c945d-1134-40ea-b722-85481fde67fa/1.5f/runner.wasm",
+      "size": 5690211,
+      "sha256": "bff4af4fdf22b0e6bf9c37bb0187350d2f9bbe19a7ab306fe53af178f32f07e5"
+    }
+  ]
+}

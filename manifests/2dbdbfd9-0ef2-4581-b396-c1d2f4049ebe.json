@@ -1,0 +1,47 @@
+{
+  "id": "2dbdbfd9-0ef2-4581-b396-c1d2f4049ebe",
+  "version": "1",
+  "totalBytes": 52697087,
+  "files": [
+    {
+      "path": "html/2dbdbfd9-0ef2-4581-b396-c1d2f4049ebe/1/5db40605896b9147a8a1.wasm",
+      "size": 13261527,
+      "sha256": "34381be95bbb4fcf93f5bf24843bedd0cc8ce811735602d460a8d0b954ac8a98"
+    },
+    {
+      "path": "html/2dbdbfd9-0ef2-4581-b396-c1d2f4049ebe/1/DumbWaysToDie.mp4",
+      "size": 16667201,
+      "sha256": "00e349f8323c823a8e811e81efdd1caa8e2e209bac889bb544324481a10ab351"
+    },
+    {
+      "path": "html/2dbdbfd9-0ef2-4581-b396-c1d2f4049ebe/1/core.ruffle.e1ab5671fe9d69a41e55.js",
+      "size": 91893,
+      "sha256": "94076ad1a7b9dc6e3f1bc2d5250583712a27529433750a00bdf3938f0c01a3bd"
+    },
+    {
+      "path": "html/2dbdbfd9-0ef2-4581-b396-c1d2f4049ebe/1/core.ruffle.f89dddb9f2e76e2d314e.js",
+      "size": 95755,
+      "sha256": "caaf141211fb878d2b9a1195d970eb93ba3348027b275fef7fa767d265c42a68"
+    },
+    {
+      "path": "html/2dbdbfd9-0ef2-4581-b396-c1d2f4049ebe/1/f9db7455c2c80fac021b.wasm",
+      "size": 13060464,
+      "sha256": "97e568b98da91ac2b9ecb5dee5e0371b7e0d84688381aee576e1d70138441f58"
+    },
+    {
+      "path": "html/2dbdbfd9-0ef2-4581-b396-c1d2f4049ebe/1/index.html",
+      "size": 548,
+      "sha256": "c81a51a7072a46cf9710fa9b35e872519f43827523ecd9d78f610f6606718d3f"
+    },
+    {
+      "path": "html/2dbdbfd9-0ef2-4581-b396-c1d2f4049ebe/1/main.swf",
+      "size": 9168832,
+      "sha256": "9322514a5d4a36b3c690e364a7926f294686c6450768decc5a6e0acb14baec8e"
+    },
+    {
+      "path": "html/2dbdbfd9-0ef2-4581-b396-c1d2f4049ebe/1/ruffle.js",
+      "size": 350867,
+      "sha256": "452b305d6305292570d2f7c8f1b939e69d8ea7a384fb66eb0a0d11abd45b94ee"
+    }
+  ]
+}

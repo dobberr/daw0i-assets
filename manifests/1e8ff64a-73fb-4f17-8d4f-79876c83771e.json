@@ -1,0 +1,102 @@
+{
+  "id": "1e8ff64a-73fb-4f17-8d4f-79876c83771e",
+  "version": "1",
+  "totalBytes": 101691807,
+  "files": [
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/Build/LaMadriguera.data.part1",
+      "size": 20866662,
+      "sha256": "3db28ac412081088e07b5d07f04d9245f382d72e49b160315753df156e2ef2b3"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/Build/LaMadriguera.data.part2",
+      "size": 20866662,
+      "sha256": "85c56521f3c586a5f7ab39e7391564cbdf9cb104e3ad3e70fa043c456ebfe3fb"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/Build/LaMadriguera.data.part3",
+      "size": 20866662,
+      "sha256": "aa8380495de6753de62bff336a5f572cfe295b668f3911f1587f89de636f7a92"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/Build/LaMadriguera.data.part4",
+      "size": 20866662,
+      "sha256": "01cb9e7ae8a08bc26f1108a7ff5ca9178fbee294a635c338f0f0d52de8169341"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/Build/LaMadriguera.data.part5",
+      "size": 3505236,
+      "sha256": "9ced0c3a4fb58adce97d0159c966cae626f002bba8133dd4a88c4e84ac49fb5e"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/Build/LaMadriguera.framework.js",
+      "size": 484543,
+      "sha256": "37d9176cacaa2b4c87f179b6ba1e9365f5d3f3b30094c2f6be2a50e2c4f2cc63"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/Build/LaMadriguera.loader.js",
+      "size": 10913,
+      "sha256": "c0487671e3619a5f7569661465698c03965cd48899d796b2b8e9518ad18f50c7"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/Build/LaMadriguera.wasm",
+      "size": 14200558,
+      "sha256": "007dd290c129d58ea6b3f602d27381693a75316cdf653bed9bf6cb7b2cb718fb"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/favicon.ico",
+      "size": 13275,
+      "sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/fullscreen-button.png",
+      "size": 175,
+      "sha256": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/progress-bar-empty-dark.png",
+      "size": 96,
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/progress-bar-empty-light.png",
+      "size": 109,
+      "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/progress-bar-full-dark.png",
+      "size": 74,
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/progress-bar-full-light.png",
+      "size": 84,
+      "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/style.css",
+      "size": 1285,
+      "sha256": "82f6817403148497e903633ecc46569c13c8765d0dcf8cb5e67a0bccdd905786"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/unity-logo-dark.png",
+      "size": 1108,
+      "sha256": "4e105c5e3e467c0d20a83e445d18f55b966065bd1a1b05c4648733bf656ac43d"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/unity-logo-light.png",
+      "size": 1108,
+      "sha256": "4c5d8f2b641c51b9f85402aa951aee1b9d899a4dd50d1a511b08f07955fd722f"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/TemplateData/webgl-logo.png",
+      "size": 2031,
+      "sha256": "d8cb599074964a456d3804a23ad53c8c16b4e6ba74f3c226b5570354dc8285af"
+    },
+    {
+      "path": "html/1e8ff64a-73fb-4f17-8d4f-79876c83771e/1/index.html",
+      "size": 4564,
+      "sha256": "081a66c8bf951f994656ec948c3cd25fcceb2a14b6b466264e3224f955cc01cb"
+    }
+  ]
+}

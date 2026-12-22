@@ -1,0 +1,62 @@
+{
+  "id": "0a2f132c-e236-4075-b789-ace5d5954097",
+  "version": "1",
+  "totalBytes": 86951037,
+  "files": [
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.html",
+      "size": 8304,
+      "sha256": "b79073586893a7ecd4020638360a40a5ad8dcd8c8e1197a9b9f40d116f655053"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.icon.png",
+      "size": 35581,
+      "sha256": "c5973d66b3dcfd915f15388f93f0ca6daf720d3f19fb522b54dc8444125844a4"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.js",
+      "size": 272262,
+      "sha256": "123651c35cbaaad10f02630aa8eeb46ad3c488d75eb1ddba5e234e5e3d531ce8"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.pck.part1",
+      "size": 16809568,
+      "sha256": "ecfdc924e572171dd08ffacdacfa3548007edef325e41c6d2434308e2e0b4021"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.pck.part2",
+      "size": 16809568,
+      "sha256": "2ef71f1c163a6529deb1d1a2f9ba0bac6f48e7200ceb00357ac0a759d45a232c"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.pck.part3",
+      "size": 16809568,
+      "sha256": "b62a66efdd12c98864667acb3bd459f5e82b7b9d6a3b9c42a8976b77011855b9"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.png",
+      "size": 35581,
+      "sha256": "c5973d66b3dcfd915f15388f93f0ca6daf720d3f19fb522b54dc8444125844a4"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.wasm.part1",
+      "size": 18080167,
+      "sha256": "7ab557afe6b375c8956adada0bbc991c8f17a0ba3a03c1dd4e9935030002d9f0"
+    },
+    {
+      "path": "html/0a2f132c-e236-4075-b789-ace5d5954097/1/index.wasm.part2",
+      "size": 18080167,
+      "sha256": "1d6855c9bc140919ee8d64bbc0444645ecb09309ce512059f773ca837675e6f0"
+    }
+  ]
+}

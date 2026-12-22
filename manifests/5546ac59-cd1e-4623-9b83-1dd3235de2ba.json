@@ -1,0 +1,86 @@
+{
+  "id": "5546ac59-cd1e-4623-9b83-1dd3235de2ba",
+  "version": "1.5.9.8",
+  "totalBytes": 87272856,
+  "files": [
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/Build/sfsim.data",
+      "size": 33510569,
+      "sha256": "597ecacbdd31ce48b8e69123c6313437f26b6aac10ba4c6196bb803bb26e0e9c",
+      "chunks": [
+        {
+          "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/Build/sfsim.data.part000",
+          "size": 20971520,
+          "sha256": "9b5a4771e260599c6a46938a32c5c7c471130b169714d83557418eabb83a49ed"
+        },
+        {
+          "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/Build/sfsim.data.part001",
+          "size": 12539049,
+          "sha256": "b2e0edb414499f1a2bd921a2897eea999350c856c65b4f10b11ef199c0e444a3"
+        }
+      ]
+    },
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/Build/sfsim.framework.js",
+      "size": 470956,
+      "sha256": "38a78f6d7a0bf9333cb81e0e7a63593a0c26bf7572c00351cc26e42cd9356388"
+    },
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/Build/sfsim.loader.js",
+      "size": 106661,
+      "sha256": "dcbd343c155da16f0b736613d3c1b266e2f61323c763b80c1fb4c350dce49ce2"
+    },
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/Build/sfsim.wasm",
+      "size": 53177209,
+      "sha256": "901245546862a11811b18f279357cd9d07996dc23b327da897de84eae503fd2c",
+      "chunks": [
+        {
+          "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/Build/sfsim.wasm.part000",
+          "size": 20971520,
+          "sha256": "5e31c4811b35c7387474d2dd85b63c7102c73b1ebca2c620266e27f4d4cccb24"
+        },
+        {
+          "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/Build/sfsim.wasm.part001",
+          "size": 20971520,
+          "sha256": "252bed373f6691f05ea975a8c6e04ad972ef6dac5e26253e50edf07676593a62"
+        },
+        {
+          "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/Build/sfsim.wasm.part002",
+          "size": 11234169,
+          "sha256": "07fac14d2c795743d6e3133c07f0485597418f84719afeb33498c3f0ab5cd1f9"
+        }
+      ]
+    },
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/StreamingAssets/UnityServicesProjectConfiguration.json",
+      "size": 411,
+      "sha256": "589817cf2835300c9d48181fca41db58f4925348b6a120170d58c59f0d68e280"
+    },
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/StreamingAssets/agconnect-services.json",
+      "size": 1770,
+      "sha256": "b67eb4cfa46b7a42ac45c80f6ae277a1cb014fe65365193b4c2f56b710627591"
+    },
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/StreamingAssets/build_info",
+      "size": 53,
+      "sha256": "8fda7a64a46c5f3de2a1375ea884bd706bb34aa57c358dbda9d7f4c271feb2b0"
+    },
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/StreamingAssets/google-services-desktop.json",
+      "size": 875,
+      "sha256": "619207452cb6243580baac89dd0c741ee103ea121428181367ab096ce855338c"
+    },
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/TemplateData/favicon.ico",
+      "size": 2305,
+      "sha256": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f"
+    },
+    {
+      "path": "html/5546ac59-cd1e-4623-9b83-1dd3235de2ba/1.5.9.8/index.html",
+      "size": 2047,
+      "sha256": "eb78a41147d50b24215b389db76aec0351a740d5960ea8bf4b4f78084b214dff"
+    }
+  ]
+}

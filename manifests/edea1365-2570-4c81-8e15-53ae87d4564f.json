@@ -1,0 +1,49 @@
+{
+  "id": "edea1365-2570-4c81-8e15-53ae87d4564f",
+  "version": "2.0.0",
+  "totalBytes": 43773648,
+  "files": [
+    {
+      "path": "html/edea1365-2570-4c81-8e15-53ae87d4564f/2.0.0/Build/WebGLBuild.data",
+      "size": 19418463,
+      "sha256": "f37db70a1f0be14c8ab52995db1e7268691eabd7f008590d6a1fb9fbeea23f0d"
+    },
+    {
+      "path": "html/edea1365-2570-4c81-8e15-53ae87d4564f/2.0.0/Build/WebGLBuild.framework.js",
+      "size": 409305,
+      "sha256": "a48a35005499814a9d961cb23b5eb400baf9cde3960c3cd6efc738abe8a2fba1"
+    },
+    {
+      "path": "html/edea1365-2570-4c81-8e15-53ae87d4564f/2.0.0/Build/WebGLBuild.loader.js",
+      "size": 12579,
+      "sha256": "f2c90d334dad48937fd6a093e0728a6147ad71c73e326871cb0cb35722b16d7e"
+    },
+    {
+      "path": "html/edea1365-2570-4c81-8e15-53ae87d4564f/2.0.0/Build/WebGLBuild.wasm",
+      "size": 23928698,
+      "sha256": "7809d70e5ec3803dfc7218790581f924ecbff7d5f33d9b680d658c7a6b310a3d",
+      "chunks": [
+        {
+          "path": "html/edea1365-2570-4c81-8e15-53ae87d4564f/2.0.0/Build/WebGLBuild.wasm.part000",
+          "size": 20971520,
+          "sha256": "07345a31339932faacce0e01ad85f1946d252e1fce45423fe90ebe6db44102c4"
+        },
+        {
+          "path": "html/edea1365-2570-4c81-8e15-53ae87d4564f/2.0.0/Build/WebGLBuild.wasm.part001",
+          "size": 2957178,
+          "sha256": "213433d3892f16864b34b2b585fe945ead038af854c63bd7b09dde1f459761b7"
+        }
+      ]
+    },
+    {
+      "path": "html/edea1365-2570-4c81-8e15-53ae87d4564f/2.0.0/favicon.png",
+      "size": 2002,
+      "sha256": "d2dec84a1130935be5bc918fcef6998684a7dfcdc673a73a78cd9153c00f7dfc"
+    },
+    {
+      "path": "html/edea1365-2570-4c81-8e15-53ae87d4564f/2.0.0/index.html",
+      "size": 2601,
+      "sha256": "34d3140d83b5d8f86c82bd95174d92d5ae33805bbaad10fb71c0a7e45bad22fd"
+    }
+  ]
+}

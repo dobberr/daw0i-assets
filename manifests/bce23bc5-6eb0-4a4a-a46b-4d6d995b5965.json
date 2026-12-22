@@ -1,0 +1,17 @@
+{
+  "id": "bce23bc5-6eb0-4a4a-a46b-4d6d995b5965",
+  "version": "1",
+  "totalBytes": 4857475,
+  "files": [
+    {
+      "path": "html/bce23bc5-6eb0-4a4a-a46b-4d6d995b5965/1/SyobonAction.data",
+      "size": 1733655,
+      "sha256": "c81b2680b6552303a7344c46aba1bddab5deeaf02993ef34d7c1acd395b33ec5"
+    },
+    {
+      "path": "html/bce23bc5-6eb0-4a4a-a46b-4d6d995b5965/1/index.html",
+      "size": 3123820,
+      "sha256": "0b41c9ec70c3010e39639c73a15677f1ca2859182f7252a36e7c565844d4be46"
+    }
+  ]
+}

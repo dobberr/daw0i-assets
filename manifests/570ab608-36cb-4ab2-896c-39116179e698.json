@@ -1,0 +1,37 @@
+{
+  "id": "570ab608-36cb-4ab2-896c-39116179e698",
+  "version": "1.2.3",
+  "totalBytes": 1789707,
+  "files": [
+    {
+      "path": "html/570ab608-36cb-4ab2-896c-39116179e698/1.2.3/candybox2.js",
+      "size": 1688960,
+      "sha256": "7090adf541285c3bd3c0ce32e60d0146e85258f47a648879d1ede98b5baa9f28"
+    },
+    {
+      "path": "html/570ab608-36cb-4ab2-896c-39116179e698/1.2.3/css/design.css",
+      "size": 3639,
+      "sha256": "8c69df33af97b31aa784d1c8d26aa709c52e761baae83fb297892d98115d3fd1"
+    },
+    {
+      "path": "html/570ab608-36cb-4ab2-896c-39116179e698/1.2.3/faq.html",
+      "size": 2830,
+      "sha256": "b2aec8acf3f6c71d34afacae8179ae0f9cab99c1cfe346ad1eaee9c8bc444409"
+    },
+    {
+      "path": "html/570ab608-36cb-4ab2-896c-39116179e698/1.2.3/favicon.png",
+      "size": 329,
+      "sha256": "3ae68d1d12c41666fa4b2f52d86a052cb7e81c6291734921e7f2f9f81177973e"
+    },
+    {
+      "path": "html/570ab608-36cb-4ab2-896c-39116179e698/1.2.3/index.html",
+      "size": 1320,
+      "sha256": "725b772a94ccf609a1506d0beac4b5d38bbdd6fcb84c82f54d3bcb2f30f746c6"
+    },
+    {
+      "path": "html/570ab608-36cb-4ab2-896c-39116179e698/1.2.3/libs/jquery-1.9.1.min.js",
+      "size": 92629,
+      "sha256": "c12f6098e641aaca96c60215800f18f5671039aecf812217fab3c0d152f6adb4"
+    }
+  ]
+}

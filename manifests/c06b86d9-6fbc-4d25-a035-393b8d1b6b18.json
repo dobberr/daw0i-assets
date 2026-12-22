@@ -1,0 +1,672 @@
+{
+  "id": "c06b86d9-6fbc-4d25-a035-393b8d1b6b18",
+  "version": "1",
+  "totalBytes": 23370353,
+  "files": [
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/atlases/gameplay.json",
+      "size": 79305,
+      "sha256": "09821c016edb1b72cd3aaef3f7fbda5437e6856cde178b6c64d45efe5cc9414f"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/atlases/gameplay.png",
+      "size": 1116168,
+      "sha256": "358b13a645ef78e39a834e2cb4b1bd2ba63848f6096c245f93d3d68c734fbc41"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/atlases/ui.json",
+      "size": 13109,
+      "sha256": "fa57193bce24fbc8e8f21da82e2abac6e144acb4f8cd5490bded978f7652ac28"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/atlases/ui.png",
+      "size": 322512,
+      "sha256": "3a9086d0b3c620c717d521fa797e193711d19e83bb72538b4090fef7f4821459"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/css/app.css",
+      "size": 1933,
+      "sha256": "cf0488aadb857812890516a944425c92eed80188a2824e331a5d3ff19d6ab18a"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/fonts/main.fnt",
+      "size": 23607,
+      "sha256": "7df14e501a128a8da0d03300faf840f5bc7ee6892d54a576e1114ce2a2c56f42"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/fonts/main.png",
+      "size": 123314,
+      "sha256": "6c1985ed6ab708fb08c793a787c1577f03802d567d7eeda2aede84b2562bae01"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/fonts/mainAppearTxt.fnt",
+      "size": 8021,
+      "sha256": "1564b2e1b962b1d5ba1d91bae992d5dd0278bd0a337debfb0a25da2ecc5df3b2"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/fonts/mainAppearTxt.png",
+      "size": 124760,
+      "sha256": "d758a319f95c0c852650eb9eada09e4c904429beaa8ae8d372e2c266c1aee734"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/icon.jpeg",
+      "size": 57583,
+      "sha256": "228bb717dcb6bf50476b7898507ed49c2091c53285b5286635ec095f67cdfc91"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/icon.png",
+      "size": 115492,
+      "sha256": "b791e2f901315c80af31208a9627a65966099576f59d234b5b8e5605eaad787c"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/images/darkOverlay.png",
+      "size": 29409,
+      "sha256": "43b92d0aa1b97213090f43e6390662f71b48373a6e2c9b20c670f1eca14e58b1"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/images/level-image-area.png",
+      "size": 10357,
+      "sha256": "22706e6a1a6ebea3830764729ad87d3a378ad75707b064870251e1a0392e71e1"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/images/logo_challenges.png",
+      "size": 61431,
+      "sha256": "16a9b3181ea13198140f8e4ec801df490fbaf104d0318677e2b358fa5643912b"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/images/logo_vex.png",
+      "size": 100998,
+      "sha256": "b9133a2230d0379fddf0a757273febee7f2bdcdf0c005dcb0011ed9332dd2ffd"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/images/menu-background-image.png",
+      "size": 168956,
+      "sha256": "453cac55fc46adce0e7c9be82eec13ea4f7e7157c61717cfe9598cb779421493"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/json/contracted.json",
+      "size": 948,
+      "sha256": "1bfa020bb0f3432f8faa626fa0c1aec920404fc2d03b2c8cfef7543c54460874"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/json/domains.json",
+      "size": 8092,
+      "sha256": "3d5ab7c79e844cbc75c24e9737673de535402339c865ce5968ddbd0fc26163c6"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/json/internal.json",
+      "size": 1241,
+      "sha256": "b135f4f30db915c7df00d561b30161f1c38ecb240676759d6d2cc3baf15aeb03"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/json/sitelock.json",
+      "size": 1176,
+      "sha256": "223db9b067398ebd8d58254b80ca209240563a7dbc2f9f2668a0dfa2970c14c8"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/json/special.json",
+      "size": 1102,
+      "sha256": "3ff09b2bd5f7ba1868f8f564e6c41f9799b53209e1fb8f0ac6209200d130ef40"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/balance.json",
+      "size": 144,
+      "sha256": "611e3a087f5b003323c709bff28cbd87bead32c5b1eff20d06d063b7d9ee5d70"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/config.json",
+      "size": 525,
+      "sha256": "60b13b097bbe70e213ad526a9671e1e3c0a7a8f3cdc5e34f43ea82d8f58b191f"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/levels.json",
+      "size": 140682,
+      "sha256": "cf4b0fa69851e9ab44dc57a840f70fe05f6a5478fa20ab4b901ad45f19c39891"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/locale_de.json",
+      "size": 1039,
+      "sha256": "4e08c423c4251a4a5994b1e61a101b1b5ee3d8c68023c7527c89922314fed65d"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/locale_en.json",
+      "size": 906,
+      "sha256": "92c0a72b1f0328b2cde77f207a1de40dddb43fdf98b0f306495a5cca8548eba0"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/locale_es.json",
+      "size": 1025,
+      "sha256": "13a53f9c56f7ae3a77e5c87e37b0734eef050b950a8e068269c62ea054b604ae"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/locale_fr.json",
+      "size": 1100,
+      "sha256": "9e08d38be35b10395b88e28bee96f8c3c0667689242aa9fd474409a763c8532d"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/locale_it.json",
+      "size": 1014,
+      "sha256": "a26f9eb0cd79df494f90d2ec9efd95da905310f03cafa90ae0e4b81d8b26fdd2"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/locale_ja.json",
+      "size": 1081,
+      "sha256": "6c1636ffeeeb29dee83a489140152123f212918e9ab4d5b956ffa2cf51c66204"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/locale_nl.json",
+      "size": 1033,
+      "sha256": "5cca22ac6d4c48e5d06d740301cd99d7cc61fc4d6132117d6372a5bd420d0151"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/jsons/locale_ru.json",
+      "size": 1519,
+      "sha256": "ab579a0f85d5531792cf5ff8e7f32fa1a0ffe30957ddf5543d3de14872e3503d"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/blockDestroy.ogg",
+      "size": 15704,
+      "sha256": "ec1bc044feb9cd0e1a3cf9f4d949b870fe8232ff81bd8f865cd1cef2cf036fe0"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/bounce1.ogg",
+      "size": 14444,
+      "sha256": "cd103995264223acc592954452682ad4e803ef5d12dbd3ba4b1026150702aa37"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/buttonAccept.ogg",
+      "size": 13852,
+      "sha256": "620ac10f555b1572824309a00a4b6eb024378ab2f189a64fc385e84000f77d50"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/buttonClick.ogg",
+      "size": 16487,
+      "sha256": "d41af8454de79ed8043a449bc47fa39d4211b9565385ebfcaaa618b93c97fead"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/cannonEnter.ogg",
+      "size": 20521,
+      "sha256": "dd4cc9be7d81137137576e459a15886ea3035919834e6d6ebbd378c04569bbbe"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/cannonFire.ogg",
+      "size": 19068,
+      "sha256": "4856acf401fafc6c0a15187990c04912550cb0a79941a89f1f81990422d6fd12"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/connect.ogg",
+      "size": 7542,
+      "sha256": "640fad74c70a8246427e1bf21a13204626e9ce747e620eab291de0de725a7c3d"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/connectHang.ogg",
+      "size": 9583,
+      "sha256": "827f1922069475955a1317abfb3f82f5b8c5aa33effe9c53255ddfd440b0dff7"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/count.ogg",
+      "size": 6064,
+      "sha256": "75a4a10555530c07a32d22bedac1cff86b330821f737a69ba7166bb8451d7b72"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/death1.ogg",
+      "size": 11973,
+      "sha256": "603dcf2182cde87026e7490782e58a6e9c297a2f05eab28438f7285633a7cb05"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/death2.ogg",
+      "size": 11958,
+      "sha256": "fd32ccaa1d914be141dfddc39f6f3d27b49fda0c955538eacf16946eaa36305f"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/defeat.ogg",
+      "size": 15497,
+      "sha256": "31358116aab7e4fc3a528b2f36ed57b4cd455dacce42f44347987b16047d4621"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/ding.ogg",
+      "size": 15113,
+      "sha256": "a91afe25852371e6a6f5aa271e32623318c6012adc0ef5456376eeae2e593865"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/doubleJump.ogg",
+      "size": 11597,
+      "sha256": "5b77e0f849b568aeab3ce9fd0c3a1009d478194f50a30c325666a8d53a7db506"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/downgrade.ogg",
+      "size": 19159,
+      "sha256": "fcf8defadfb3493c54f90042a599efc47df3de86910500bccce7e2bca48d7c47"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/electricity.ogg",
+      "size": 21833,
+      "sha256": "1f5eb3b861b766ef764613af573da2a249e41fcfd1162648b3e46dc1097c036b"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/explosion.ogg",
+      "size": 35591,
+      "sha256": "ad4a7be45efd7c53a50277ad8c3ae19b376f0bf540e59cb09811ec6531ec6f26"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/fall.ogg",
+      "size": 20911,
+      "sha256": "4fa87379c081a6ad6f25d12f88500b6b5c26bf5e84c9e86dc18e5fb55bc9aa33"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/fallingBlock.ogg",
+      "size": 13007,
+      "sha256": "9fdd7d03f7dc099d72ddb90965e1040f8dc78e8bee034dbdf8a1e5d4d0b07cb0"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/footstep1.ogg",
+      "size": 5397,
+      "sha256": "f32529c8bac5369be7b4167c1127d692620f60cbc98110975e64b36f10240d7a"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/footstep2.ogg",
+      "size": 5504,
+      "sha256": "e93565a24e20599d055ae4fa5fe3caeac26f9a24c94651018ccb5bffff0f54ce"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/footstep3.ogg",
+      "size": 5509,
+      "sha256": "30c9df4daf2cceb1b988a85f785dd84b758ab9bf4689a140dc2377bdeee31474"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/footstep4.ogg",
+      "size": 5435,
+      "sha256": "f412bad545d9888b7ea847ef4ef174273bff3be90344ef44e8bd73ddb4a80f35"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/footstep5.ogg",
+      "size": 5433,
+      "sha256": "b09f5e7bcd482fb370a8c9eca83fa8a073281980d83e032718d1fed9b77050b1"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/footstep6.ogg",
+      "size": 5853,
+      "sha256": "2345441709886e61230d39e12b91a817efa9263ba3d040f88c1bd480eecac437"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/freeStar.ogg",
+      "size": 20844,
+      "sha256": "c39983ebd08bacf91a21f54e1b73a7d2be027aeeb20e8d45b3ccbff79356ba60"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/glassSmash.ogg",
+      "size": 23224,
+      "sha256": "98ba72247bfe83c45a24425de0dda01db36f63f87936873dff6cb0b8b5f3d630"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/hit.ogg",
+      "size": 7142,
+      "sha256": "81bb120620ed2a29b6683ec5a3e23ceb777f53cb9c03b40ec4de3eab4f01a9f0"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/jump.ogg",
+      "size": 10102,
+      "sha256": "165d47533c75e650b03284958115593871dea8d7200eae945d68004840079a49"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/kickBlock.ogg",
+      "size": 18561,
+      "sha256": "f6c791d19d0323f995096b6566e1b187f256eb23e08248eeb69d1f9668bb102e"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/kite.ogg",
+      "size": 38262,
+      "sha256": "0bdcf9e007814cc789cc49bb09ffc660e868914578442e175383595b56f40754"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/land.ogg",
+      "size": 7880,
+      "sha256": "b8edc9088e15ac4d085d8d4721c17dfde6c4f85b07d8dd9c50e1670f528ce4f8"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/laserFire.ogg",
+      "size": 16462,
+      "sha256": "bfa7fb9bb877d335d3279eb1eb2cd786d8940298af2d00736000b42d266d4598"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_1.ogg",
+      "size": 438574,
+      "sha256": "304738033b3b9b316f145137a1d919378e0b4ecc145f9cc9d61e4f45f989cd51"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_10.ogg",
+      "size": 327446,
+      "sha256": "ea92db8fda877599a2c778b916d69c43763f2ed978a679e899a170f5b3694675"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_2.ogg",
+      "size": 194290,
+      "sha256": "9d05a3bcd112166c0ec535fdd4252e14730c8dad738354861d2d1e154001ab7c"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_3.ogg",
+      "size": 254844,
+      "sha256": "a088e4c20b1456ecff3f45252d3e2ebe0b4b01a062c9c05705740c61e1838c0f"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_4.ogg",
+      "size": 301159,
+      "sha256": "0250e27b0b08d73588181f4946bf2ee03d69474bbe6c7c228a555875b0a4e90c"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_5.ogg",
+      "size": 260093,
+      "sha256": "ba4861128517c056118443f3e6b2efd036bb569094c14938ec1b60593ae4492c"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_6.ogg",
+      "size": 279477,
+      "sha256": "bffe955a5ba19e8ac3475087f97bf305ea31b1bc82cdce318c745404c2ac88cb"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_7.ogg",
+      "size": 284875,
+      "sha256": "9d0b2be8157f8718e573680337edc06835220a960f32f8a9ce5b5e35a285fa87"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_8.ogg",
+      "size": 314809,
+      "sha256": "b19b25ec8445323a85e49eec05ce15975a1a5088fd4e621cb34b2d713e54d3fe"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_1_9.ogg",
+      "size": 319176,
+      "sha256": "24422024de3e98d5def2f25949c39375749ca312004b3edb4bcec867be0e54a8"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_1.ogg",
+      "size": 298581,
+      "sha256": "c0b7bcb0dcfdb8dfc9335dfbde417341347799896fb22827c7959f0e8f091984"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_10.ogg",
+      "size": 327389,
+      "sha256": "4eb9e6e8c52a666b5860d3966ed3e9fc9a073d2c87ffda4491f3398351c0c73a"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_2.ogg",
+      "size": 203113,
+      "sha256": "3acc6962ae91d1123c073c4e8bfd2d305806efe8fb486bac5c0859e35bdad76a"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_3.ogg",
+      "size": 228265,
+      "sha256": "95bfe6eaec7e5c8d795e4c456fe25a85804e9756000bdea9dd4c12b3ae1e2eea"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_4.ogg",
+      "size": 275026,
+      "sha256": "27ca91c88ab1a1c83134fc85c16b1583d2806171be20838fc7a0f76a9bf20d2e"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_5.ogg",
+      "size": 273389,
+      "sha256": "3c8362a69bf8cfcec5d82da8e58cad34675ffdfad1167f320af711e7e575d88b"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_6.ogg",
+      "size": 302266,
+      "sha256": "33e4a1991dd85f7e430ec31e0e10a4d6bfe6ffe79a0a81ad00efa9f911ff30f9"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_7.ogg",
+      "size": 306274,
+      "sha256": "8c1eeae502f15442c9ad20e41e256bd7edc3a4cee0486324fc550aeef377a2ba"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_8.ogg",
+      "size": 313898,
+      "sha256": "d7783cfdd7eddf0d5a3230b382b7daee08599263429d9a42140ee28dbd63f28e"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_2_9.ogg",
+      "size": 317568,
+      "sha256": "d36c9832bf79f5b26f76f1006e1ffd0bd69e7e6ad624bb1fc6aa51ef6004c2d7"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_1.ogg",
+      "size": 355947,
+      "sha256": "58784b367a161cef51915f7246b6ace60e67ed2325137a499c2b8b9ec7444668"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_10.ogg",
+      "size": 312331,
+      "sha256": "551224ed1d41b1d483ebd02f38d760eea3ca0814f39bcb6213b57277e1fb0e39"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_2.ogg",
+      "size": 210274,
+      "sha256": "c2355d19a89ef656bab7f4b39639d771aba6bad744315439ce1c1a65d590f2e1"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_3.ogg",
+      "size": 247896,
+      "sha256": "9dae9a9dcf7b72b873ee4b854682e0f9c168fc1632be77e598e535e4bcbca95d"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_4.ogg",
+      "size": 266947,
+      "sha256": "2ef36f6c48b63f20105aa74b0994e7b768c3b3ab587082f47603546118705e97"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_5.ogg",
+      "size": 258389,
+      "sha256": "2123ef268a998cf4b4096d35312eaa82cead64164ba81946f71edc5fc097e260"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_6.ogg",
+      "size": 265782,
+      "sha256": "57a5b78b34180c3c28811033fc3cbcdb39001b2617d4c660765efd55e450f55e"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_7.ogg",
+      "size": 269529,
+      "sha256": "9c969ac3c86b2a99359ba830f3c7619717df47a1edc0969c5522b3fc10910bd8"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_8.ogg",
+      "size": 297059,
+      "sha256": "0a11ba3a04bcb887baeaaee932d498ddb2d05dbd53f46f7e8a1164a708fc8a6b"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_3_9.ogg",
+      "size": 296744,
+      "sha256": "1a82a88ba94ae45c1c07521ff177605e4c9ed1f89d2668e0274453c62e32b33e"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_1.ogg",
+      "size": 393283,
+      "sha256": "8f6c31ed7583d14644849241cf83325a31c0287097c305ffd703748ed58bafe1"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_10.ogg",
+      "size": 327244,
+      "sha256": "a279eb45fbe445739af9bf88edc22c61a61c1974f985b667215759ace3c0a8a2"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_2.ogg",
+      "size": 181045,
+      "sha256": "cd70cb5004819f7caecab75b4d8b2dffb4749667c0f8293323622264b0a25b76"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_3.ogg",
+      "size": 217745,
+      "sha256": "ab19f0d172576addbd5440e423429f3f5f042600c3620eea9529ad29510d237c"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_4.ogg",
+      "size": 265382,
+      "sha256": "d8102ee8d4fc7daf3c8a179a9c9c2262a1aa4dad2f896392dc18b26ee236962e"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_5.ogg",
+      "size": 269590,
+      "sha256": "9d40944786eecc2c629ba7d8d9be9f3b7d0c503610e95e7ed3adf5a2703554b4"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_6.ogg",
+      "size": 283464,
+      "sha256": "2a114777edb670cc3a665b9165f3179093746139ce0c4c3f598f3883218d32cb"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_7.ogg",
+      "size": 287731,
+      "sha256": "f0923a7a67dce41d6fcf7d535007a725103577140164d29aa8aa26e3cfee3af3"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_8.ogg",
+      "size": 311991,
+      "sha256": "02486f67c943062e75f3b72f3ee1db584801b1fa2b7128f804fb625eef699ffc"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_4_9.ogg",
+      "size": 317817,
+      "sha256": "bb4a4e06dd273ae18f38c122e97c2015219326bb79a915145f71c3f1faf09f41"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_1.ogg",
+      "size": 310106,
+      "sha256": "f1a13cb0be200d787b0bc1d30c5c85254dfb575e899ef8602b145ef552c819c2"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_10.ogg",
+      "size": 319298,
+      "sha256": "28079d19d957f992cc0910cfe270f4c8da5704e501664a7637b047ebc377f9cc"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_2.ogg",
+      "size": 186173,
+      "sha256": "d95eb8e2f37c186d108952dbf494a78a34ea408918c7cd1015bdda7cb9017a98"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_3.ogg",
+      "size": 190381,
+      "sha256": "d87344f1cb25a0e58cac6627237654f2e2ee99759931ca4030ec19211f8c9d0c"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_4.ogg",
+      "size": 231365,
+      "sha256": "db055bba406bdc4de1152af8f9569946b244295bee2ff2625334cec013fa8f7e"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_5.ogg",
+      "size": 240603,
+      "sha256": "4d78cf5f86f23344b5c1d6b784d666816a5cfadebc4dfc9cfd37a0f6a7e5f4bb"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_6.ogg",
+      "size": 260315,
+      "sha256": "94370efcc558f78a898b4e76562f10559d5281ee152529c18f5ffccc31df1e80"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_7.ogg",
+      "size": 264620,
+      "sha256": "574746c5b3a054afebdca72f3c4a1fda8df3c4e650fdfb452d995f1cede68690"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_8.ogg",
+      "size": 312660,
+      "sha256": "03acc44700e9bf5e4165be9934ea7fc462833743a843a0e26159308e3f1d6892"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/levels/music_5_9.ogg",
+      "size": 311270,
+      "sha256": "493a4287b7ad6a56257bcb6f11a40371a107bcae1c042b93903db7d90932684b"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/poleSwing.ogg",
+      "size": 9177,
+      "sha256": "c1180cb27d09889d4f065fb6783f1a501edaa52481d38c2629e0655160ec79f7"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/poleWoosh.ogg",
+      "size": 12603,
+      "sha256": "170c97014dfbb5e669cad7c3acc3b9f06fac7b9e293fd1156e59a3c9d410bdcd"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/slide.ogg",
+      "size": 22489,
+      "sha256": "3f7e6bfd176ad2b0cb7a682c98f5c465311567ba93d172101f12fb2aacdc1876"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/splash1.ogg",
+      "size": 23330,
+      "sha256": "623fe78efc5ca31483be0e659ecd907eeb359ee17b1f802e2eb5ef06afc519f2"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/star1.ogg",
+      "size": 27376,
+      "sha256": "fc959a8836d3ce7e974e1d72f80e8bf47acc1ce079f6c08850cab3bdfd10e6ad"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/star2.ogg",
+      "size": 26013,
+      "sha256": "540ea97a874a891054506c8e95de0df02066741115918056ac441bb47c142a4d"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/star3.ogg",
+      "size": 25184,
+      "sha256": "2e38bb5d8e88b081e0cc585dc773020c3936be00f8b913ec375640970cedf38e"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/torch.ogg",
+      "size": 16011,
+      "sha256": "2a330b868b9de87728470c9ee8ee2620b2f60f37c49beadc1dfc4e319b2c93f4"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/victory.ogg",
+      "size": 54858,
+      "sha256": "9beb1502bc0c2cafa3f7b1dfd1be2d7ee84133cc0cbf7558409302ce07f7235f"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/wallSlide.ogg",
+      "size": 20207,
+      "sha256": "cf38c2fa3f86479d0fec32e50f0f770044c7a6935bee6f2dcf9c2611eae79920"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/sounds/ziplineFull.ogg",
+      "size": 58740,
+      "sha256": "13a262167b05e462183bdf7c173b181b9435fd891bade5ee38e16f888fe214a8"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/spine/player.atlas",
+      "size": 105334,
+      "sha256": "0a641dc06360da707988fc259adc6778e5577a995011b0cd94d990555d380952"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/spine/player.json",
+      "size": 208804,
+      "sha256": "bbb6059746a38937593a583c22191b63fb104fe10be21c9b2c36af6f03b4195b"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/assets/spine/player.png",
+      "size": 2155532,
+      "sha256": "05f6fc3afdfd19b061062fb0302528fee383e57c0ca6e66d90ba4dab8c1b2335"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/azerion-libs.min.js",
+      "size": 200036,
+      "sha256": "6bc0c22d0c0f6c8e09b9716fc87fe863b3cf93687b88d7fb99c125b6cd14b303"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/index.html",
+      "size": 1484,
+      "sha256": "ad493d591e370349ff77715a8706607e44a543374d00ec9f1aadecf3f162ff87"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/version.js",
+      "size": 25,
+      "sha256": "5dea45b0330a0874118dbaac9431c0bc093511347d2ce19656893bccd2354d9a"
+    },
+    {
+      "path": "html/c06b86d9-6fbc-4d25-a035-393b8d1b6b18/1/vex_challenges.min.js",
+      "size": 3324563,
+      "sha256": "7dbf9090b441b0f373b9b33a560cc129f607bcf6b2c9187dda22eb41189b2f81"
+    }
+  ]
+}

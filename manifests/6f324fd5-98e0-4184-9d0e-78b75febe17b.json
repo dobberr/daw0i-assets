@@ -1,0 +1,52 @@
+{
+  "id": "6f324fd5-98e0-4184-9d0e-78b75febe17b",
+  "version": "1.0.1o-FULL",
+  "totalBytes": 15918230,
+  "files": [
+    {
+      "path": "html/6f324fd5-98e0-4184-9d0e-78b75febe17b/1.0.1o-FULL/.DS_Store",
+      "size": 6148,
+      "sha256": "64870fb9f43655bd854ee90a1601f07bd9a0492480bac7a5276993966abba301"
+    },
+    {
+      "path": "html/6f324fd5-98e0-4184-9d0e-78b75febe17b/1.0.1o-FULL/consolewrapper.js",
+      "size": 2457,
+      "sha256": "c8007d7a721e0d51154b574ac6f9a200a81b0ed1ff68a94c123d62b0b56e8288"
+    },
+    {
+      "path": "html/6f324fd5-98e0-4184-9d0e-78b75febe17b/1.0.1o-FULL/game.data",
+      "size": 10642513,
+      "sha256": "4eeb03435b1b8628da0d359ad5e7c1c481a00e08f4c9e09259aec489f586f368"
+    },
+    {
+      "path": "html/6f324fd5-98e0-4184-9d0e-78b75febe17b/1.0.1o-FULL/game.js",
+      "size": 11866,
+      "sha256": "acd564c81a7d4b2bd12a292b1a6c71cd80758a62aff861708b8372b8bb42adee"
+    },
+    {
+      "path": "html/6f324fd5-98e0-4184-9d0e-78b75febe17b/1.0.1o-FULL/index.html",
+      "size": 5795,
+      "sha256": "5139dd85e19048014207725b73f65f8c22b1ead4744780c744460ac1caf3e7be"
+    },
+    {
+      "path": "html/6f324fd5-98e0-4184-9d0e-78b75febe17b/1.0.1o-FULL/love.js",
+      "size": 521509,
+      "sha256": "fdf367196acc571223002358277bf85938268640fe2a6680bcc53cad3508e9e8"
+    },
+    {
+      "path": "html/6f324fd5-98e0-4184-9d0e-78b75febe17b/1.0.1o-FULL/love.wasm",
+      "size": 4720726,
+      "sha256": "ecc9e098bb8af918d20fbe3f26d23495c5184ff6b5d203d2e4b27bf17a771d6f"
+    },
+    {
+      "path": "html/6f324fd5-98e0-4184-9d0e-78b75febe17b/1.0.1o-FULL/theme/.DS_Store",
+      "size": 6148,
+      "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3"
+    },
+    {
+      "path": "html/6f324fd5-98e0-4184-9d0e-78b75febe17b/1.0.1o-FULL/theme/love.css",
+      "size": 1068,
+      "sha256": "8d712b6f266b677c956f830ad9fcb69f7928f494b4e740dcd56da21235ee8d06"
+    }
+  ]
+}

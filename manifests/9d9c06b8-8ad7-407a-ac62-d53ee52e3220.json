@@ -1,0 +1,66 @@
+{
+  "id": "9d9c06b8-8ad7-407a-ac62-d53ee52e3220",
+  "version": "1",
+  "totalBytes": 58223230,
+  "files": [
+    {
+      "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/Build/20minutesbog.data",
+      "size": 30918927,
+      "sha256": "aadb61a72cadf75323953a0ce30490bcb107db5bab2e7bd999dabde22b6c49c0",
+      "chunks": [
+        {
+          "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/Build/20minutesbog.data.part000",
+          "size": 20971520,
+          "sha256": "07728598493f7ec383e4a8e987e051660894798ac83a9a4153fb5605d5238cac"
+        },
+        {
+          "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/Build/20minutesbog.data.part001",
+          "size": 9947407,
+          "sha256": "78fa60abafe8cac678daafc90516270259afda04a7c912ec3dd9ef907547d63b"
+        }
+      ]
+    },
+    {
+      "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/Build/20minutesbog.framework.js",
+      "size": 544199,
+      "sha256": "c546313043f28c430972747919ddd7804b9734bf505f41c58b738e0e11a2ab4e"
+    },
+    {
+      "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/Build/20minutesbog.loader.js",
+      "size": 11034,
+      "sha256": "b33fd4b785c16efd50762d01997c82aeba699c9b1a72c52a27b4cf03e2ccfe99"
+    },
+    {
+      "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/Build/20minutesbog.wasm",
+      "size": 26731177,
+      "sha256": "ce6a0f1cefeacfc93c94e3abd0ec09fc6dd5f532de5966a220d4d3f3af9d99c4",
+      "chunks": [
+        {
+          "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/Build/20minutesbog.wasm.part000",
+          "size": 20971520,
+          "sha256": "7c955853480022801b3aa51573f819053ec968d9bc2fef5b26e6664fd7501cbc"
+        },
+        {
+          "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/Build/20minutesbog.wasm.part001",
+          "size": 5759657,
+          "sha256": "6b768361fa1d25aa74ccd54fb7b5ff3a3951e826e4288b589eb1f825867ddef5"
+        }
+      ]
+    },
+    {
+      "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/TemplateData/favicon.ico",
+      "size": 13275,
+      "sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee"
+    },
+    {
+      "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/TemplateData/style.css",
+      "size": 1375,
+      "sha256": "2c7a880bb98e01c2792486357b3faa9c3a6a490a962074e9c4321a515069289d"
+    },
+    {
+      "path": "html/9d9c06b8-8ad7-407a-ac62-d53ee52e3220/1/index.html",
+      "size": 3243,
+      "sha256": "fce317e4600f7fd1c23887ecb67bf74b2ff9a83896a22a2393f52def3e1dd8ec"
+    }
+  ]
+}

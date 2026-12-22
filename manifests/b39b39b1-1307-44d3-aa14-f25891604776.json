@@ -1,0 +1,116 @@
+{
+  "id": "b39b39b1-1307-44d3-aa14-f25891604776",
+  "version": "1",
+  "totalBytes": 85056917,
+  "files": [
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/Build/happy-room-web.data",
+      "size": 58131064,
+      "sha256": "67959fb11c5eef747a6848639268306bb45297da97a4995b46fa5211addbdbdc",
+      "chunks": [
+        {
+          "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/Build/happy-room-web.data.part000",
+          "size": 20971520,
+          "sha256": "76280bd05a752878f765ce4a08e710c6f05f8a5d618ac221e893ba2c8ea06770"
+        },
+        {
+          "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/Build/happy-room-web.data.part001",
+          "size": 20971520,
+          "sha256": "66005795f0714da5f3620698a4fffd4b9aa1617f92be72d040b5b7f1735bdf4f"
+        },
+        {
+          "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/Build/happy-room-web.data.part002",
+          "size": 16188024,
+          "sha256": "e0acd5025a6679a84e61e12556485b486e45536f1979c6f1756ab43905b2d26d"
+        }
+      ]
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/Build/happy-room-web.framework.js",
+      "size": 526431,
+      "sha256": "0f31397d5115b5421e7889066fd48d7eb3088164af51d8b368d81f1a65623af3"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/Build/happy-room-web.loader.js",
+      "size": 10913,
+      "sha256": "c0487671e3619a5f7569661465698c03965cd48899d796b2b8e9518ad18f50c7"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/Build/happy-room-web.wasm",
+      "size": 26364247,
+      "sha256": "3cac5b18f4fac1946656d4d96e24a85496666ef30b6c0779dbbb56a79703ad64",
+      "chunks": [
+        {
+          "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/Build/happy-room-web.wasm.part000",
+          "size": 20971520,
+          "sha256": "afdac40521c311893dfbb3a5df2bf5b4d80930d6d29c0246ddd5a8d878a4a346"
+        },
+        {
+          "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/Build/happy-room-web.wasm.part001",
+          "size": 5392727,
+          "sha256": "99fcda552d97544ff5ba8032fbcb2d829b65814b64841c5475998ebf0ceaa74d"
+        }
+      ]
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/StreamingAssets/google-services-desktop.json",
+      "size": 918,
+      "sha256": "c3065f382b89733475bb0d6705102a869dfd7712307d5b094ff2a8169fd7f6ae"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/favicon.ico",
+      "size": 13275,
+      "sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/fullscreen-button.png",
+      "size": 175,
+      "sha256": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/progress-bar-empty-dark.png",
+      "size": 96,
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/progress-bar-empty-light.png",
+      "size": 109,
+      "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/progress-bar-full-dark.png",
+      "size": 74,
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/progress-bar-full-light.png",
+      "size": 84,
+      "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/style.css",
+      "size": 1375,
+      "sha256": "9cfc3c64657f05ad3056b42296d65939dd869c860d91c11f1c65d9689b459b34"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/unity-logo-dark.png",
+      "size": 1108,
+      "sha256": "4e105c5e3e467c0d20a83e445d18f55b966065bd1a1b05c4648733bf656ac43d"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/unity-logo-light.png",
+      "size": 1108,
+      "sha256": "4c5d8f2b641c51b9f85402aa951aee1b9d899a4dd50d1a511b08f07955fd722f"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/TemplateData/webgl-logo.png",
+      "size": 2031,
+      "sha256": "d8cb599074964a456d3804a23ad53c8c16b4e6ba74f3c226b5570354dc8285af"
+    },
+    {
+      "path": "html/b39b39b1-1307-44d3-aa14-f25891604776/1/index.html",
+      "size": 3909,
+      "sha256": "20fec5b1b585335cfda05342d99b35123cbd8028dbe22620980f8fe1a253edbf"
+    }
+  ]
+}

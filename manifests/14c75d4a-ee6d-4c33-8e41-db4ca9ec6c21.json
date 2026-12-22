@@ -1,0 +1,52 @@
+{
+  "id": "14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21",
+  "version": "1",
+  "totalBytes": 60271183,
+  "files": [
+    {
+      "path": "html/14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21/1/Build/UnityLoader.js",
+      "size": 203947,
+      "sha256": "9ae739d89e3e7f2f4342b4257e10e2f4b9d0d092a378c94aac55bd10a5de160c"
+    },
+    {
+      "path": "html/14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21/1/Build/WebGL5Hooda.asm.code.unityweb.part1",
+      "size": 6852015,
+      "sha256": "936aaaefcf56f5b6a50b8e1f9eb3fb248e4b604a41468ed315ed314606ea6ebf"
+    },
+    {
+      "path": "html/14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21/1/Build/WebGL5Hooda.asm.framework.unityweb.part1",
+      "size": 95668,
+      "sha256": "6a9930c75cf65edbe31d97ea356aa46e8aaee185aac849a11628082b1e10dcf1"
+    },
+    {
+      "path": "html/14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21/1/Build/WebGL5Hooda.asm.memory.unityweb.part1",
+      "size": 554503,
+      "sha256": "8735279ed2f02ffc93f9c28aa0305eefee1f886352a506a795ce51b894fc003c"
+    },
+    {
+      "path": "html/14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21/1/Build/WebGL5Hooda.data.unityweb.part1",
+      "size": 19922944,
+      "sha256": "69bc3a8101cbe65183bcb271380577cae872dd4858be4922c18ee5339d80fd61"
+    },
+    {
+      "path": "html/14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21/1/Build/WebGL5Hooda.data.unityweb.part2",
+      "size": 19922944,
+      "sha256": "4646b345d8a277ee5a2ec6954213ffed7e52c4e36c1ac2c0132e65f1fed997e8"
+    },
+    {
+      "path": "html/14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21/1/Build/WebGL5Hooda.data.unityweb.part3",
+      "size": 12714414,
+      "sha256": "5e627023b50f53ae08f703c7dc262ee4d1f68ebd321bcdf2acea8316a8b61faf"
+    },
+    {
+      "path": "html/14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21/1/Build/WebGL5Hooda.json",
+      "size": 529,
+      "sha256": "c2a5ea0d0a73a5eb6dc0ed2268ece829abff32b44e15881893ecdd2d79a712d5"
+    },
+    {
+      "path": "html/14c75d4a-ee6d-4c33-8e41-db4ca9ec6c21/1/index.html",
+      "size": 4219,
+      "sha256": "1b5afe9f04b5a2d541140dd4d0e09d105f5c2aad45e0d199c035dbe27c925a5c"
+    }
+  ]
+}

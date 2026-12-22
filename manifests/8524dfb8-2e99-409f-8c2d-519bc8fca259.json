@@ -1,0 +1,62 @@
+{
+  "id": "8524dfb8-2e99-409f-8c2d-519bc8fca259",
+  "version": "1",
+  "totalBytes": 51398484,
+  "files": [
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/index.html",
+      "size": 5891,
+      "sha256": "366e1ae1426836bf1d94abe6b868db59e8de32bfcf744bea6bc2c8b8c183979a"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/main.pak.part1",
+      "size": 20866662,
+      "sha256": "f8402482af278677d4c67adfaf2665e6af6ac8e6b5f6bf10300c6ed8ff32cd83"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/main.pak.part2",
+      "size": 20866662,
+      "sha256": "9d79930d27c51a0ad2546e24bce5f62962d3a33a2df255a305daef808a3e34d1"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/main.pak.part3",
+      "size": 3697784,
+      "sha256": "f1dfd082d4f01b3454f5bebe97c348e4fd17352fe1f1a9972bd8aaf4ea9a9cb0"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/properties/Layout.xml",
+      "size": 574,
+      "sha256": "f0ca6ddb366b2ac84b9ba13eed8e680dcad4f0f26a4b00254aa8a6344dc857d7"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/properties/default.xml",
+      "size": 2532,
+      "sha256": "f671f15d82649483b643a91d57c9ec3428ae1f1fd91bdf0102c7feb7f900fa4a"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/properties/partner.xml.sig",
+      "size": 24,
+      "sha256": "ca5b57ce55e4c7dac8086656e7b63c41d56e1cc98a6208391f6fbfa800887537"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/properties/partner.xml",
+      "size": 652,
+      "sha256": "58c9c3a1a1ffc5ffd60caac4258fc274948f4fca17206dfc40d5af9f9c5d2dbe"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/properties/partner_logo.jpg",
+      "size": 5499,
+      "sha256": "8bea233c40ddf74decf3ddd0a3d4cef8e1229ca3a756384e78d319aca0b63113"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/pvz.js",
+      "size": 251547,
+      "sha256": "60556344453627aa28f416346b2144ec9fc4c2f33afe659b93692e61f814e292"
+    },
+    {
+      "path": "html/8524dfb8-2e99-409f-8c2d-519bc8fca259/1/pvz.wasm",
+      "size": 5700657,
+      "sha256": "155a3f08e1aaed9cd0ce46cec8b9d6414cc5a60a0b36d896b332148c60a79d55"
+    }
+  ]
+}

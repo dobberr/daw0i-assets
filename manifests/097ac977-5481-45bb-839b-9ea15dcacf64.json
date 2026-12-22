@@ -1,0 +1,44 @@
+{
+  "id": "097ac977-5481-45bb-839b-9ea15dcacf64",
+  "version": "1",
+  "totalBytes": 45505677,
+  "files": [
+    {
+      "path": "html/097ac977-5481-45bb-839b-9ea15dcacf64/1/Build/BirthdayBashWeb.data",
+      "size": 32939063,
+      "sha256": "7c34cb6682c6cdb0003eb548a45a5ab59586ef28f6e62aa25ea2acc0abed1019",
+      "chunks": [
+        {
+          "path": "html/097ac977-5481-45bb-839b-9ea15dcacf64/1/Build/BirthdayBashWeb.data.part000",
+          "size": 20971520,
+          "sha256": "73e55974f9c6c40c8c0ab9d4d0e785c65a9b6d9d7d11418d17c95d082d8fec04"
+        },
+        {
+          "path": "html/097ac977-5481-45bb-839b-9ea15dcacf64/1/Build/BirthdayBashWeb.data.part001",
+          "size": 11967543,
+          "sha256": "5ac1c9189e5ac17933def4f400cf18bd5ec2a5534f704159656d9e308d18adc8"
+        }
+      ]
+    },
+    {
+      "path": "html/097ac977-5481-45bb-839b-9ea15dcacf64/1/Build/BirthdayBashWeb.framework.js",
+      "size": 364090,
+      "sha256": "b5b460a05cdebcbd15b06e668d171547c5a06ac1a434e2cc6f947a2c17186d7b"
+    },
+    {
+      "path": "html/097ac977-5481-45bb-839b-9ea15dcacf64/1/Build/BirthdayBashWeb.loader.js",
+      "size": 19033,
+      "sha256": "e2b025a0c93b51fa07d2f9ae0066080a61f664a4f11c7160a250aaac420bc965"
+    },
+    {
+      "path": "html/097ac977-5481-45bb-839b-9ea15dcacf64/1/Build/BirthdayBashWeb.wasm",
+      "size": 12181141,
+      "sha256": "a670ed3101c589af6418e615c66e96fa00701b57e3bac7604f0ba152b4946f6b"
+    },
+    {
+      "path": "html/097ac977-5481-45bb-839b-9ea15dcacf64/1/index.html",
+      "size": 2350,
+      "sha256": "96554d1b6bb036a78e9382607e33ee415f910fc5ff8e03ade13d532127a3f9aa"
+    }
+  ]
+}

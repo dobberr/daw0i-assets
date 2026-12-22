@@ -1,0 +1,24 @@
+{
+  "id": "97b007cf-72f9-42b1-b128-4b3386aed065",
+  "version": "1.50",
+  "totalBytes": 35359245,
+  "files": [
+    {
+      "path": "flash/97b007cf-72f9-42b1-b128-4b3386aed065/1.50/97b007cf-72f9-42b1-b128-4b3386aed065.swf",
+      "size": 35359245,
+      "sha256": "779ee9a7fc22c1dabfa1379450df83985781c3d04b4e29f81919c0a75e629eba",
+      "chunks": [
+        {
+          "path": "flash/97b007cf-72f9-42b1-b128-4b3386aed065/1.50/97b007cf-72f9-42b1-b128-4b3386aed065.swf.part000",
+          "size": 20971520,
+          "sha256": "b5fd65ded80d9620e0d34a0a4d145867e22f0b944e1bc7baf593bca64d532c50"
+        },
+        {
+          "path": "flash/97b007cf-72f9-42b1-b128-4b3386aed065/1.50/97b007cf-72f9-42b1-b128-4b3386aed065.swf.part001",
+          "size": 14387725,
+          "sha256": "0ec713f17d69ebc01f72ed288134abe2d8982dafd3ad101ddff9cccdc471a344"
+        }
+      ]
+    }
+  ]
+}

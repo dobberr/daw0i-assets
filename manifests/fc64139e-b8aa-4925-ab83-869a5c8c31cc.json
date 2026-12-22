@@ -1,0 +1,102 @@
+{
+  "id": "fc64139e-b8aa-4925-ab83-869a5c8c31cc",
+  "version": "1.3.0(85)",
+  "totalBytes": 16725231,
+  "files": [
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/HCRLite.wasm",
+      "size": 2123609,
+      "sha256": "26febbf97f05b316a46f5a34b78a761d24fee3f37751f1e03fe027b78c6cfda3"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/HCRLite_wasm.js",
+      "size": 279262,
+      "sha256": "99005c5743a68effcd32993024d0de0e7c148b18ee766db7013c32c0ef677688"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/archive_files.json",
+      "size": 691,
+      "sha256": "6db79d29bd346722cf974b8b183e10ed9de9c1be5ac6c9c2352be01f065db24b"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game0.arcd",
+      "size": 2097152,
+      "sha256": "21f1e15978412f3f992123e3c8a3e5095001c80b142fb018b0525ef7bc0b8e72"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game0.arci",
+      "size": 76128,
+      "sha256": "4fd4996c78fae8eb261a1a3db4d0b065faf33071ddaa22e155d730506c480240"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game0.dmanifest",
+      "size": 51768,
+      "sha256": "e0c93e2994a15f77367ebe733f4c914e424e16a1d00d0bb89f76b378a790c5c4"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game0.projectc",
+      "size": 4827,
+      "sha256": "21fecdf1fcdf3e70115eab5c7ff0bad8f0cd271d90c72c7bb250d8447831a4b7"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game0.public.der",
+      "size": 162,
+      "sha256": "83bb2590b8f5989bf992c85b82f1ec1a0e7567f1de0a85f54e8ec6971abf1d41"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game1.arcd",
+      "size": 2097152,
+      "sha256": "4ea533ac7a495bfdd04f1e9762b78d45e15015775fc3e1a1a948746458da92ed"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game2.arcd",
+      "size": 2097152,
+      "sha256": "d846920f66b69d3efa44dea3b145a8f835c8710c27ac7561896bd1af044d9b62"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game3.arcd",
+      "size": 2097152,
+      "sha256": "b103f79b492087a7c03dfe0aeb2fcd0aa60de0f68cec9e35d1e21a9ef4e86a49"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game4.arcd",
+      "size": 2097152,
+      "sha256": "2bb310ce30fd7f01f3fb87a51f85160b699ae1facca80948e13aad32693be272"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game5.arcd",
+      "size": 2097152,
+      "sha256": "863c23e57f64faff797eb68f5c4fea3e56c612b995fb25977bd777167f8811f6"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/archive/game6.arcd",
+      "size": 1364793,
+      "sha256": "98b619159512020650de3d2540682ee060b6c5c73992afaf32cc854689cb8ee8"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/dmloader.js",
+      "size": 47584,
+      "sha256": "5d3380993ce57720f5970370ba6bc54c48496c8c76ef51b7b316601ff6003dff"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/fingersoft-logo.png",
+      "size": 5048,
+      "sha256": "616eda66523ea51999d194c9abdb8c059add485f11be04241aa1579ca3f5dbcb"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/index.html",
+      "size": 7228,
+      "sha256": "379b0705e1cfe6cfb7e162db4064acd6a7d83d9d3916a156ac5888d4ff6618c7"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/poki-sdk-hoist-51b33a2272b03c3677f1d8111da43a929fe2e43c.js",
+      "size": 176327,
+      "sha256": "52a8db205d8c06192287718bf96c19a417ef127bf2b02013649818cac02192dd"
+    },
+    {
+      "path": "html/fc64139e-b8aa-4925-ab83-869a5c8c31cc/1.3.0(85)/poki-sdk.js",
+      "size": 4892,
+      "sha256": "85da621b1e725841ccab0245a754d8f4fdbbf5af680f36aa7df4f7d44dbc4f94"
+    }
+  ]
+}

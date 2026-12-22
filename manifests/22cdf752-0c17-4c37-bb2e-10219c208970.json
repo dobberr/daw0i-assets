@@ -1,0 +1,49 @@
+{
+  "id": "22cdf752-0c17-4c37-bb2e-10219c208970",
+  "version": "1",
+  "totalBytes": 37289789,
+  "files": [
+    {
+      "path": "html/22cdf752-0c17-4c37-bb2e-10219c208970/1/.DS_Store",
+      "size": 6148,
+      "sha256": "7342b587960d5b8696d6dd44fe647e4f15b4ee0cc1d1bab91d90f0ea099075ca"
+    },
+    {
+      "path": "html/22cdf752-0c17-4c37-bb2e-10219c208970/1/Build/bogparabox.data",
+      "size": 11490579,
+      "sha256": "e197a1694d5f3386d63623ac457134a6f7b5382ff486b33c6f00a8dc80032d8a"
+    },
+    {
+      "path": "html/22cdf752-0c17-4c37-bb2e-10219c208970/1/Build/bogparabox.framework.js",
+      "size": 420550,
+      "sha256": "3c151c40c69a5866597de1220d4fdbdf3ad1628f12abf65cc437d0816cbf95a5"
+    },
+    {
+      "path": "html/22cdf752-0c17-4c37-bb2e-10219c208970/1/Build/bogparabox.loader.js",
+      "size": 13114,
+      "sha256": "8e5e44b2fb9658e0d328e9d8251dc1343df430c8032517c37f2d79405794086b"
+    },
+    {
+      "path": "html/22cdf752-0c17-4c37-bb2e-10219c208970/1/Build/bogparabox.wasm",
+      "size": 25358170,
+      "sha256": "2d7dc8b5788abfe32e089734f6ac1a68cc537ea1bce4d1b9292f7ce684dc76f2",
+      "chunks": [
+        {
+          "path": "html/22cdf752-0c17-4c37-bb2e-10219c208970/1/Build/bogparabox.wasm.part000",
+          "size": 20971520,
+          "sha256": "eb5b5d384e093472757a5f9a2dc27699ce637354140783a8a484736cff173165"
+        },
+        {
+          "path": "html/22cdf752-0c17-4c37-bb2e-10219c208970/1/Build/bogparabox.wasm.part001",
+          "size": 4386650,
+          "sha256": "7d555cd22cf2ccd221850af1758e8789c02c21d6a0921be64f5af38f32d413bf"
+        }
+      ]
+    },
+    {
+      "path": "html/22cdf752-0c17-4c37-bb2e-10219c208970/1/index.html",
+      "size": 1228,
+      "sha256": "7b2e191d2d3167297da885f51055011cb0406173c31c3d91b6ac252d4b0eebbe"
+    }
+  ]
+}

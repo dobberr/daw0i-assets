@@ -1,0 +1,332 @@
+{
+  "id": "0fee0702-8c2f-40a2-b771-951ccbfe2b7f",
+  "version": "1",
+  "totalBytes": 3992904,
+  "files": [
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/.DS_Store",
+      "size": 6148,
+      "sha256": "2228e4535da933ffc892b1d1d1d961a2b202202ed119f96a7c39d7f6e853a719"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/bundle.js",
+      "size": 1216817,
+      "sha256": "1022ae002395b485b3d213a0ed186bf13014f2662288f8f12d5c4a8342843a5e"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/fonts/JUNEGULL.ttf",
+      "size": 95764,
+      "sha256": "69bf2de67ef7d52c440776c4df1d2c274b1520e74512c1225ef2c338aed5d2dd"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/fonts/Odin-Rounded-Bold.ttf",
+      "size": 100572,
+      "sha256": "702e8ac810bd69f52b98dcb42a21f2ec0b760cc2983fe708d4566179b7dd38eb"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/icon.jpg",
+      "size": 6061,
+      "sha256": "186792d9d592b39754190b83af455a0efe498a456c54565ffc177fd268c90ead"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/01434c96a36c2c33d787073809c13b8b-CHAR_SuperStick_Miniature.png",
+      "size": 5780,
+      "sha256": "ef9f706bb7956dab5fc90aea9e0a4e7b8703d3f5b50e99a55b36044193b38e47"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/03b7dd5d1ae7134731c278c21bb06289-CHAR_EvilStick.png",
+      "size": 73382,
+      "sha256": "003a528f1897508dd090e0c17c98e4f4beb867f3cf1baa1886232abec72e9cb2"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/040f73e99e3473c54f2c9a9f1d88ec9f-CHAR_HotDog_Miniature.png",
+      "size": 5496,
+      "sha256": "ce6ea6ab8bfc53507a26d730f135ac8d02cba8c3e664a418db1d2eaa1d47401f"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/04184d3d7203cb3de14a0a404a84bf97-CHAR_Classic_Miniature.png",
+      "size": 4687,
+      "sha256": "e2c74116317c9aec36bd782f6558751f43d3526dca947b3fcccef67d6cb9f238"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/1635fd44544c14a10472da2ec5d39197-madbox_blackBG.png",
+      "size": 6377,
+      "sha256": "d89ea3be957a57a2b46b3ebed977848d979114e454d2d841bee85e9da1f5323d"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/1f8794216bbd48e1185deeeafd38e37f-CHAR_AngelStick.png",
+      "size": 101302,
+      "sha256": "f3406fc1a67955e76f0bd12bc911a1607a5814d75eaf8dc3ea7f8a0c58278538"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/27f62cb7fcc15256d379f7e940d7fc35-titlepow2.png",
+      "size": 12824,
+      "sha256": "3de84d1ba72ea9fd289990a389637cb2edd2b94ec0314d06c926a225bcaec76f"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/28506e14838e4d45f80d079fe1d2b110-CHAR_Unicorn_Miniature.png",
+      "size": 5106,
+      "sha256": "8fd884f75ff6ed602b5ebaf4a86304018d73784eff87be1ddd5248248ee93858"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/2c29c41a85e52e34092591b37aaaa278-CHAR_Sheep.png",
+      "size": 93018,
+      "sha256": "808e7bfdeea2572aa1cecce0bbcfbc91aac6be3c506dcae9594cdfa6bf39f516"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/2d47eed71e4381405080714e00ec6ad9-CHAR_EvilStick_Miniature.png",
+      "size": 5138,
+      "sha256": "f66a0e8de16271781e4d450734cb1f18ecde3c07e04f570ead115d76a9491f8f"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/325db0a37f265c4934bbe2dd1e2f3d3f-CHAR_KingStick.png",
+      "size": 61529,
+      "sha256": "e5edc90489b097cb6577f06f256dfe9bfbb6d45e044b3f52b815ce6b4fa3225d"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/34b2b8621726d53802db6f864b49cd90-CHAR_TikiMan.png",
+      "size": 122447,
+      "sha256": "2480e09ae5551dc634ec7f17f33bd498a7fb2f8031d9754238e8ec46ffbb70d3"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/368f37cb016283b9e9dee8c14fab9ad4-CHAR_Plant.png",
+      "size": 89147,
+      "sha256": "138e17682abbdd8b64ce8f2e8564bc8aa9504f5862bed7a33f5e3408155afdac"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/3a44cbb3a12ca246c94cc8a421f62a9a-CHAR_Banana_Miniature.png",
+      "size": 6595,
+      "sha256": "480cbce67b17e9ee2e6f8058164aa674164001ea15145ac9ed78d6e2fe5ff70c"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/3de7d310811b58b61509ccdbc6d52797-CHAR_Ninja.png",
+      "size": 93491,
+      "sha256": "f9728224496d50f1ed7568886e8b000c4df18e85d11d5a4bad585cf5ff5fd712"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/3e903b257d861f09cba9b42a601309c2-CHAR_Classic.png",
+      "size": 111157,
+      "sha256": "c4512f8215c39344924b212bcd8c0124a9ab097f1c29743f76af06f9103e1680"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/3f8e3b577ebcb0720aa183ffa614f39f-CHAR_StickOuech_Miniature.png",
+      "size": 4281,
+      "sha256": "58830487efd01106efb417b441ea5b7f88584b1917f82b92f7fa2dcc16036dc4"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/42d5a0d39256b37cf6708139269f3c03-CHAR_Momie_Miniature.png",
+      "size": 5222,
+      "sha256": "cb0666597512e0efa006098dbc324fd096788638fc96a35e3da380874636c421"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/43373af2c85cc40390455124c8916b67-BumperLarge.png",
+      "size": 7784,
+      "sha256": "f12eed8f0b8c557af2627bf512238a6fd2c9a4b697a3483d0e46e5032d0dba19"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/44c268a5c1540584f0d010b1c5ef9a7d-CHAR_TikiMan_Miniature.png",
+      "size": 7362,
+      "sha256": "72d411d59f12ea6da26ee7873fad7006d1e6cdd9fab63cbb90db6e8fd59f3d34"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/48b008015901097a88b7803f4ad868da-title.png",
+      "size": 12618,
+      "sha256": "6b1203dde08b05a692da2cdb5e92836140e019e14b986baa022e266b1a729142"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/49e3dae36bca650873d849bb87b3890b-CHAR_SuperStick.png",
+      "size": 75348,
+      "sha256": "a8ea9406087be2743417d3ecfe45e98d43e5d814ac9ea69501612d8ecf41996a"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/4ad6740ee1c9057ba7ed74460be8950a-CHAR_RobotMan_Miniature.png",
+      "size": 4286,
+      "sha256": "9a74930b907ea40fb79be3d7103306f0d044a9336e44d636e8efbd1d9709fcc3"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/4f337cbf23b4fd91307352b5f9a2d5de-CHAR_LemonMan.png",
+      "size": 68002,
+      "sha256": "43ab0dc249568bbb023ca689c9c30807d0c409d24ac22ef17d54c350523f8281"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/50a9bb3e272fc5be76bc8968f704e959-FinishPlatform.png",
+      "size": 15622,
+      "sha256": "1bf68483bf461b0baec89f8a30c58c81b9c9999c99151168fbcfaa266bae82c9"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/54e99c08dfada2fdd1e3b94b699360a4-btn_play.png",
+      "size": 7370,
+      "sha256": "f662d4027ea60f2a5eb9a9bf0a8bb8041300d24175e348aa1df52693551cb631"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/5eb119962664142b51b839f8ffc53e15-CHAR_RainbowStick.png",
+      "size": 46334,
+      "sha256": "5263d8451f478bb2b8494dba0873eedd2047999f04c2c9acc1f54d494a2566a3"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/601a0de398a32bd53366c6fee57ea531-CHAR_Dragon_Miniature.png",
+      "size": 5152,
+      "sha256": "ad4db6b529c2aa9275acb1bc5c28a7a22e8e78a7e04f8065ba3053bfcebb18a4"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/61f8a43a4891731ae3b68bb41346767f-CHAR_KingStick_Miniature.png",
+      "size": 6306,
+      "sha256": "c19dd3b5b155673487e9b594947142957a852c432311dc5c093980b7cf28789a"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/71b76f184e6da03830b954235e33ae9c-ShopRewarded.png",
+      "size": 5645,
+      "sha256": "0f77e25e54a3975e7a9086900cac83bbab83709790dc06815788918793565a9d"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/77faf6c9730991489534659f010dfa9b-CHAR_Cactus_Miniature.png",
+      "size": 5832,
+      "sha256": "b8c478014ceb4139ac7a95f00e5b2a3d01812c09c68b86c834679e0866aefcf9"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/78696f12a3c6e8ed46cc5184cc505bcb-CHAR_Banana.png",
+      "size": 97805,
+      "sha256": "e1b522194d1e5a019ee1ffae28297fb7cfea58a49f7a01f8f11de94b400e0ea7"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/7b99e73b8249767bd829cd4c07f9d0ac-CHAR_Burger.png",
+      "size": 80890,
+      "sha256": "aac09e4c6a19615de97c1a870024324aa9442f0e2c2286b7ffee5336d849cccf"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/82d481b0f0594b10f47878452ccb3f6e-CHAR_RobotMan.png",
+      "size": 78312,
+      "sha256": "d9fe6c36b730e2165d5e3c9a0ba65cafcecb1c99e163a02494f9a74adfdc2969"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/857eb4f13173bab620d058806de00f44-CHAR_Momie.png",
+      "size": 43546,
+      "sha256": "56953e6a995c1bff07880436723893830edab033528dc02b8a5e715997b7e484"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/8aca225d45e83ac265aec132085a8b71-CHAR_Dragon.png",
+      "size": 85928,
+      "sha256": "1858b0fb573f355fc2349c13d8b136afe977b95bb938b4506e869c739b361347"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/8bcf52d4fa476d7409be921ceabea58b-CHAR_Unicorn.png",
+      "size": 98009,
+      "sha256": "6ca7ee70dd515d2ff96083d7d661cfe52e93857a98d80328b69a4c70c807f605"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/8c92b88b23a65aece8ad09c9fb12a398-B_PlayButton.png",
+      "size": 3494,
+      "sha256": "44b56584deeb0a3594ba3f8391a3f8ea414d26b9e14d5a5adbf808362a967e7b"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/8d8328c8a5f7e4e701d5a1c98ff4660b-CHAR_Corgi.png",
+      "size": 74931,
+      "sha256": "e233e1f72348a2a6b3027bf3679d5deeaf099d9d9f13a4d434b7af68d0999756"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/8e1269876513676187aec62722d9c236-CHAR_RainbowStick_Miniature.png",
+      "size": 4992,
+      "sha256": "dec2bbc3a02880642849e13f0d4ab249ccc6438119086063f625881f49fee27b"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/8fa30d5272fb19c67d5e279222f7b794-CHAR_Burger_Miniature.png",
+      "size": 4891,
+      "sha256": "fdc7a0968030cf3e179dccb6c7d38abb8df4eebb1e3e8e4c90630c931d811f95"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/93b6dcc1155241b085d711c509eaeafa-CHAR_StickPlant.png",
+      "size": 80237,
+      "sha256": "40cfe6325abbb96fcc250883ea375e7882641005cf5fce386017409322936f99"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/93ff3fc5d168e31f731739824e0659b3-SHOP_UI0005.png",
+      "size": 16725,
+      "sha256": "e56de0ad1cd5e23e58d2b97f88c29623d6847f413a30e5f64687f5ab084f7d79"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/95eae8386a9fa35681d9259a90cfe08e-CHAR_Sheep_Miniature.png",
+      "size": 5043,
+      "sha256": "b03abc17761b70f627722a92d963b061e3ef7781005f12c1729ec3d2d6d9e911"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/a05fd91e4801f756cf9f0dcb4e5517f8-CHAR_Harry_Miniature.png",
+      "size": 5534,
+      "sha256": "572d77a76f074c8fcc744e530d2b2dcfcd1f241a7e5f769ae5e0f9961e978aa5"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/a5940ffe13ef294f944076aa73ef715a-CHAR_StickPlant_Miniature.png",
+      "size": 5241,
+      "sha256": "e8214fa2ac2efd8791a71360ac75da5b1623b88fe6aa9cd4258da88a588bacc8"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/b29eb22ba46e706f4964c7becd276ae2-CHAR_Panda.png",
+      "size": 81503,
+      "sha256": "59875d0e802e71cccff0a86b825ee8e1788e26429196cc362a0eab06076176e9"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/b5716296e3556e7ba7293148c682d305-CHAR_LemonMan_Miniature.png",
+      "size": 6018,
+      "sha256": "f3ba44e742af829f3edb9246b56f29a98edf7296ad64b2ab4d3f491cd945d931"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/b6a61ef922faf37de190abe915c17dec-FX_Spawn.png",
+      "size": 27379,
+      "sha256": "630218dd35b25837f3d6451a1709d4726e8353e7e7bf566a3ad96e89382b3569"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/c40aa8ce16dc9ca63a65736aa1123119-CHAR_Ninja_Miniature.png",
+      "size": 5406,
+      "sha256": "10a9899bea759c171ab996212f90ce4ae962b6d89336aba152b0bf9f5b16c4ae"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/c8266212e222c99b3f36be97519fe984-CHAR_Cactus.png",
+      "size": 75480,
+      "sha256": "ede3947d05f44622af39a6c57870a5eac0bf823cb5f7878501958332dff40b19"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/cb00f3da7bca38a121a28feac4b4d9ea-CHAR_HotDog.png",
+      "size": 63436,
+      "sha256": "17023b49c03c77abd1a4ce59d726dbe25e127474043703412141c6eb85e7db9c"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/dc7ebdf3f8d4dcb71c7a59bbf3d11619-CHAR_StickOuech.png",
+      "size": 60050,
+      "sha256": "7f6145cc556b3e0e1f26c83be8481760b805014a941a003c44ac16c67aa15aa4"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/e05408b9bd045ed3e43a969146823019-CHAR_AngelStick_Miniature.png",
+      "size": 5399,
+      "sha256": "1d64dea07de562eeef8a2c5327b4a8e9e490b8ee53ba4311a0a617db3cddf030"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/fac3f46ae48d845f47e31b60b8ea3127-CHAR_Plant_Miniature.png",
+      "size": 7645,
+      "sha256": "385ccf60ef33d3da5247b79973428efcaa55f4c3b01c9763132c39e5c7745549"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/images/fcd3dbdb6348beb40a3122f7eeae8cbd-CHAR_Panda_Miniature.png",
+      "size": 5418,
+      "sha256": "bf86bb8c62708a04ac51144c61bb71cd5391b8304a5c952adabea9f7a33fc3d9"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/index.html",
+      "size": 727,
+      "sha256": "23d28ffbcc67fc53aedd8a71e0e5dbfbe70f35481961a8ba40cef629ad2e9686"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/poki.js",
+      "size": 224479,
+      "sha256": "3e24118f2402ee46ad4f35ebe9c1862093833fc1a239e47c115a40c66f4de533"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/poki2.js",
+      "size": 238797,
+      "sha256": "6b35c9f699743a3117b3b8a4b8dea6e47af0f03acf3a72be692b5bf380b814e2"
+    },
+    {
+      "path": "html/0fee0702-8c2f-40a2-b771-951ccbfe2b7f/1/poki3.js",
+      "size": 5587,
+      "sha256": "241e4ea5eabdf8b9d3f12d2ef225d681f22cf361391471642485e76eb057ec1b"
+    }
+  ]
+}

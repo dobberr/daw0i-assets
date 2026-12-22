@@ -1,0 +1,32 @@
+{
+  "id": "2c6ddad5-06f8-4603-854e-ba4058442056",
+  "version": "1.0.0.6",
+  "totalBytes": 5911173,
+  "files": [
+    {
+      "path": "html/2c6ddad5-06f8-4603-854e-ba4058442056/1.0.0.6/.DS_Store",
+      "size": 6148,
+      "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3"
+    },
+    {
+      "path": "html/2c6ddad5-06f8-4603-854e-ba4058442056/1.0.0.6/CSE2.data",
+      "size": 2118360,
+      "sha256": "b7ac29f79fc5803b05b204586470d426b9ff181828ecbeaaaaf6914ff8cd892f"
+    },
+    {
+      "path": "html/2c6ddad5-06f8-4603-854e-ba4058442056/1.0.0.6/CSE2.js",
+      "size": 466205,
+      "sha256": "21d087faa42923d39bb81ade38002b3e442e0879502cda8691cfafe723d2d1a5"
+    },
+    {
+      "path": "html/2c6ddad5-06f8-4603-854e-ba4058442056/1.0.0.6/CSE2.wasm",
+      "size": 3312330,
+      "sha256": "1e81851012335aa7759b83c0607e4a896ef7482227ec1353f3ba4cfc4a92e7a9"
+    },
+    {
+      "path": "html/2c6ddad5-06f8-4603-854e-ba4058442056/1.0.0.6/index.html",
+      "size": 8130,
+      "sha256": "e9b4be32d92dd0a343f6162e7e8a030a38bcb8171168442541620792e84e50eb"
+    }
+  ]
+}

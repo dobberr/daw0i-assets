@@ -1,0 +1,42 @@
+{
+  "id": "197774c3-034d-4923-83ad-02768b346b0a",
+  "version": "1",
+  "totalBytes": 22563441,
+  "files": [
+    {
+      "path": "html/197774c3-034d-4923-83ad-02768b346b0a/1/favicon.png",
+      "size": 1004687,
+      "sha256": "626d3aa60ac9b568866cf2a5b2c7ff9554dfc81d902560c068d0d555e1fcdca6"
+    },
+    {
+      "path": "html/197774c3-034d-4923-83ad-02768b346b0a/1/index.audio.worklet.js",
+      "size": 6420,
+      "sha256": "1cb404fdb608ebef14682bb3f214b9d3e58e242b0b37f213b18f11fbfd318f1c"
+    },
+    {
+      "path": "html/197774c3-034d-4923-83ad-02768b346b0a/1/index.html",
+      "size": 6740,
+      "sha256": "e45fe3f78b2ae4244c0c6ffb1096eb3e6ff97c325848de5edadaa0bd21e0d294"
+    },
+    {
+      "path": "html/197774c3-034d-4923-83ad-02768b346b0a/1/index.js",
+      "size": 361489,
+      "sha256": "c56b699ca28d1354b65207e6e27101e7a88bec232b50fa61ddd217967a7dd99e"
+    },
+    {
+      "path": "html/197774c3-034d-4923-83ad-02768b346b0a/1/index.pck",
+      "size": 3042064,
+      "sha256": "ca026e6792819579d9b1a6697fd842501b58f692f8be8dc2a736344c7f3608da"
+    },
+    {
+      "path": "html/197774c3-034d-4923-83ad-02768b346b0a/1/index.png",
+      "size": 10592,
+      "sha256": "1086f14c0fcf6f21842870559d50329715092da10f25cd28b18c4e33ea8e9f8c"
+    },
+    {
+      "path": "html/197774c3-034d-4923-83ad-02768b346b0a/1/index.wasm",
+      "size": 18131449,
+      "sha256": "a1289f6e6ce12bb75fc44c2e246425cf13a13be82cda2b67665397e39bc92d31"
+    }
+  ]
+}

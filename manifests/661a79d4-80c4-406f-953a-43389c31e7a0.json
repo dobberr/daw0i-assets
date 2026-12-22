@@ -1,0 +1,72 @@
+{
+  "id": "661a79d4-80c4-406f-953a-43389c31e7a0",
+  "version": "1",
+  "totalBytes": 25201763,
+  "files": [
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/assets.data",
+      "size": 11915786,
+      "sha256": "a025b1ce6ac5b51c41d06b5a95d73d26eaa08b3c976137f551d04db056ce4600"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/assets_index.json",
+      "size": 15058,
+      "sha256": "5cfc483685cd38e2dc62074e10232f36b3c88d96412c3fa00188e42b2b787ab2"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/assets_store.js",
+      "size": 17745,
+      "sha256": "a31d79d59eb74d91d572f35e4bced406257ec66b25d0b1e56c8eeb87753b0019"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/audio_out.js",
+      "size": 5016,
+      "sha256": "ffecd90ff147e94aaff01f4998b9d8fc363ef7e32bf3d269a5feb410858b1ada"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/boot.js",
+      "size": 6823,
+      "sha256": "519214dc1efe073582d96723d00ddfc0dde8e5820b50ec0c6664331f39f70c3c"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/coi-serviceworker.js",
+      "size": 1469,
+      "sha256": "90a18ef2ac53721fecac9332903fc72ffa427b337a2fee3e83ceda22ca589290"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/flowfree.png",
+      "size": 5662,
+      "sha256": "28594d9adfa717a61c22bef6ffe85080d8d4509c0639b1142c3d53f61c7957e5"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/game.js",
+      "size": 357288,
+      "sha256": "11768b477420130486d8a984563cf055ef708b1f1340637519cc40c2eb33844a"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/game.wasm.gz",
+      "size": 6601711,
+      "sha256": "186efa5337f66d1930cff3e034c91de5d29865d1b480622e875f13041f23bfb6"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/image.bin.gz",
+      "size": 6245468,
+      "sha256": "747920f223799393f63ae083a8acf22b12b41ffc4ac1dd58e40ba47a4bbb5a5c"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/index.html",
+      "size": 10765,
+      "sha256": "3b6e4df38531cb09ede87f5d89f74a522149413eb1d7ffaf406f010fa8ff2cf6"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/java_world.js",
+      "size": 18932,
+      "sha256": "265125d3fe30cf76701e76a40b258a5ce9284b514d94d8558d10d781bf3945bf"
+    },
+    {
+      "path": "html/661a79d4-80c4-406f-953a-43389c31e7a0/1/jni_onload.json",
+      "size": 40,
+      "sha256": "6a613724bb8f18ee44c86ab76efe87934cf451d12baf0b9edd756fb6f54dfdcd"
+    }
+  ]
+}

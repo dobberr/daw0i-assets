@@ -1,0 +1,161 @@
+{
+  "id": "6882e42d-ab26-4326-9dca-bf08d3ce092a",
+  "version": "1",
+  "totalBytes": 76267637,
+  "files": [
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/Build/1e1205ddd913941ee03ba9e2184e5318.data",
+      "size": 31834445,
+      "sha256": "0c80be93aa8d802469b2e08ddd73af9de43c5c29688ad4c9ddb430e12cd42aef",
+      "chunks": [
+        {
+          "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/Build/1e1205ddd913941ee03ba9e2184e5318.data.part000",
+          "size": 20971520,
+          "sha256": "2157e0b07717709931051fbc3271701dfd1fe1845ceb87206a14e8934d72b437"
+        },
+        {
+          "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/Build/1e1205ddd913941ee03ba9e2184e5318.data.part001",
+          "size": 10862925,
+          "sha256": "0c7069237cf49f5a016cd534e8633d9ec2aef43d9bae839e8de08bf9c1b75eed"
+        }
+      ]
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/Build/73bfcd05b4c6eae6045dbd2c65d047ba.loader.js",
+      "size": 25469,
+      "sha256": "e9ac7f237422b790111e58d0a96dff7d09d53453d1bf7b2a52807885246f7dfb"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/Build/94456554906d4faa25c8323b67abe9b2.framework.js",
+      "size": 368524,
+      "sha256": "97c592fd8b927e7ef3e3736400c3c48ee714763a2879f6ce400ce7429eda552f"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/Build/95c35c14f99c257b8362061616967b38.wasm",
+      "size": 39407669,
+      "sha256": "c94e1cbb5515c2b995830766115ba2f0b3087475514827d6bb0dc17c22453fdc",
+      "chunks": [
+        {
+          "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/Build/95c35c14f99c257b8362061616967b38.wasm.part000",
+          "size": 20971520,
+          "sha256": "c61d223a447c3bbbfb98ce3006bc5750567ce19821170361126fa73c0614a1d8"
+        },
+        {
+          "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/Build/95c35c14f99c257b8362061616967b38.wasm.part001",
+          "size": 18436149,
+          "sha256": "dc3c83ae2acbb6ec836de805d86f54f6bbcdc0fa8ac0739ebbd0eceb33ec0b05"
+        }
+      ]
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/icon.png",
+      "size": 865565,
+      "sha256": "b1cf10cf6a82b3c5a7a763af6c060fc9ee5faa880a8c8c2f3052c768f870b66b"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/index.html",
+      "size": 1577,
+      "sha256": "3037ff72f941134f22be1f1976037e974bb7d6fee7f8612c7887bdb00fe505a9"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/loaders/v2/master-loader.js",
+      "size": 1557,
+      "sha256": "6022718829502d10ce0793adc0d59e75df900ff69e3ba1f7942408fe287b6c26"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/loaders/v2/unity-2020.js",
+      "size": 32073,
+      "sha256": "0ad875d5db6f313c5f25bfeec9b85c8fd10ef31e2f8467970833cdfaf014eff0"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/loaders/v2/unity.js",
+      "size": 31140,
+      "sha256": "d8492ae9c12f8153e0c15e64b1bd56d5f56c3e39a5bd066501154a25d8c979fd"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/loaders/v2/unity/static/UnityLoader.2019.1.js",
+      "size": 255804,
+      "sha256": "720a03b6c5c50ce6e83578281ba9575816100acb10833903a807790116302536"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/loaders/v2/unity/static/UnityLoader.js",
+      "size": 159252,
+      "sha256": "4c7b90753420bc77ad3358dbbe71d0392d49bd3888c3b2d7a80312f89ef54caa"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/loaders/v3/master-loader.js",
+      "size": 21139,
+      "sha256": "8d96ab432e17b7325982f6277d91f6a7441a4caacdd61f6b3337fccedd17dcc0"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/loaders/v3/unity-2020.js",
+      "size": 32073,
+      "sha256": "0ad875d5db6f313c5f25bfeec9b85c8fd10ef31e2f8467970833cdfaf014eff0"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/loaders/v3/unity.js",
+      "size": 31140,
+      "sha256": "d8492ae9c12f8153e0c15e64b1bd56d5f56c3e39a5bd066501154a25d8c979fd"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/loaders/v3/unity/static/UnityLoader.js",
+      "size": 255765,
+      "sha256": "66266e20076bee308ac987d63a49b587fc2ef1beca87e32345aab8089e549aab"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/baeb385ae52d1fe15574a1f68cfa8d3a444a190a/poki-sdk-core-.js",
+      "size": 559994,
+      "sha256": "4373da145f4a627b6eb019524333f9b1614df17d72230784b2e646f67dd51d08"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/baeb385ae52d1fe15574a1f68cfa8d3a444a190a/poki-sdk-hoist-baeb385ae52d1fe15574a1f68cfa8d3a444a190a.js",
+      "size": 177666,
+      "sha256": "1130360cc0928014af76c1f4826c0682b62f4e89a6233a00afbfc6820fee42a5"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/baeb385ae52d1fe15574a1f68cfa8d3a444a190a/poki-sdk-playground-baeb385ae52d1fe15574a1f68cfa8d3a444a190a.js",
+      "size": 253440,
+      "sha256": "7f4be101e15e0436d65cbd135e745ac3e4a4d13f6a56a0399d39dfeb273c282f"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/v2/apstag.js",
+      "size": 355155,
+      "sha256": "27f5029d6f6ff5a9634ed5786bf8925dc02897d7bf36becba60242fb9f030247"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/v2/client.js",
+      "size": 44940,
+      "sha256": "10b55868ac059b43c96cf5d37bd26b00ef9b4a142de7a9c38bc3e4992fb7a555"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/v2/gpt.js",
+      "size": 179629,
+      "sha256": "f176bf350308fcf7be0d05147c252cb3bdd59ae7ed0399221b159e4e91c6ad90"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/v2/ima3.js",
+      "size": 776802,
+      "sha256": "c35a641e13003da975f8ffb0d6f3d80444347ab54b83cc5364e0f09029d2bdcd"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/v2/omweb-v1.js",
+      "size": 45917,
+      "sha256": "7298081f4848aa2999bf2a102c626cd7325e25a3aec42ca3f92b4e941dd9b3e3"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/v2/poki-sdk.js",
+      "size": 6343,
+      "sha256": "dcdd3c2d900d5693f98e272ba505f3704078d80220261318d8342dc392d01745"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/v2/prebid8.52.2-ay.js",
+      "size": 484912,
+      "sha256": "4f318214814833c221b7954e95166a55286b835d73771375e29010625f4f3535"
+    },
+    {
+      "path": "html/6882e42d-ab26-4326-9dca-bf08d3ce092a/1/scripts/v2/t2.js",
+      "size": 59647,
+      "sha256": "90a6ff55f59eff109fc70679e17b978fa90e4f5a98ccdec09aa76669a88c1dec"
+    }
+  ]
+}

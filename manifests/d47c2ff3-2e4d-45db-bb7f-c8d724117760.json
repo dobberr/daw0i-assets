@@ -1,0 +1,107 @@
+{
+  "id": "d47c2ff3-2e4d-45db-bb7f-c8d724117760",
+  "version": "1",
+  "totalBytes": 100801226,
+  "files": [
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/Build/Untitled%20Goose%20Game.data.part1",
+      "size": 15934737,
+      "sha256": "a74c829edfdf356c2d7195f0d2ffaa70c49fae51bb95817efd27769a2a783134"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/Build/Untitled%20Goose%20Game.data.part2",
+      "size": 15934737,
+      "sha256": "3522372a8e0c8921133775a7330c6ed6616df06185d84c1221a580fe04300294"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/Build/Untitled%20Goose%20Game.data.part3",
+      "size": 15934737,
+      "sha256": "e78dddf28cc0860ca4a08e2f0ef36d068f392bcdaf0d346bb62fabb72d5ec885"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/Build/Untitled%20Goose%20Game.data.part4",
+      "size": 15934737,
+      "sha256": "48573dfb191684797b8a309eaee454a9eb10393058b97178b5e6990960e6dc1b"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/Build/Untitled%20Goose%20Game.framework.js",
+      "size": 410445,
+      "sha256": "1140348163bcc71dad6f90ba31c7cd4ef056d7d4d94027022dc4aeb0f9b536b4"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/Build/Untitled%20Goose%20Game.loader.js",
+      "size": 20672,
+      "sha256": "75083a3271c601c2933e0b94cb8b59c17f7ff8fed2c923868dfd978e82bde964"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/Build/Untitled%20Goose%20Game.wasm.part1",
+      "size": 18301364,
+      "sha256": "4ff8154ad9c65e0aefde353f2f145347907d2002aacea186eabc9e21e8c3afeb"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/Build/Untitled%20Goose%20Game.wasm.part2",
+      "size": 18301363,
+      "sha256": "3b3be024a706c80341599728c08e4aa8a9903b8c4564bc49c893fdfd20ff17f1"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/favicon.ico",
+      "size": 2305,
+      "sha256": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/icons/unity-logo-dark.png",
+      "size": 5615,
+      "sha256": "2a17a891a3b95af68c081f18842ac29b562a383caf70fdd29f7cdfd8b372c936"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/icons/unity-logo-light.png",
+      "size": 5589,
+      "sha256": "1f99c24a7017ee876ce7c000b69b334a778dd3f6d79262a114143332847ed5b5"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/progress-bar-empty-dark.png",
+      "size": 96,
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/progress-bar-empty-light.png",
+      "size": 109,
+      "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/progress-bar-full-dark.png",
+      "size": 74,
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/progress-bar-full-light.png",
+      "size": 84,
+      "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/style.css",
+      "size": 1284,
+      "sha256": "8003fe948e59a53838c8fb9cb5e5f077c49c36e76ff9677baec1e82fe7846c9a"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/unity-logo-dark.png",
+      "size": 3042,
+      "sha256": "c1b72d26c096487dabc948b54bc203f8dac7ed4e3f5733918798e858acb4b159"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/unity-logo-light.png",
+      "size": 3077,
+      "sha256": "002990aea0d946833cadc1519d5b7e50a4570bd537a0517dd79a59d3eec84da7"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/TemplateData/webmemd-icon.png",
+      "size": 1670,
+      "sha256": "c56f5494640cedda273aad38d58e6ab9da625d5b3f4d875c0ff92c6192a569c2"
+    },
+    {
+      "path": "html/d47c2ff3-2e4d-45db-bb7f-c8d724117760/1/index.html",
+      "size": 5489,
+      "sha256": "4b533dc5d750360dc911cdca3951888b58d5f3c910ee5b7354f1e7ff8d0efabb"
+    }
+  ]
+}

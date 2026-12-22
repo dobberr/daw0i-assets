@@ -1,0 +1,62 @@
+{
+  "id": "782d7b58-840b-4315-8795-95767069e95d",
+  "version": "1",
+  "totalBytes": 63469057,
+  "files": [
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.apple-touch-icon.png",
+      "size": 11929,
+      "sha256": "3b26f608cccdebe8006a7309a1da219cafa5e29304055bed7b8eb8a3b6825938"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.audio.position.worklet.js",
+      "size": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.audio.worklet.js",
+      "size": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.icon.png",
+      "size": 5769,
+      "sha256": "0f7988acc72fcb26c666c5cf10f3aebbfc0ac73ad2322c73ea832ea5f7f3cf8f"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.js",
+      "size": 315822,
+      "sha256": "74f06a16f218f6e7e9e873d9464a89ff9da6a6139145ce49ef454685056788ed"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.pck.part1",
+      "size": 12705738,
+      "sha256": "596cd8a4a0d0d28df4022cba7732633932a78a56ca9e9f607754cf54d8d99b33"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.pck.part2",
+      "size": 12705738,
+      "sha256": "80a13049455c8b46cfe03aafec15b180db350f58c11684a04d7b8688174735ba"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.png",
+      "size": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.wasm.part1",
+      "size": 18842853,
+      "sha256": "4080a04ccd4eac64b4e0cca72c368c88375066c621c9a0723c31aa55943f0a58"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/fih.wasm.part2",
+      "size": 18842852,
+      "sha256": "75be6134412f9b90897903c6431a09647bc085e3166f3b9906887efb951af775"
+    },
+    {
+      "path": "html/782d7b58-840b-4315-8795-95767069e95d/1/index.html",
+      "size": 6642,
+      "sha256": "c681b6c84b72882e006a40d8344b3065a621feee095cda373543ec76f5be0e94"
+    }
+  ]
+}

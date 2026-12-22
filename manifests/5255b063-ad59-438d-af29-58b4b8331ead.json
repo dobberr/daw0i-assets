@@ -1,0 +1,104 @@
+{
+  "id": "5255b063-ad59-438d-af29-58b4b8331ead",
+  "version": "1",
+  "totalBytes": 60287214,
+  "files": [
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/Build/shrimpiobog.data",
+      "size": 20766840,
+      "sha256": "88c88a957753989f3ef0430f4e8aeca4ad54dbcfcb226a4b61017ea95aa21678"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/Build/shrimpiobog.framework.js",
+      "size": 450875,
+      "sha256": "18f67f3c5bf776d6e65828555f326f18a5a13a542014c8f99832fe0ac1bb1ddd"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/Build/shrimpiobog.loader.js",
+      "size": 13076,
+      "sha256": "942b2fc7f68cc79f9a5f22d4e7e00278b2b35aa1332789c790c6c6998cd1cc15"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/Build/shrimpiobog.wasm",
+      "size": 39035923,
+      "sha256": "8dedcb8de8d8f0572d5ae10c8a113a94a3856b9651dab6d08b9222c47ad6860d",
+      "chunks": [
+        {
+          "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/Build/shrimpiobog.wasm.part000",
+          "size": 20971520,
+          "sha256": "ff68dd3907fc4be0283a43329cac2850e71712b98ee84d4c59f744df113251f2"
+        },
+        {
+          "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/Build/shrimpiobog.wasm.part001",
+          "size": 18064403,
+          "sha256": "ef2231bd20ad6c225828abc4051c429aa4b21c04197e4094371b9a3a83bcd67a"
+        }
+      ]
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/MemoryProfiler.png",
+      "size": 665,
+      "sha256": "0ce87be20d0c24ab6cb73b57de2004da261cc2a641e69319c6ae3fe11fc85483"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/favicon.ico",
+      "size": 2305,
+      "sha256": "9c13beb90ee8f70580d52a21d5233970d1c89e71e4a34a462c22610941c3c77f"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/fullscreen-button.png",
+      "size": 175,
+      "sha256": "21221581673a54b8139d408d4a3f8d2b879e86827d4b6fc53b995ff7a99ee3e9"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/progress-bar-empty-dark.png",
+      "size": 96,
+      "sha256": "bbee7131afe8a3365906240d89184dc86234c119467f390bc4bc6802328fdb4d"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/progress-bar-empty-light.png",
+      "size": 109,
+      "sha256": "143696c060ad43d6c30f19ff5f49000927a139a2a1e4c9f45fafaa2b90d7d2be"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/progress-bar-full-dark.png",
+      "size": 74,
+      "sha256": "3306a6244dcb3926fca38a28e3ced589df8ff1beed955eb17c0bbf01c918bc62"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/progress-bar-full-light.png",
+      "size": 84,
+      "sha256": "12395ea785480c5cdf12fade6e6cbf49666d5bb1cef7240c113dbcba6bdc5c87"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/style.css",
+      "size": 1428,
+      "sha256": "e1bbf9dca1fb31bfc21082ecbf618c3b110c59512c9f8367132fedfd382beb8e"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/unity-logo-dark.png",
+      "size": 3042,
+      "sha256": "c1b72d26c096487dabc948b54bc203f8dac7ed4e3f5733918798e858acb4b159"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/unity-logo-light.png",
+      "size": 3077,
+      "sha256": "002990aea0d946833cadc1519d5b7e50a4570bd537a0517dd79a59d3eec84da7"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/webgl-logo.png",
+      "size": 2947,
+      "sha256": "b30c3af2a4538c6edf5f2411953760641dfa257f2a4cc5b88d671aa243b1f12f"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/TemplateData/webmemd-icon.png",
+      "size": 1670,
+      "sha256": "c56f5494640cedda273aad38d58e6ab9da625d5b3f4d875c0ff92c6192a569c2"
+    },
+    {
+      "path": "html/5255b063-ad59-438d-af29-58b4b8331ead/1/index.html",
+      "size": 4828,
+      "sha256": "2ed64a00032b3ebb4a03b611b790a1e814344d7a5c2cd558a63277cfe4ccbef1"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6e51972f-b052-4d37-b4e7-6cc477eae9bd",
+  "version": "1",
+  "totalBytes": 8394756,
+  "files": [
+    {
+      "path": "emulation/6e51972f-b052-4d37-b4e7-6cc477eae9bd/1/.DS_Store",
+      "size": 6148,
+      "sha256": "882836813f26bd089837c9e8e3bae99123239fe280ed601ae32af7eff96f4411"
+    },
+    {
+      "path": "emulation/6e51972f-b052-4d37-b4e7-6cc477eae9bd/1/6e51972f-b052-4d37-b4e7-6cc477eae9bd.z64",
+      "size": 8388608,
+      "sha256": "17ce077343c6133f8c9f2d6d6d9a4ab62c8cd2aa57c40aea1f490b4c8bb21d91"
+    }
+  ]
+}

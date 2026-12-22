@@ -1,0 +1,102 @@
+{
+  "id": "1cf85a2a-8227-46fe-b7fd-f1614aee09be",
+  "version": "1",
+  "totalBytes": 43197929,
+  "files": [
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/Build/Build.asm.code.unityweb",
+      "size": 5252299,
+      "sha256": "997d1deec9c6e5d417e3d3c49cf337a243cec60eb8dbdba70ab25d3c2073bd7a"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/Build/Build.asm.framework.unityweb",
+      "size": 91036,
+      "sha256": "50ddf9c104c74952dc93c04a2b6d8615ffe38d3a0492111e6d14dc679887abd5"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/Build/Build.asm.memory.unityweb",
+      "size": 391013,
+      "sha256": "129c13efc9b14316c1efb87baaf61b1673839ac68d4fec9ca0d5f05d12757056"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/Build/Build.data.unityweb.part1",
+      "size": 18596859,
+      "sha256": "b670066ffd0bba8b87afcc4938d1aa673546b04e4f94aa816dd84277537d104b"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/Build/Build.data.unityweb.part2",
+      "size": 18596859,
+      "sha256": "27546812480c9345d715f43569534ab65e4834369ca3362c6b9c453db7a35a17"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/Build/Build.json",
+      "size": 405,
+      "sha256": "565102b8f8722882739c98e581e64a55fb9d89fa6055ed9c62708eb35a3e80ad"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/Build/UnityLoader.js",
+      "size": 239951,
+      "sha256": "72933b2498be6eff6c2e132b146b4a03f529fb0f993aff7881eebe830ea11498"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/UnityProgress.js",
+      "size": 1186,
+      "sha256": "d0f54aef33f34fd123d1ebc048cf152e01294cb71809ce276e3e1304ba4e2830"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/favicon.ico",
+      "size": 13275,
+      "sha256": "03bc9b4583617dbe8d17c64ea51c7942c0e396011d6e0b820c247626b30e76ee"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/fullscreen.png",
+      "size": 345,
+      "sha256": "922b2a609219c96962e2e7af9d27c1f1935881de617c9d5cb08fdb0d034cafdc"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/progressEmpty.Dark.png",
+      "size": 155,
+      "sha256": "3c901e72986f57b3dd474c5b8db981da26ec1d9ad92af9edc722172678c07d44"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/progressEmpty.Light.png",
+      "size": 159,
+      "sha256": "efbfdb9313bdc0489d96339cf4352c1a80bc953050cf9a6c06a7ced0c0f1a4e2"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/progressFull.Dark.png",
+      "size": 137,
+      "sha256": "2832fafec86b420ee29e0e2126b95767a22bff85d30dc90ed8de36246b395fd8"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/progressFull.Light.png",
+      "size": 142,
+      "sha256": "706765aced698c9790bb31eafd12b8161fadc46a62214926788a7a84cdc5fb51"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/progressLogo.Dark.png",
+      "size": 2343,
+      "sha256": "b95da4db2adc10af8bee6bfccb5246cc356b3164ce7caf6c7581c1002d64b71b"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/progressLogo.Light.png",
+      "size": 2259,
+      "sha256": "270d4f3c53ec8acbef1657520116e9bbd5efe074e4fc12db05fdb9a745ae96bb"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/style.css",
+      "size": 1669,
+      "sha256": "bd487a85b8c46f09c610be56958e82ab6844dafa762c301006f42dda204ca85e"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/TemplateData/webgl-logo.png",
+      "size": 3587,
+      "sha256": "f02bcd2abdd299a100ab8e2a339b3f414727816901ecda211d68cb7ba0705da0"
+    },
+    {
+      "path": "html/1cf85a2a-8227-46fe-b7fd-f1614aee09be/1/index.html",
+      "size": 4250,
+      "sha256": "c152e78839bc5ff26335ef855e305f1b6ffc3258bad32082cbd073afe35a06eb"
+    }
+  ]
+}
