@@ -1,0 +1,15 @@
+{
+"companyName": "Isitover",
+"productName": "Classroom Aquatic",
+"dataUrl": "game.data.bin",
+"wasmCodeUrl": "game.wasm.code.bin",
+"wasmFrameworkUrl": "game.wasm.framework.bin",
+"asmCodeUrl": "game.asm.code.bin",
+"asmMemoryUrl": "game.asm.memory.bin",
+"asmFrameworkUrl": "game.asm.framework.bin",
+"TOTAL_MEMORY": 536870912,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20"
+}
