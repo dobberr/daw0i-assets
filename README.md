@@ -80,8 +80,11 @@ Manifest path: `manifests/<gameId>.json`. Shape:
 
 ### Scope / counts
 
-- Games relayed on GitHub (≤ 100 MiB): 212
-- Payload bytes: 7573799548
-- Source files: 13118 (13059 whole, 59 chunked into 145 chunks)
+- Games relayed on GitHub (≤ 100 MiB): 211 of 212
+- Payload bytes: 7522620399
+- Source files: 13113 (13054 whole, 59 chunked into 145 chunks)
+- Known exception: `a55fb5af-e516-4809-aa70-0f0154d637a8` (Rider, 51178421 bytes) is
+  withheld because GitHub push protection rejects an AWS key embedded in the upstream
+  game data; it can be published once the repository owner approves the unblock.
 - Artwork: `assets/<gameId>/{icon,hero,cover}.webp` for all catalog games (404s omitted)
 - Games > 100 MiB: stay on the VPS relay; see `catalog.json` entries with `relay: "vps"`.
