@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WebBlox</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #18191c;
+        color: #bdbebe;
+        font:
+          14px system-ui,
+          sans-serif;
+      }
+      #wb-wait {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        padding: 24px;
+      }
+      #wb-wait button {
+        margin-top: 12px;
+        padding: 8px 16px;
+        border: 0;
+        border-radius: 6px;
+        background: #335fff;
+        color: #fff;
+        font: inherit;
+        cursor: pointer;
+      }
+    </style>
+    <script>
+      window.WB_ASSETS = new URL("Assets/", document.baseURI).pathname;
+      window.WB_ROOT = new URL("./", document.baseURI).pathname;
+    </script>
+  </head>
+  <body>
+    <div id="wb-wait"><div id="wb-msg">Loading WebBlox</div></div>
+    <script>
+      (async () => {
+        const msg = document.getElementById("wb-msg");
+        const say = (t) => {
+          msg.textContent = t;
+        };
+
+        const nativeFetch = window.fetch.bind(window);
+        const packSources = [
+          new URL("Assets/core.pack.gz", document.baseURI).href,
+        ];
+        window.fetch = async function (input, init) {
+          const url =
+            typeof input === "string"
+              ? input
+              : input instanceof URL
+                ? input.href
+                : input && input.url;
+          if (
+            url &&
+            /\/core\.pack\.gz(\?|$)/.test(url) &&
+            !packSources.includes(url)
+          ) {
+            let last;
+            for (const src of packSources) {
+              try {
+                const r = await nativeFetch(src, { credentials: "omit" });
+                if (r.ok) return r;
+                last = r;
+                console.warn("[pin] core pack", r.status, src);
+              } catch (e) {
+                console.warn("[pin] core pack failed", src, e && e.message);
+              }
+            }
+            return last || nativeFetch(input, init);
+          }
+          return nativeFetch(input, init);
+        };
+
+        const load = (src) =>
+          new Promise((resolve, reject) => {
+            const s = document.createElement("script");
+            s.src = src + (src.includes("?") ? "&" : "?");
+            s.onload = resolve;
+            s.onerror = () => reject(new Error("Could not load " + src));
+            document.body.appendChild(s);
+          });
+        try {
+          await load("Assets/js/proxy-transport.js");
+          say("Connecting to the proxy…");
+          await window.proxyTransport.start(say);
+          say("Loading WebBlox");
+          // signin.js changes often: take it straight from the pinned commit so a stale Pages copy can never be used.
+          const loadPinnedText = async (path) => {
+            if (!/^[0-9a-f]{40}$/.test(window.WB_SHA))
+              throw new Error("no pinned commit");
+            const r = await nativeFetch(path);
+            if (!r.ok) throw new Error(r.status);
+            const code = await r.text();
+            if (!code.includes("webbloxProxyCookie"))
+              throw new Error("pinned copy is stale");
+            const s = document.createElement("script");
+            s.textContent = code;
+            document.body.appendChild(s);
+          };
+          try {
+            await loadPinnedText("Assets/games/webblox/signin.js");
+          } catch (e) {
+            console.warn("[pin] signin.js from failed:", e && e.message);
+            await load("Assets/games/webblox/signin.js");
+          }
+          if (!window.webbloxProxyCookie)
+            console.warn(
+              "[signin] webbloxProxyCookie missing: stale signin.js",
+            );
+          await load("Assets/games/webblox/boot.js");
+        } catch (e) {
+          console.error(e);
+          msg.innerHTML = "";
+          msg.append((e && e.message) || "WebBlox failed to start.");
+          const b = document.createElement("div");
+          b.innerHTML = "<button type=button>Try again</button>";
+          b.firstChild.onclick = () => location.reload();
+          msg.append(b);
+        }
+      })();
+    </script>
+  </body>
+</html>
