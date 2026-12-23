@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>BROTHER 2.0.0</title>
+  <link rel="icon" href="./favicon.png" type="image/png">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100dvh; display: grid; grid-template-rows: minmax(0, 1fr) auto; background: #101013; color: #eee; font: 1rem system-ui, sans-serif; }
+    main { display: grid; place-items: center; padding: 8px; }
+    #game { position: relative; width: min(100%, calc((100dvh - 5rem) * 16 / 9)); aspect-ratio: 16 / 9; background: #000; }
+    canvas { display: block; width: 100%; height: 100%; background: #000; }
+    #status { position: absolute; inset: 0; display: grid; place-items: center; padding: 1rem; text-align: center; pointer-events: none; }
+    #status[hidden] { display: none; }
+    footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem; padding: .5rem; }
+    a { color: #c9d9ff; }
+    button { font: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <div id="game">
+      <canvas id="unity-canvas" tabindex="0" aria-label="BROTHER game"></canvas>
+      <div id="status" role="status">Loading BROTHER…</div>
+    </div>
+  </main>
+  <footer>
+    <button id="fullscreen" type="button" disabled>Fullscreen</button>
+    <a href="https://store.steampowered.com/app/1286560/">Original game on Steam</a>
+    <span>Original game by BibaDev · WebGL port by M4ST3R_H4V0C</span>
+  </footer>
+  <script src="./Build/WebGLBuild.loader.js"></script>
+  <script>
+    const canvas = document.querySelector("#unity-canvas");
+    const status = document.querySelector("#status");
+    const fullscreen = document.querySelector("#fullscreen");
+    canvas.addEventListener("pointerdown", () => canvas.focus());
+    createUnityInstance(canvas, {
+      dataUrl: "./Build/WebGLBuild.data",
+      frameworkUrl: "./Build/WebGLBuild.framework.js",
+      codeUrl: "./Build/WebGLBuild.wasm",
+      streamingAssetsUrl: "./StreamingAssets",
+      companyName: "BibaDev",
+      productName: "BROTHER",
+      productVersion: "2.0.0",
+    }, progress => {
+      status.textContent = "Loading BROTHER… " + Math.floor(progress * 100) + "%";
+    }).then(player => {
+      status.hidden = true;
+      fullscreen.disabled = false;
+      fullscreen.addEventListener("click", () => player.SetFullscreen(1));
+    }).catch(error => {
+      status.textContent = "BROTHER could not start.";
+      console.error(error);
+    });
+  </script>
+</body>
+</html>
