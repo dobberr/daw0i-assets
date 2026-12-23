@@ -1,0 +1,15 @@
+{
+"companyName": "Dani",
+"productName": "Karlson",
+"productVersion": "0.1",
+"dataUrl": "tyj.data.bin",
+"wasmCodeUrl": "tyj.wasm.code.bin",
+"wasmFrameworkUrl": "tyj.wasm.framework.bin",
+"graphicsAPI": ["WebGL 2.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20",
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.2.6f1"
+}

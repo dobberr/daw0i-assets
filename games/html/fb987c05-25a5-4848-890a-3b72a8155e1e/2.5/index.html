@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+      name="viewport"
+    />
+    <title>VVVVVV</title>
+    <link href="favicon.ico" rel="icon" />
+    <style>
+      body,
+      html {
+        margin: 0;
+        height: 100%;
+        background: #000;
+        color: #fff;
+        overflow: hidden;
+        overscroll-behavior: none;
+        font:
+          16px/1.4 system-ui,
+          sans-serif;
+      }
+      canvas {
+        display: block;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+        outline: 0;
+      }
+      #status {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        text-align: center;
+      }
+      #status[hidden] {
+        display: none;
+      }
+      .notice {
+        position: fixed;
+        left: 50%;
+        bottom: 16px;
+        transform: translateX(-50%);
+        max-width: calc(100% - 32px);
+        box-sizing: border-box;
+        padding: 8px 16px;
+        background: rgba(0, 0, 0, 0.85);
+        border: 1px solid #fff;
+        text-align: center;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="canvas" oncontextmenu="event.preventDefault()"></canvas>
+    <div id="status">Loading…</div>
+    <script>
+      var Module = (function () {
+        var e = new URLSearchParams(location.search).has("log"),
+          t = document.getElementById("status");
+        function o(e, t) {
+          var o = document.createElement("div");
+          ((o.className = "notice"),
+            o.setAttribute("role", "status"),
+            (o.textContent = e),
+            document.body.appendChild(o),
+            t ||
+              setTimeout(function () {
+                o.remove();
+              }, 1e4));
+        }
+        function n(e) {
+          ((t.textContent = e), (t.hidden = !e));
+        }
+        var a = !1;
+        return {
+          canvas: document.getElementById("canvas"),
+          arguments: e ? ["-nocolor"] : ["-nooutput"],
+          print: e ? console.log.bind(console) : function () {},
+          printErr: e ? console.error.bind(console) : function () {},
+          setStatus: n,
+          onDataError: function () {
+            n(
+              "The game data could not be downloaded. Reload the page to try again.",
+            );
+          },
+          onPersistError: function () {
+            a ||
+              ((a = !0),
+              o(
+                "This browser is not keeping saves, so progress will be lost when the page closes.",
+                !1,
+              ));
+          },
+          onGraphicsLost: function () {
+            o(
+              "The graphics device stopped working. Reload the page to keep playing.",
+              !0,
+            );
+          },
+          onAbort: function () {
+            o(
+              "VVVVVV stopped unexpectedly. Reload the page to restart it.",
+              !0,
+            );
+          },
+        };
+      })();
+    </script>
+    <script async src="VVVVVV.js"></script>
+  </body>
+</html>
